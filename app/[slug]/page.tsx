@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
 import PostIntroCTA from '../components/PostIntroCTA';
 import PostOutroCTA from '../components/PostOutroCTA';
+import PostTestimonial from '../components/PostTestimonial';
+import { getTestimonialsForSlug } from '../../lib/testimonials';
 
 export async function generateStaticParams() {
   const pages = getPostSlugs('pages');
@@ -87,28 +89,55 @@ function PageView({ page, contentHtml }: { page: any; contentHtml: string }) {
   );
 }
 
-// Splits post HTML at a safe block-level boundary near the midpoint, so a CTA
-// can be inserted mid-article instead of only ever appearing after all content.
-function splitContentForMidCta(html: string): [string, string] {
+// Splits post HTML at safe block-level boundaries into `parts` roughly equal
+// chunks, so CTAs and testimonials can be interleaved through the article
+// instead of only ever appearing after all the content.
+function splitContentIntoChunks(html: string, parts: number): string[] {
+  if (parts <= 1) return [html];
+
   const boundaryRe = /<\/(p|ul|ol|blockquote|h2|h3|h4)>/g;
-  const target = html.length / 2;
-  let best = -1;
-  let bestDist = Infinity;
+  const positions: number[] = [];
   let m;
   while ((m = boundaryRe.exec(html))) {
-    const pos = m.index + m[0].length;
-    const dist = Math.abs(pos - target);
-    if (dist < bestDist) {
-      bestDist = dist;
-      best = pos;
-    }
+    positions.push(m.index + m[0].length);
   }
-  if (best === -1) return [html, ''];
-  return [html.slice(0, best), html.slice(best)];
+  if (positions.length === 0) {
+    return [html, ...Array(parts - 1).fill('')];
+  }
+
+  const cuts: number[] = [];
+  for (let i = 1; i < parts; i++) {
+    const target = (html.length * i) / parts;
+    let best = -1;
+    let bestDist = Infinity;
+    for (const pos of positions) {
+      if (cuts.length > 0 && pos <= cuts[cuts.length - 1]) continue;
+      const dist = Math.abs(pos - target);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = pos;
+      }
+    }
+    if (best !== -1) cuts.push(best);
+  }
+
+  const chunks: string[] = [];
+  let prev = 0;
+  for (const cut of cuts) {
+    chunks.push(html.slice(prev, cut));
+    prev = cut;
+  }
+  chunks.push(html.slice(prev));
+  while (chunks.length < parts) chunks.push('');
+  return chunks;
 }
 
+const PROSE_CLASSES =
+  'prose prose-slate prose-lg max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6';
+
 function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml: string; relatedPosts: any[] }) {
-  const [firstHalf, secondHalf] = splitContentForMidCta(contentHtml);
+  const chunks = splitContentIntoChunks(contentHtml, 4);
+  const postTestimonials = getTestimonialsForSlug(post.slug, 3);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -160,19 +189,27 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
 
         <PostIntroCTA />
 
-        <div
-          className="prose prose-slate prose-lg max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6"
-          dangerouslySetInnerHTML={{ __html: firstHalf }}
-        />
+        <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[0] }} />
+
+        {postTestimonials[0] && <PostTestimonial testimonial={postTestimonials[0]} />}
+
+        {chunks[1] && (
+          <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[1] }} />
+        )}
 
         <PostOutroCTA />
 
-        {secondHalf && (
-          <div
-            className="prose prose-slate prose-lg max-w-none text-slate-800 mb-20 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6"
-            dangerouslySetInnerHTML={{ __html: secondHalf }}
-          />
+        {chunks[2] && (
+          <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[2] }} />
         )}
+
+        {postTestimonials[1] && <PostTestimonial testimonial={postTestimonials[1]} />}
+
+        {chunks[3] && (
+          <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[3] }} />
+        )}
+
+        {postTestimonials[2] && <PostTestimonial testimonial={postTestimonials[2]} />}
 
         <div className="mt-16 bg-white rounded-3xl p-8 border-[3px] border-[#120E00] shadow-[-8px_8px_0px_#120E00] flex flex-col md:flex-row items-center md:items-start gap-6">
           <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-24 h-24 rounded-full object-cover border-[3px] border-[#120E00] shadow-sm" />
