@@ -22,7 +22,7 @@ This guide explains what Source of Funds means, why it matters for POF loans in 
 
 > *"A recent client came to us in tears after their Canadian study permit was delayed due to insufficient proof of funds. They didn't know how to legally secure the required balance. We stepped in, provided a verifiable proof of funds solution, and guided them through the documentation. Today, they are happily settled in Toronto!"*
 
-> *"Finding a reliable proof of funds service in Nigeria is like looking for a needle in a haystack. I am so glad I trusted this team. They delivered on every single promise, and their WhatsApp support was incredibly patient with my endless questions. My visa success story started here."* — Joy M., Asaba
+> *"Finding a reliable proof of funds service in Nigeria is like looking for a needle in a haystack. I am so glad I trusted this team. They delivered on every single promise, and their WhatsApp support was incredibly patient with my endless questions. My visa success story started here."* - Joy M., Asaba
 
 Source of Funds is a document or letter that clearly explains how you (or your sponsor) obtained the money shown in your bank statements. For temporary POF services (funded accounts with lien), the SoF letter helps prove that the funds are legitimate even though they were temporarily placed in your account.
 
@@ -57,39 +57,39 @@ Example 1: Personal Savings + Business Income (For [Canada Study Permit](/proof-
 
 ### Expert Tips for Source of Funds Success
 
-1.  Be honest and consistent — never invent stories that contradict your documents.
+1.  Be honest and consistent - never invent stories that contradict your documents.
 2.  Attach strong supporting evidence (employment letters, tax documents, sale agreements, gift deeds, business CAC certificates).
 3.  For POF loans/funded accounts, always mention the transparent lien arrangement and include the official funding letter.
 4.  Use simple, professional language. Avoid jargon.
 5.  Translate documents if necessary and notarize important ones.
-6.  Keep amounts realistic — sudden huge unexplained wealth raises suspicion.
+6.  Keep amounts realistic - sudden huge unexplained wealth raises suspicion.
 7.  For sponsors: Clearly state the relationship and commitment.
 
 ### How proofoffund.com.ng Helps with Source of Funds
 
-At Proof of Fund NG, we don’t just fund your account — we provide properly worded funding letters and guidance on how to structure your Source of Funds explanation for maximum acceptance by [UKVI](https://www.gov.uk/government/organisations/uk-visas-and-immigration), [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html), and other embassies. Our transparent process makes it easier to explain the temporary nature of the funds while maintaining credibility.
+At POF NG by Clearato Global, we don’t just fund your account, we provide properly worded funding letters and guidance on how to structure your Source of Funds explanation for maximum acceptance by [UKVI](https://www.gov.uk/government/organisations/uk-visas-and-immigration), [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html), and other embassies. Our transparent process makes it easier to explain the temporary nature of the funds while maintaining credibility.
 
 Embassies view sudden, unexplainable large deposits right before a visa application as a major red flag. Consular officers in Nigeria check for financial consistency.
 
 If your bank statement shows a massive, unexplained spike in funds, they will assume the money was borrowed solely to pass the visa check and may suspect fraud or misrepresentation.
 
-1\. Why Embassies Flag Sudden Deposits
+#### 1. Why Embassies Flag Sudden Deposits
 
-*   No Financial History: An account with an average monthly balance of ₦200,000 that suddenly receives a ₦20,000,000 deposit indicates the funds do not belong to you or are not a result of your legitimate, declared income. 
-*   Suspicion of "Show Money": Embassies strictly require proof of funds to ensure you can support yourself without working illegally. A sudden deposit implies the money was temporarily borrowed from a loan agency, friend, or "POF vendor". 
+*   No Financial History: An account with an average monthly balance of ₦200,000 that suddenly receives a ₦20,000,000 deposit indicates the funds do not belong to you or are not a result of your legitimate, declared income. 
+*   Suspicion of "Show Money": Embassies strictly require proof of funds to ensure you can support yourself without working illegally. A sudden deposit implies the money was temporarily borrowed from a loan agency, friend, or "POF vendor". 
 *   Source of Income Requirement: Consular officers are trained to evaluate the "financial story." They look at the source of all large inflows.
 
-2\. How to Justify Large Inflows
+#### 2. How to Justify Large Inflows
 
 If the sudden deposit is legitimate, you must provide verifiable documentary evidence to explain the source of the money. Accepted proofs include:
 
 *   Property Sales: The deed of assignment, official receipt, and lawyer’s letter of transaction.
-*   Business Revenue: Official business registration documents, invoices, tax receipts, and corporate bank statements showing where the money was moved from. 
-*   Investments/Matured Fixed Deposits: Liquidation certificates and history of the investment. 
+*   Business Revenue: Official business registration documents, invoices, tax receipts, and corporate bank statements showing where the money was moved from. 
+*   Investments/Matured Fixed Deposits: Liquidation certificates and history of the investment. 
 *   Inheritance: Official legal documents (e.g., will or court decree).
 *   Authorized Sponsorship: If the money is gifted or sponsored by a direct family member, you must include their bank statements, an official sponsorship letter, proof of relationship (e.g., birth certificates), and evidence of their legitimate income.
 
-3\. Best Practices for Future Applications
+#### 3. Best Practices for Future Applications
 
 To avoid refusals based on proof of funds, it is recommended to:
 
@@ -106,7 +106,7 @@ If you'd like, I can help you:
 
 Don’t risk your visa application with a weak explanation. Let our experienced team help you prepare professional POF documentation including compelling Source of Funds letters tailored for Canada, UK, or any destination.
 
-ng for a free consultation. Share your destination, amount needed, and situation — we will guide you with the right documents and explanations.
+ng for a free consultation. Share your destination, amount needed, and situation, we will guide you with the right documents and explanations.
 
 Secure your visa with credible, well-explained Proof of Funds.
 

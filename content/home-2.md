@@ -60,7 +60,7 @@ Here is How We Work
 
 ### Chat with us
 
-Tell us what you need a Proof of Fund for — business, real estate, student visa, or immigration.
+Tell us what you need a Proof of Fund for, business, real estate, student visa, or immigration.
 
 ### 2
 
@@ -97,7 +97,7 @@ We can fund any bank account or set new one up for you. No delays.
 
 Get the exact amount you need, when you need it.
 
-Learn How Proof of Fund (POF) Works — Step by step
+Learn How Proof of Fund (POF) Works - Step by step
 --------------------------------------------------
 
 [See full guide](http://afrikamombraids.local/learn-how-proof-of-fund-pof-works-in-nigeria-step-by-step-guide/)

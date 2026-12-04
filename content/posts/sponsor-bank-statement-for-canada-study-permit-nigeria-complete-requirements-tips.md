@@ -10,13 +10,13 @@ description: 'Relying on family to sponsor your Canadian study permit? Here''s t
 seo_title: 'Sponsor Bank Statement for Canada Study Permit'
 image: /wp-content/uploads/2025/09/visa-application-composition-with-different-flags_23-2149117806.jpg
 ---
-Many Nigerian applicants for Canadian study permits rely on family sponsors — usually parents, uncles, or siblings — to meet the financial requirements. A strong sponsor bank statement is one of the most common and effective ways to prove you have sufficient funds.
+Many Nigerian applicants for Canadian study permits rely on family sponsors, usually parents, uncles, or siblings, to meet the financial requirements. A strong sponsor bank statement is one of the most common and effective ways to prove you have sufficient funds.
 
-[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline — we will provide clear, tailored options.
+[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline, we will provide clear, tailored options.
 
 Don’t let weak financial documentation derail your Canadian study dream. Build a professional and convincing sponsor package the right way.
 
-> *"I was so stressed about my [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because my bank statement wasn't ready. I thought my Japa dreams were over for the year. I reached out for proof of funds assistance, and within 48 hours, my financial documents were perfectly structured. My visa was approved last month, and I'm now studying in London! If you're struggling, don't give up—get the right help."* — Chidi A., Lagos
+> *"I was so stressed about my [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because my bank statement wasn't ready. I thought my Japa dreams were over for the year. I reached out for proof of funds assistance, and within 48 hours, my financial documents were perfectly structured. My visa was approved last month, and I'm now studying in London! If you're struggling, don't give up, get the right help."* - Chidi A., Lagos
 
 In this detailed guide, we explain exactly what [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) expects from sponsor bank statements, how to prepare compelling sponsor documentation, common mistakes that lead to refusals, and legitimate ways to strengthen sponsor accounts when needed.
 
@@ -54,9 +54,9 @@ Important: Microfinance and fintech accounts (OPay, Kuda, PalmPay, etc.) are oft
 
 A bank statement alone is rarely enough. You must also provide:
 
-1.  Sponsorship Letter / Affidavit of Support — explaining the relationship, commitment to fund your studies, duration of support, and exact amount.
-2.  Proof of Relationship — birth certificate, family photos, or other evidence.
-3.  Sponsor’s Employment or Business Proof — employment letter, pay slips, business registration, or tax documents.
+1.  Sponsorship Letter / Affidavit of Support - explaining the relationship, commitment to fund your studies, duration of support, and exact amount.
+2.  Proof of Relationship - birth certificate, family photos, or other evidence.
+3.  Sponsor’s Employment or Business Proof - employment letter, pay slips, business registration, or tax documents.
 4.  Sponsor’s Passport Copy or ID.
 
 All documents should be clear, notarized where possible, and translated into English if needed.
@@ -79,9 +79,9 @@ If your sponsor has genuine funds but needs to show a stronger, more liquid bala
 *   Placement of funds under lien/mandate for the visa period.
 *   Full documentation including funding letters and narrations tailored for IRCC.
 
-At Proof of Fund NG, we specialize in supporting sponsor accounts for Canada study permits. We work only with CBN-licensed partners to create verifiable, bank-generated records that strengthen your application.
+At POF NG by Clearato Global, we specialize in supporting sponsor accounts for Canada study permits. We work only with CBN-licensed partners to create verifiable, bank-generated records that strengthen your application.
 
-[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline — we will provide clear, tailored options.
+[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline, we will provide clear, tailored options.
 
 ### Step-by-Step Guide to Prepare Sponsor Documents
 
@@ -94,14 +94,14 @@ At Proof of Fund NG, we specialize in supporting sponsor accounts for Canada stu
 
 ### Ready to Submit a Strong Sponsor Package for Your Canada Study Permit?
 
-At Proof of Fund NG, we have helped hundreds of Nigerian students and their families prepare credible sponsor bank statements and complete financial packages for successful [Canada study permit](/proof-of-funds-for-canada-student-visa-from-nigeria-complete-guide) applications. Our services include:
+At POF NG by Clearato Global, we have helped hundreds of Nigerian students and their families prepare credible sponsor bank statements and complete financial packages for successful [Canada study permit](/proof-of-funds-for-canada-student-visa-from-nigeria-complete-guide) applications. Our services include:
 
 *   Fast, transparent funding of sponsor accounts
 *   Customized documentation for IRCC
 *   Guidance on combining sponsor statements with GIC or other proofs
 *   Competitive rates and dedicated support
 
-[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline — we will provide clear, tailored options.
+[Chat with us on WhatsApp](https://wa.me/2348103669924) for a free consultation. Share your sponsor details, required amount, and timeline, we will provide clear, tailored options.
 
 Don’t let weak financial documentation derail your Canadian study dream. Build a professional and convincing sponsor package the right way.
 

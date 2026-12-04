@@ -58,7 +58,7 @@ One of the most important requirements for a Polish visa is proving you have eno
 
 The Polish authorities need assurance that you won’t become a financial burden on their state.
 
-But what if you don’t have the required amount sitting in your account? This is where we, at Proof of Fund NG, can help.
+But what if you don’t have the required amount sitting in your account? This is where we, at POF NG by Clearato Global, can help.
 
 We connect you with trusted financial partners who can provide authentic, verifiable POF documents that meet the embassy’s strict standards. Our process is fast, secure, and designed to ensure your application succeeds.
 
@@ -93,7 +93,7 @@ Processing times vary, so have your documents ready.
 ### Ready to Make Your Move?
 Moving to Poland from Nigeria is an achievable goal with careful planning. From choosing your visa route to gathering your documents and settling in, each step brings you closer to your new life in Europe.
 
-The financial proof requirement is often the biggest challenge, but it doesn’t have to be a deal-breaker. [Contact Proof of Fund NG](/), we specialize in providing the support you need to confidently meet this requirement.
+The financial proof requirement is often the biggest challenge, but it doesn’t have to be a deal-breaker. [Contact POF NG by Clearato Global](/), we specialize in providing the support you need to confidently meet this requirement.
 
 Contact us today to get a free quote and let us help make your journey to Poland stress-free.
 

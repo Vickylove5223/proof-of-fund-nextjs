@@ -1,14 +1,14 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'How We Work | Proof of Funds Nigeria',
-  description: 'Learn about the 3 easy steps to get your Proof of Funds sorted in 24-48 hours.',
+  title: 'How We Work',
+  description: 'Learn about the 3 easy steps to get your Proof of Funds sorted in 24-48 hours with POF NG by Clearato Global.',
   alternates: {
     canonical: 'https://proofoffund.com.ng/step-guides',
   },
   openGraph: {
-    title: 'How We Work | Proof of Funds Nigeria',
-    description: 'Learn about the 3 easy steps to get your Proof of Funds sorted in 24-48 hours.',
+    title: 'How We Work | POF NG by Clearato Global',
+    description: 'Learn about the 3 easy steps to get your Proof of Funds sorted in 24-48 hours with POF NG by Clearato Global.',
     url: 'https://proofoffund.com.ng/step-guides',
   }
 };

@@ -30,24 +30,24 @@ These actions are considered misrepresentation or deception under most immigrati
 
 ### Major Consequences of Fake Proof of Funds
 
-1. Immediate Visa Refusal — Your current application will be rejected. Embassies frequently verify statements directly with banks or use AI tools to detect alterations. A refusal on financial grounds or deception is recorded permanently.
+1. Immediate Visa Refusal - Your current application will be rejected. Embassies frequently verify statements directly with banks or use AI tools to detect alterations. A refusal on financial grounds or deception is recorded permanently.
 
 2. Long-Term or Permanent Travel Bans
 
-*   UK ([UKVI](https://www.gov.uk/browse/visas-immigration)): Up to 10-year ban on re-entry for deception/fake documents. Future UK applications are automatically refused.
-*   Canada ([IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html)): Minimum 5-year ban, possible permanent record of fraud. This can affect permanent residence, citizenship, and even removal from Canada if already there.
-*   USA: Often results in permanent (lifetime) ban under immigration fraud rules.
-*   Other Countries (Schengen, Australia, Russia, etc.): Information is frequently shared between countries, leading to broader travel restrictions.
+   *   UK ([UKVI](https://www.gov.uk/browse/visas-immigration)): Up to 10-year ban on re-entry for deception/fake documents. Future UK applications are automatically refused.
+   *   Canada ([IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html)): Minimum 5-year ban, possible permanent record of fraud. This can affect permanent residence, citizenship, and even removal from Canada if already there.
+   *   USA: Often results in permanent (lifetime) ban under immigration fraud rules.
+   *   Other Countries (Schengen, Australia, Russia, etc.): Information is frequently shared between countries, leading to broader travel restrictions.
 
-3. Damage to Future Applications — Any future visa applications (even to different countries) become extremely difficult. You will have to disclose the previous refusal and explain it — which is rarely accepted once deception is established.
+3. Damage to Future Applications - Any future visa applications (even to different countries) become extremely difficult. You will have to disclose the previous refusal and explain it, which is rarely accepted once deception is established.
 
 4. Legal and Criminal Consequences
 
-*   Possible arrest or investigation by Nigerian authorities (e.g., Police Special Fraud Unit has arrested hundreds for fake visa documents).
-*   In destination countries: Fines, deportation, or criminal charges if discovered after arrival.
-*   Blacklisting that affects family members or sponsors in some cases.
+   *   Possible arrest or investigation by Nigerian authorities (e.g., Police Special Fraud Unit has arrested hundreds for fake visa documents).
+   *   In destination countries: Fines, deportation, or criminal charges if discovered after arrival.
+   *   Blacklisting that affects family members or sponsors in some cases.
 
-5. Financial Loss — You lose application fees, agent charges, flight bookings, and time. Reapplying after a ban is expensive and often unsuccessful.
+5. Financial Loss - You lose application fees, agent charges, flight bookings, and time. Reapplying after a ban is expensive and often unsuccessful.
 
 ### How Embassies Detect Fake or Backdated Statements
 
@@ -61,7 +61,7 @@ For the full breakdown of the verification process, read [how embassies verify b
 
 ### Real Stories and Warnings from Embassies
 
-Many applicants have reported refusals even when agents acted without their full knowledge — you remain responsible for your application. This applies to every destination: there is no country where a fake or backdated statement is a safe route, and any provider claiming otherwise is selling you a ban.
+Many applicants have reported refusals even when agents acted without their full knowledge, you remain responsible for your application. This applies to every destination: there is no country where a fake or backdated statement is a safe route, and any provider claiming otherwise is selling you a ban.
 
 The immediate and long-term consequences of submitting fraudulent POF include:
 
@@ -79,15 +79,20 @@ Instead of risking everything with fake documents, use compliant temporary fundi
 *   Clear funding letters and Source of Funds explanations
 *   Transparent process that strengthens rather than risks your application
 
-At [Proof of Fund NG](/), we provide legitimate, verifiable Proof of Funds that thousands of Nigerians have used successfully for UK, Canada, and other destinations. If your problem is missing account *history*, the legal fix is building real history forward — often in as little as 28 days for UK routes. We explain exactly how in [why backdated statements fail and what works instead](/backdated-bank-statement-for-visa-in-nigeria-why-it-fails-and-what-works).
+At [POF NG by Clearato Global](/), we provide legitimate, verifiable Proof of Funds that thousands of Nigerians have used successfully for UK, Canada, and other destinations. If your problem is missing account *history*, the legal fix is building real history forward, often in as little as 28 days for UK routes. We explain exactly how in [why backdated statements fail and what works instead](/backdated-bank-statement-for-visa-in-nigeria-why-it-fails-and-what-works).
 
 ### Final Advice: Protect Your Future
 
-The short-term temptation of fake POF or backdated statements is never worth the lifelong consequences. A genuine, well-documented application — even if it takes longer — gives you the best chance of success and keeps your immigration record clean.
+The short-term temptation of fake POF or backdated statements is never worth the lifelong consequences. A genuine, well-documented application, even if it takes longer, gives you the best chance of success and keeps your immigration record clean.
 
-Message Proof of Fund NG today on WhatsApp at 08103669924 for a free consultation. Tell us your destination, the amount required, and your timeline, and we will guide you on the legitimate options available for your specific situation. You can also estimate your requirement with the [proof of funds calculator](/proof-of-fund-calculator).
+Message POF NG by Clearato Global today on WhatsApp at 08103669924 for a free consultation. Tell us your destination, the amount required, and your timeline, and we will guide you on the legitimate options available for your specific situation. You can also estimate your requirement with the [proof of funds calculator](/proof-of-fund-calculator).
 
 Don’t gamble with your future. Choose credibility and increase your visa approval chances the right way.
+
+
+### Recommended POF Guides
+
+*   [How to Get Proof of Funds in Nigeria (Nairaland Consensus)](/how-to-get-proof-of-funds-in-nigeria-nairaland)
 
 Prefer an in-person meeting?
 You can also visit us at our office:

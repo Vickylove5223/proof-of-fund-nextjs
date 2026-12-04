@@ -2,14 +2,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | Proof of Funds Nigeria',
-  description: 'Contact Proof of Funds Nigeria for inquiries, support, and fast processing of your proof of funds. We are available to help you meet your financial requirements.',
+  title: 'Contact Us',
+  description: 'Contact POF NG by Clearato Global for inquiries, support, and fast processing of your proof of funds in Nigeria. We are available to help you meet your financial requirements.',
   alternates: {
     canonical: '/contact',
   },
   openGraph: {
-    title: 'Contact Us | Proof of Funds Nigeria',
-    description: 'Get in touch with Proof of Funds Nigeria. We process 100% verifiable proof of funds within 24-48 hours.',
+    title: 'Contact Us | POF NG by Clearato Global',
+    description: 'Get in touch with POF NG by Clearato Global. We process 100% verifiable proof of funds within 24-48 hours.',
     url: 'https://proofoffund.com.ng/contact',
   },
 };
@@ -17,12 +17,12 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
-  name: 'Contact Proof of Funds Nigeria',
-  description: 'Contact Proof of Funds Nigeria for fast, reliable, and verifiable proof of funds.',
+  name: 'Contact POF NG by Clearato Global',
+  description: 'Contact POF NG by Clearato Global for fast, reliable, and verifiable proof of funds.',
   url: 'https://proofoffund.com.ng/contact',
   mainEntity: {
     '@type': 'Organization',
-    name: 'Proof of Funds Nigeria',
+    name: 'POF NG by Clearato Global',
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+234-810-366-9924',

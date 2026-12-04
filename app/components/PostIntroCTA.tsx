@@ -5,13 +5,13 @@ export default function PostIntroCTA() {
   return (
     <div className="bg-[#2E1499]/5 border border-[#2E1499]/10 rounded-2xl p-6 md:p-8 mb-10 text-[#120E00]">
       <p className="text-lg leading-relaxed mb-4">
-        Every year, thousands of Nigerians require <strong>Proof of Fund (POF)</strong> for different purposes — from studying abroad, securing immigration visas, to winning business contracts and tenders.
+        Every year, thousands of Nigerians require <strong>Proof of Fund (POF)</strong> for different purposes, from studying abroad, securing immigration visas, to winning business contracts and tenders.
       </p>
       <p className="text-lg leading-relaxed mb-4">
         In all these cases, you must provide <strong>verifiable financial evidence</strong> that you have the required funds. But the process can be stressful, confusing, and time-sensitive.
       </p>
       <p className="text-lg leading-relaxed mb-8">
-        That's where <strong>POF NG</strong> comes in. We provide <strong>legitimate, verifiable Proof of Fund and investment certificate documents</strong> tailored to your specific needs:
+        That's where <strong>POF NG by Clearato Global</strong> comes in. We provide <strong>legitimate, verifiable Proof of Fund and investment certificate documents</strong> tailored to your specific needs:
       </p>
       
       <div className="flex flex-col sm:flex-row gap-4">

@@ -25,7 +25,7 @@ Many Nigerian applications are refused due to insufficient or poorly presented P
 For courses lasting more than 8 months (most degree programs):
 
 *   Living expenses: Minimum €10,000 for the first academic year
-*   Tuition fees: Evidence of payment (full or at least the required deposit — often up to €6,000 before visa approval)
+*   Tuition fees: Evidence of payment (full or at least the required deposit, often up to €6,000 before visa approval)
 *   Subsequent years: Proof that you or your sponsor can access an additional €10,000 per year + course fees
 
 For shorter courses (less than 8 months): €833 per month or €6,665 maximum. Total Example for a Single Nigerian Student (1-year program):
@@ -89,7 +89,7 @@ Many genuine students use legitimate temporary funding services to meet the requ
 *   Full set of bank statements and official funding letters
 *   Support for both personal and sponsor accounts
 
-At Proof of Fund NG, we specialize in helping Nigerian students prepare credible POF packages tailored for Ireland student visas. Our process ensures clean, verifiable documentation that satisfies Irish immigration standards.
+At POF NG by Clearato Global, we specialize in helping Nigerian students prepare credible POF packages tailored for Ireland student visas. Our process ensures clean, verifiable documentation that satisfies Irish immigration standards.
 
 ### Step-by-Step Tips to Strengthen Your Ireland POF Application
 
@@ -98,11 +98,11 @@ At Proof of Fund NG, we specialize in helping Nigerian students prepare credible
 3.  Gather 6 months of clean bank statements from a top commercial bank
 4.  Prepare a detailed sponsorship letter and Source of Funds explanation if using a sponsor
 5.  Combine multiple sources where possible (personal savings + sponsor support)
-6.  Avoid unexplained large deposits — provide clear supporting documents
+6.  Avoid unexplained large deposits - provide clear supporting documents
 
 ### Ready to Secure Strong Proof of Funds for Your Ireland Student Visa?
 
-At Proof of Fund NG, we have helped many Nigerian students successfully meet Ireland’s financial requirements with legitimate, CBN-compliant Proof of Funds.
+At POF NG by Clearato Global, we have helped many Nigerian students successfully meet Ireland’s financial requirements with legitimate, CBN-compliant Proof of Funds.
 
 *   Fast funding in top accepted banks
 *   Transparent lien/mandate process
@@ -110,7 +110,7 @@ At Proof of Fund NG, we have helped many Nigerian students successfully meet Ire
 *   Guidance on Source of Funds and sponsor documents
 *   Competitive rates
 
-Contact us today via WhatsApp or our website for a free consultation. Tell us your course duration, tuition amount, preferred bank, and timeline — we will provide clear options and pricing tailored for your Ireland student visa application. Don’t risk refusal due to financial documentation. Build a professional and convincing Proof of Funds the right way and boost your chances of approval.
+Contact us today via WhatsApp or our website for a free consultation. Tell us your course duration, tuition amount, preferred bank, and timeline, we will provide clear options and pricing tailored for your Ireland student visa application. Don’t risk refusal due to financial documentation. Build a professional and convincing Proof of Funds the right way and boost your chances of approval.
 
 Prefer an in-person meeting?
 You can also visit us at our office:

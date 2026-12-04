@@ -1,10 +1,11 @@
 ---
-title: 'Gift Deed for Canada POF & Source of Funds Explanation in Nigeria'
+title: Gift Deed for Canada POF & Source of Funds Explanation in Nigeria
 slug: gift-deed-canada-pof-source-of-funds-nigeria
 type: post
-description: 'Using a sponsor for your Canada visa? Learn how a Gift Deed acts as a source of funds explanation to prevent IRCC visa refusal over sudden deposits.'
-seo_title: 'Gift Deed for Canada POF & Source of Funds Explanation'
+description: Using a sponsor for your Canada visa? Learn how a Gift Deed acts as a source of funds explanation to prevent IRCC visa refusal over sudden deposits.
+seo_title: Gift Deed for Canada POF & Source of Funds Explanation
 image: /wp-content/uploads/2025/02/tourist-carrying-baggage_23-2151747389.jpg
+date: '2025-11-27T12:00:00.000Z'
 ---
 One of the strictest checks performed by the [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) (Immigration, Refugees and Citizenship Canada) is verifying the "Source of Funds." If a large sum of money suddenly appears in your bank account, the IRCC will suspect it is a temporary loan meant only to deceive them. 
 
@@ -27,21 +28,21 @@ A standard letter typed on your laptop and signed by your uncle is not sufficien
 2. Court Affidavit: You and the donor must take the drafted document to a recognized court in Nigeria (such as a High Court or Magistrate Court) to swear an affidavit. The document is then stamped and signed by a Commissioner for Oaths.
 3. Attachment: When submitting your visa application, you must attach this sworn Gift Deed alongside your bank statement. 
 
-*(Please note: Proof of Fund NG is a financial agency. We provide the actual funding for your account, but we do not provide supporting legal documents. You will need to hire a lawyer to draft your Gift Deed and swear the affidavit in court).*
+*(Please note: POF NG by Clearato Global is a financial agency. We provide the actual funding for your account, but we do not provide supporting legal documents. You will need to hire a lawyer to draft your Gift Deed and swear the affidavit in court).*
 
-![Proof of Fund NG: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)
+![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)
 
 ### Why You Need Real Liquid Cash
 
 Even with a flawless Gift Deed, if the money on your bank statement is sitting in a low-trust [microfinance bank](/why-you-should-never-use-a-microfinance-bank-for-your-study-visa-proof-of-funds) or you submitted an edited PDF, the IRCC will reject your application. The funds must be genuinely verifiable.
 
  Stop risking your visa approval with fake bank statements!
-Proof of Fund NG provides 100% verifiable bank statements from top commercial banks.
+POF NG by Clearato Global provides 100% verifiable bank statements from top commercial banks.
  Call: [08103669924](tel:08103669924) |  WhatsApp: [Message us now](https://wa.me/2348103669924)
 
-### Secure Your Funding with Proof of Fund NG
+### Secure Your Funding with POF NG by Clearato Global
 
-Once you have arranged for your lawyer to draft your Gift Deed, Proof of Fund NG handles the actual financial heavy lifting. 
+Once you have arranged for your lawyer to draft your Gift Deed, POF NG by Clearato Global handles the actual financial heavy lifting. 
 
 We process funding from ₦3 Million up to over ₦500 Million into Tier-1 Commercial Banks (Globus, Parallex, Zenith, Fidelity). We deposit real, liquid cash into your account so that when the IRCC calls the bank to verify your Gift Deed funds, the bank confirms that every single Naira is sitting safely in your account.
 
@@ -50,7 +51,7 @@ Call or WhatsApp us immediately to get your account funded:
  Call us directly: [08103669924](tel:08103669924)  
  Chat with us on WhatsApp: [Click here to chat instantly](https://wa.me/2348103669924)  
 
-*Proof of Fund NG is your trusted partner for fast, secure, and hassle-free Proof of Funds in Nigeria.*
+*POF NG by Clearato Global is your trusted partner for fast, secure, and hassle-free Proof of Funds in Nigeria.*
 
 Prefer an in-person meeting?
 You can also visit us at our office:

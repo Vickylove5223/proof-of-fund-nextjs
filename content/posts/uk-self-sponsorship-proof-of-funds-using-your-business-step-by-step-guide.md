@@ -11,7 +11,7 @@ image: /wp-content/uploads/2025/02/colleagues-studying-together-university-libra
 
 One of the most common questions I receive is: "Henry, what do you think about proof of funds for self-sponsorship? Does my business need to be earning £80,000, £100,000, or £150,000 to be eligible for self-sponsorship?"
 
-![Proof of Fund NG | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/visa-application-composition-with-europe-america-flag_23-2149117810.jpg)
+![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/visa-application-composition-with-europe-america-flag_23-2149117810.jpg)
 
 
 

@@ -19,7 +19,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="min-h-screen bg-[#F3F0FF] text-[#120E00] font-sans">
+    <div className="min-h-screen bg-[#F3F0FF] text-[#120E00] font-sans">
       {/* 1. Hero Section */}
       <section className="bg-[#2E1499] text-white pt-20 pb-24 md:pt-0 md:pb-0 px-6 relative overflow-hidden">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -28,7 +28,7 @@ export default function Home() {
               Trusted Proof of<br/>Funds Agent in<br/>Nigeria
             </h1>
             <p className="text-lg text-indigo-100 mb-8 max-w-lg">
-              We process low interest and highly verifiable POF loans for processing visas.
+              POF NG by Clearato Global (Victoria Island, Lagos) processes low-interest, 100% verifiable commercial bank POF loans within 24 to 48 hours for visas and business nationwide.
             </p>
             <div className="flex flex-col items-start gap-6">
               <a href="https://wa.link/a8pskc" target="_blank" rel="noopener noreferrer" className="bg-[#120E00] hover:bg-black text-white px-8 py-4 rounded font-medium border border-white/20 transition-all text-sm tracking-wider inline-flex items-center gap-2 w-fit">
@@ -138,7 +138,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { name: "Ayo B.", handle: "@ayob_", text: "\"I recommend POFNG to every JAPA hunter in Nigeria because they are the most Affordable and Straight forward Agent in Nigeria.\"", date: "10:24 AM · Jul 20, 2026" },
+              { name: "Ayo B.", handle: "@ayob_", text: "\"I recommend POF NG by Clearato Global to every JAPA hunter in Nigeria because they are the most Affordable and Straight forward Agent in Nigeria.\"", date: "10:24 AM · Jul 20, 2026" },
               { name: "Chika N.", handle: "@chikan", text: "\"Fastest POF service I have ever used. Got my account funded in less than 24 hours. Highly recommended for students!\"", date: "2:15 PM · Aug 05, 2026" },
               { name: "Oluwaseun D.", handle: "@seun_d", text: "\"Their customer service is top notch. They guided me through the whole visa financial requirement process effortlessly.\"", date: "9:30 AM · Sep 12, 2026" },
               { name: "Emeka U.", handle: "@emeka_u", text: "\"Genuine and verifiable proof of funds. My UK business visa was approved without any financial document issues.\"", date: "4:45 PM · Oct 01, 2026" }
@@ -149,7 +149,7 @@ export default function Home() {
                     <p className="font-bold text-slate-900 leading-tight">{item.name}</p>
                     <p className="text-slate-500 text-sm">{item.handle}</p>
                   </div>
-                  <img src="/logo.png" alt="POFNG" className="w-6 h-6 object-contain opacity-80" />
+                  <img src="/logo.png" alt="POF NG by Clearato Global" className="w-6 h-6 object-contain opacity-80" />
                 </div>
                 <p className="text-slate-800 text-base leading-normal mb-4 flex-grow">
                   {item.text}
@@ -190,7 +190,7 @@ export default function Home() {
       {/* 6. Video/Image Section */}
       <section className="pt-24 pb-12 px-6 bg-[#F3F0FF] overflow-hidden">
         <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-3xl font-serif font-bold text-[#120E00] mb-12">Learn How Proof of Fund (POF)<br/>Works — Step by step</h2>
+          <h2 className="text-3xl font-serif font-bold text-[#120E00] mb-12">Learn How Proof of Fund (POF)<br/>Works: Step by step</h2>
           <div className="relative rounded-3xl overflow-hidden border-[3px] border-[#120E00] shadow-[-12px_12px_0px_#120E00]">
             <img src="/pof-workflow.png" className="w-full h-auto object-cover" alt="Proof of Funds Detailed Process" />
           </div>
@@ -234,6 +234,50 @@ export default function Home() {
             </div>
           </div>
           
+          <div className="mt-14 bg-white rounded-3xl p-8 border-[3px] border-[#120E00] shadow-[-8px_8px_0px_#120E00]">
+            <h3 className="text-xl md:text-2xl font-serif font-bold text-[#120E00] mb-6 text-center">
+              Essential POF Guides by Location, Rate & Bank
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm font-semibold">
+              <Link href="/best-proof-of-funds-company-in-lagos-nigeria" className="text-[#2E1499] hover:underline">
+                Proof of Funds Company in Lagos for Visa →
+              </Link>
+              <Link href="/proof-of-funds-in-abuja-fct-nigeria" className="text-[#2E1499] hover:underline">
+                Proof of Funds Companies in Abuja (FCT) →
+              </Link>
+              <Link href="/10-cheapest-proof-of-funds-pof-services-in-nigeria" className="text-[#2E1499] hover:underline">
+                10 Cheapest POF Services in Nigeria →
+              </Link>
+              <Link href="/cheapest-proof-of-funds-in-nigeria-nairaland-guide" className="text-[#2E1499] hover:underline">
+                Cheapest Proof of Funds Nairaland Guide →
+              </Link>
+              <Link href="/how-to-get-proof-of-funds-in-nigeria-nairaland" className="text-[#2E1499] hover:underline">
+                How to Get POF in Nigeria (Nairaland) →
+              </Link>
+              <Link href="/globus-bank-proof-of-funds-nairaland" className="text-[#2E1499] hover:underline">
+                Globus Bank Proof of Funds Nairaland →
+              </Link>
+              <Link href="/proof-of-funds-in-nigeria-example" className="text-[#2E1499] hover:underline">
+                Proof of Funds Example & Samples →
+              </Link>
+              <Link href="/easify-fund-proof-of-funds-nigeria-review-alternatives" className="text-[#2E1499] hover:underline">
+                Easify Fund & POF Alternatives →
+              </Link>
+              <Link href="/proof-of-funds-letter-example-and-pdf-template" className="text-[#2E1499] hover:underline">
+                Proof of Funds Letter Example & PDF →
+              </Link>
+              <Link href="/proof-of-funds-definition-importance-how-to-get-yours" className="text-[#2E1499] hover:underline">
+                Proof of Funds Meaning & Guide →
+              </Link>
+              <Link href="/bank-statement-requirements-canada-vs-uk-vs-schengen-visa" className="text-[#2E1499] hover:underline">
+                Bank Statement Rules: Canada, UK & EU →
+              </Link>
+              <Link href="/what-documents-can-be-used-as-proof-of-funds" className="text-[#2E1499] hover:underline">
+                Proof of Funds Documents Checklist →
+              </Link>
+            </div>
+          </div>
+
           <div className="mt-16 text-center">
             <Link href="/guides" className="inline-block bg-white text-[#120E00] border-[3px] border-[#120E00] shadow-[-6px_6px_0px_#120E00] hover:shadow-none hover:translate-x-[-6px] hover:translate-y-[6px] transition-all font-bold uppercase tracking-widest py-4 px-10 rounded-full">
               VIEW MORE POSTS
@@ -285,6 +329,6 @@ export default function Home() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

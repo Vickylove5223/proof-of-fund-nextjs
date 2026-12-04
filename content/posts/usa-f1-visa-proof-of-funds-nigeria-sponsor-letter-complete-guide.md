@@ -17,7 +17,7 @@ Many Nigerian applicants face refusals due to weak financial documentation or po
 
 ### USA F1 Visa Proof of Funds Requirements
 
-> *"One of our clients was so stressed about their [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because their bank statement wasn't ready. They thought their dreams of studying abroad were over. They reached out to us for proof of funds assistance, and within 48 hours, their financial documents were perfectly structured. Their visa was approved last month, and they are now studying in London! Don't let financial requirements hold you back—get the right help today."*
+> *"One of our clients was so stressed about their [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because their bank statement wasn't ready. They thought their dreams of studying abroad were over. They reached out to us for proof of funds assistance, and within 48 hours, their financial documents were perfectly structured. Their visa was approved last month, and they are now studying in London! Don't let financial requirements hold you back, get the right help today."*
 
 You must show sufficient funds to cover:
 
@@ -75,7 +75,7 @@ Example 1: Parent Sponsoring Child Date: \[Insert Date\] To Whom It May Concern,
 
 ### How proofoffund.com.ng Helps with F1 Visa POF & Sponsor Documentation
 
-[Proof of Fund NG](/) can fund your account with transparent lien/mandate arrangements. Our team also provides guidance on sponsor letters and full documentation packages tailored for the US Embassy in Nigeria.
+[POF NG by Clearato Global](/) can fund your account with transparent lien/mandate arrangements. Our team also provides guidance on sponsor letters and full documentation packages tailored for the US Embassy in Nigeria.
 
 ### Step-by-Step Tips for Strong F1 Financial Package
 
@@ -90,27 +90,27 @@ To qualify for a US student visa, you must prove you have liquid funds to cover 
 
 You can meet this requirement using one or a combination of the following reliable sources:
 
-1\. Liquid Bank Statements
+1. Liquid Bank Statements
 
-*   What it is: Savings or checking account statements under your name or your sponsor’s name.
-*   Requirements: Statements must be recent (dated within the last 3 to 6 months) and printed on official bank stationery showing readily available, accessible funds.
+   *   What it is: Savings or checking account statements under your name or your sponsor’s name.
+   *   Requirements: Statements must be recent (dated within the last 3 to 6 months) and printed on official bank stationery showing readily available, accessible funds.
 
-2\. Education Loans
+2. Education Loans
 
-*   What it is: An official sanction or approval letter from a recognized bank or international student lender.
-*   Requirements: The letter must explicitly state your name, the approved loan amount, and confirm the loan is fully approved (not just an application).
+   *   What it is: An official sanction or approval letter from a recognized bank or international student lender.
+   *   Requirements: The letter must explicitly state your name, the approved loan amount, and confirm the loan is fully approved (not just an application).
 
-3\. Scholarships or Financial Aid
+3. Scholarships or Financial Aid
 
-*   What it is: An official award letter from your U.S. university or an external organization.
-*   Requirements: The letter must detail your exact name, the value of the award, and the period of coverage.
+   *   What it is: An official award letter from your U.S. university or an external organization.
+   *   Requirements: The letter must detail your exact name, the value of the award, and the period of coverage.
 
-4\. Sponsorship Documentation
+4. Sponsorship Documentation
 
-*   What it is: If someone else is paying for your education (e.g., parents), they are considered your sponsor.
-*   Requirements: They must provide an Affidavit of Support (such as Form I-134) confirming their commitment to cover your expenses, along with their recent bank statements and proof of income.
+   *   What it is: If someone else is paying for your education (e.g., parents), they are considered your sponsor.
+   *   Requirements: They must provide an Affidavit of Support (such as Form I-134) confirming their commitment to cover your expenses, along with their recent bank statements and proof of income.
 
- Next Steps Checklist
+#### Next Steps Checklist
 
 1.  Locate Form I-20: Find the exact estimated annual cost of attendance on your university-issued Form I-20.
 2.  Gather Documents: Organize all your financial proof into a folder to carry with you to the visa interview at the U.S. embassy.
@@ -118,14 +118,14 @@ You can meet this requirement using one or a combination of the following reliab
 
 ### Ready to Prepare Strong Proof of Funds and Sponsor Letter for Your F1 Visa?
 
-At Proof of Fund NG, we have helped many Nigerian students build professional, embassy-friendly financial packages for successful US F1 visa applications.
+At POF NG by Clearato Global, we have helped many Nigerian students build professional, embassy-friendly financial packages for successful US F1 visa applications.
 
 *   Fast funding in trusted banks
 *   Guidance on sponsor letters and full documentation
 *   Transparent and compliant process
 *   Competitive rates
 
-Contact us today via WhatsApp or our website for a free consultation. Share your I-20 details, sponsor information, and preferred bank — we will provide tailored options and support for your F1 visa application. Don’t leave your US student visa to chance. Build a strong, well-documented financial case with professional help.
+Contact us today via WhatsApp or our website for a free consultation. Share your I-20 details, sponsor information, and preferred bank, we will provide tailored options and support for your F1 visa application. Don’t leave your US student visa to chance. Build a strong, well-documented financial case with professional help.
 
 Prefer an in-person meeting?
 You can also visit us at our office:

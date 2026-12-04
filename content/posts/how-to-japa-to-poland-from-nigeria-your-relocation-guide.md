@@ -11,13 +11,13 @@ Are you thinking about moving to Poland from Nigeria? You are not alone.
 
 Many Nigerians are choosing Poland for new opportunities and a different way of life. The process of moving abroad, or 'JAPA' as many call it, can seem hard.
 
-![Proof of Fund NG | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/visa-application-composition-with-europe-america-flag_23-2149117810.jpg)
+![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/visa-application-composition-with-europe-america-flag_23-2149117810.jpg)
 
 
 
 But we are here to help.
 
-> *"My [Canada express entry](/proof-of-funds-for-canada-express-entry-2026) application was almost ruined because of insufficient funds. A friend recommended this platform, and I honestly couldn't believe how smooth the process was. They helped me structure a verifiable POF that the embassy accepted without a single question. I just got my passport request!"* — Ngozi E., Abuja
+> *"My [Canada express entry](/proof-of-funds-for-canada-express-entry-2026) application was almost ruined because of insufficient funds. A friend recommended this platform, and I honestly couldn't believe how smooth the process was. They helped me structure a verifiable POF that the embassy accepted without a single question. I just got my passport request!"* - Ngozi E., Abuja
 
 This guide will show you how to move to Poland from Nigeria, step by step. We will make the process simple and clear for you.
 
@@ -73,7 +73,7 @@ Many visas are rejected because the POF is not correct.
 
 This document proves your financial stability. It tells the embassy you will not become a burden on their country.
 
-Getting this right is key to getting your visa approved. If you need help with this, we at Proof of Fund NG are experts.
+Getting this right is key to getting your visa approved. If you need help with this, we at POF NG by Clearato Global are experts.
 
 We connect you with trusted financial partners to provide the documents you need. You can [learn how Proof of Funds works](/learn-how-proof-of-fund-pof-works-in-nigeria-step-by-step-guide) on our website.
 
@@ -117,7 +117,7 @@ Remember to choose the right visa, gather your documents carefully, and pay spec
 
 With good planning, your 'JAPA' journey to Poland can be smooth and successful. If you need reliable and fast help with your Proof of Funds, we are here for you.
 
-[Contact Proof of Fund NG](/) to get started with a trusted partner today.
+[Contact POF NG by Clearato Global](/) to get started with a trusted partner today.
 
 Prefer an in-person meeting?
 You can also visit us at our office:

@@ -7,24 +7,24 @@ import Navbar from './components/Navbar';
 export const metadata: Metadata = {
   metadataBase: new URL('https://proofoffund.com.ng'),
   title: {
-    default: 'Proof of Funds Nigeria | 100% Verifiable & Fast Processing',
-    template: '%s | Proof of Funds Nigeria'
+    default: 'POF NG by Clearato Global | 100% Verifiable Proof of Funds Nigeria',
+    template: '%s | POF NG by Clearato Global'
   },
-  description: 'We make it easy to meet financial requirements for visas, business, or education with fast processing (24-48 hours) and 100% verifiable proof of funds in Nigeria.',
+  description: 'POF NG by Clearato Global makes it easy to meet financial requirements for visas, business, or education with fast processing (24-48 hours) and 100% verifiable proof of funds in Nigeria.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Proof of Funds Nigeria | 100% Verifiable',
-    description: 'Get your proof of funds sorted in 24-48 hours. Fast, reliable, and verifiable for visa or business applications.',
+    title: 'POF NG by Clearato Global | 100% Verifiable Proof of Funds',
+    description: 'Get your proof of funds sorted in 24-48 hours with POF NG by Clearato Global. Fast, reliable, and verifiable for visa or business applications.',
     url: 'https://proofoffund.com.ng',
-    siteName: 'Proof of Funds Nigeria',
+    siteName: 'POF NG by Clearato Global',
     images: [
       {
         url: '/logo.png',
         width: 800,
         height: 600,
-        alt: 'POFNG Logo',
+        alt: 'POF NG by Clearato Global Logo',
       }
     ],
     locale: 'en_NG',
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Proof of Funds Nigeria',
-    description: 'Fast, reliable, and verifiable Proof of Funds in Nigeria (24-48 hours processing).',
+    title: 'POF NG by Clearato Global',
+    description: 'Fast, reliable, and verifiable Proof of Funds in Nigeria by POF NG by Clearato Global (24-48 hours processing).',
     images: ['/logo.png'],
   },
   icons: {
@@ -45,18 +45,30 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FinancialService',
-  name: 'Proof of Funds Nigeria',
+  name: 'POF NG by Clearato Global',
+  alternateName: ['POF NG', 'POFNG', 'Proof of Fund NG', 'Proof of Funds Nigeria', 'Clearato Global'],
   url: 'https://proofoffund.com.ng',
   logo: 'https://proofoffund.com.ng/logo.png',
-  description: 'Fast, reliable, and verifiable Proof of Funds in Nigeria for visa, business, and education applications.',
+  telephone: '+2348103669924',
+  email: 'info@proofoffund.com.ng',
+  description: 'Fast, reliable, and verifiable Proof of Funds in Nigeria provided by POF NG by Clearato Global for visa, business, and education applications.',
   address: {
     '@type': 'PostalAddress',
+    streetAddress: '161C Raufu Taylor Close, Off Idejo Street, Victoria Island',
+    addressLocality: 'Lagos',
+    addressRegion: 'Lagos',
     addressCountry: 'NG'
   },
+  openingHours: 'Mo-Fr 09:00-17:00',
   areaServed: 'NG',
+  parentOrganization: {
+    '@type': 'Organization',
+    name: 'Clearato Global',
+    url: 'https://clearato.com'
+  },
   provider: {
     '@type': 'Organization',
-    name: 'POFNG'
+    name: 'POF NG by Clearato Global'
   }
 };
 
@@ -72,7 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning className="bg-[#F3F0FF] text-slate-800 antialiased min-h-screen flex flex-col font-sans">
         {/* Top Banner */}
         <div className="bg-[#120E00] text-white text-center py-2.5 px-4 text-sm font-medium tracking-wide">
-          We can provide you a backdated bank statement depending on your needs.
+          Get 100% Verifiable Commercial Bank Proof of Funds (₦3M - ₦500M) in 24 to 48 Hours.
         </div>
 
         {/* Top Navbar */}
@@ -138,7 +150,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
           
           <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-white/60 font-medium">
-            <p>&copy; {new Date().getFullYear()} Proof of Funds Nigeria</p>
+            <p>&copy; {new Date().getFullYear()} POF NG by Clearato Global</p>
           </div>
         </footer>
         <div className="fixed bottom-6 right-6 z-[999] flex items-center gap-3 group">

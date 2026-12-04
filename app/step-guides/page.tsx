@@ -18,7 +18,7 @@ export default function HowWeWorkPage() {
     },
     { 
       q: "Who am I paying to?", 
-      a: "Clearato Global (the parent company of Proof of Fund NG). You can learn more about our parent company here: https://clearato.com/" 
+      a: "Clearato Global (the parent company behind POF NG by Clearato Global). You can learn more about our parent company here: https://clearato.com/" 
     },
     { 
       q: "Can I get an investment certificate?", 

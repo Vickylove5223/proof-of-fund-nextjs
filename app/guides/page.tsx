@@ -4,8 +4,8 @@ import { ChevronRight } from 'lucide-react';
 import BlogListClient from './BlogListClient';
 
 export const metadata = {
-  title: 'Insights & Updates | Proof of Funds Nigeria',
-  description: 'Read the latest guides and tips on obtaining Proof of Funds for your visa applications.',
+  title: 'Insights & Updates',
+  description: 'Read the latest guides and tips on obtaining Proof of Funds from POF NG by Clearato Global for your visa applications.',
   alternates: {
     canonical: '/guides',
   },
@@ -14,7 +14,7 @@ export const metadata = {
 export default function BlogList() {
   const posts = getAllPosts('posts');
 
-  // Strip heavy content — only send lightweight metadata to the client
+  // Strip heavy content - only send lightweight metadata to the client
   const lightPosts = posts.map(({ slug, meta }) => ({
     slug,
     meta: {

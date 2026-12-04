@@ -34,14 +34,14 @@ These are guidelines, not rules. What matters more than the raw figure is propor
 
 ## What Your Bank Statement Must Show
 
-1. 3–6 months of consistent history. Officers want to see your normal financial life — salary inflows, regular spending, a stable or growing balance.
+1. 3–6 months of consistent history. Officers want to see your normal financial life, salary inflows, regular spending, a stable or growing balance.
 2. No sudden large deposits. A lump sum that appears days before you apply is called "funds parking" and it is one of the fastest routes to refusal. If a genuine large inflow exists (land sale, contract payment), document its source. Our guide on [source of funds explanations](/source-of-funds-explanation-for-pof-loan-nigeria-samples-templates-expert-tips-2026) shows exactly how.
 3. A balance that never crashes to zero. Emptying the account right after printing the statement is checkable and disqualifying.
-4. Your name, account number, and bank stamp. Use a [bank that UK visa officers recognise and trust](/list-of-banks-that-provide-proof-of-funds-in-nigeria) — GTBank, Zenith, Access, UBA, and First Bank statements are processed without friction.
+4. Your name, account number, and bank stamp. Use a [bank that UK visa officers recognise and trust](/list-of-banks-that-provide-proof-of-funds-in-nigeria) - GTBank, Zenith, Access, UBA, and First Bank statements are processed without friction.
 
 ## Can Someone Sponsor Your UK Visit?
 
-Yes. A UK-based host or a relative can support your application, but you must include their bank statements, proof of their immigration status, and an invitation letter explaining the relationship and what they are covering. Even with a sponsor, officers still expect *you* to show personal funds and strong ties to Nigeria — employment, business, family, property.
+Yes. A UK-based host or a relative can support your application, but you must include their bank statements, proof of their immigration status, and an invitation letter explaining the relationship and what they are covering. Even with a sponsor, officers still expect *you* to show personal funds and strong ties to Nigeria, employment, business, family, property.
 
 ## Common Reasons Nigerian Visitor Applications Get Refused
 
@@ -55,13 +55,13 @@ For a deeper dive into refusals and how to prevent them, read our guide on the [
 
 ## Official Resources
 
-Always cross-check requirements on the official [UK government Standard Visitor visa page](https://www.gov.uk/standard-visitor) before applying — rules and fees change.
+Always cross-check requirements on the official [UK government Standard Visitor visa page](https://www.gov.uk/standard-visitor) before applying, rules and fees change.
 
 ## Need Your Bank Statement to Be Visa-Ready?
 
-If your account balance doesn't yet reflect what your trip requires, don't gamble with a weak application — and never use [fake or backdated statements](/consequences-of-fake-proof-of-funds-or-backdated-bank-statements-for-visa-applications-from-nigeria-2026), which lead to 10-year bans.
+If your account balance doesn't yet reflect what your trip requires, don't gamble with a weak application, and never use [fake or backdated statements](/consequences-of-fake-proof-of-funds-or-backdated-bank-statements-for-visa-applications-from-nigeria-2026), which lead to 10-year bans.
 
-At [Proof of Fund NG](/) we legitimately fund and structure proof of funds in top Nigerian banks, with full documentation that stands up to [UKVI](https://www.gov.uk/browse/visas-immigration) verification. Use our [proof of funds calculator](/proof-of-fund-calculator) to see exactly how much you need, or message us on Call/WhatsApp: 08103669924 for a free consultation.
+At [POF NG by Clearato Global](/) we legitimately fund and structure proof of funds in top Nigerian banks, with full documentation that stands up to [UKVI](https://www.gov.uk/browse/visas-immigration) verification. Use our [proof of funds calculator](/proof-of-fund-calculator) to see exactly how much you need, or message us on Call/WhatsApp: 08103669924 for a free consultation.
 
 Prefer an in-person meeting?
 You can also visit us at our office:

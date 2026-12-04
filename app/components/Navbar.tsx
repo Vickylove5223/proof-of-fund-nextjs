@@ -14,8 +14,11 @@ export default function Navbar() {
     <nav className="bg-[#F3F0FF] relative z-50">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
-        <Link href="/" onClick={closeMenu}>
-          <img src="/logo.png" alt="POFNG Logo" className="h-10 w-auto" />
+        <Link href="/" onClick={closeMenu} className="flex flex-col items-start">
+          <img src="/logo.png" alt="POF NG by Clearato Global Logo" className="h-8 md:h-9 w-auto" />
+          <span className="text-[10px] md:text-[11px] font-bold tracking-wider uppercase text-[#2E1499] mt-0.5 leading-none">
+            by Clearato Global
+          </span>
         </Link>
         
         {/* Desktop Menu */}

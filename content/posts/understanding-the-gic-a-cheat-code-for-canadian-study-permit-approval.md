@@ -9,7 +9,7 @@ image: /wp-content/uploads/2025/09/54393b20-44c6-4db1-b806-49c19fe2185f.jpg
 ---
 One of the most common reasons for a Canadian study permit refusal is "finances." Often, visa officers from countries like Nigeria are skeptical about the availability and source of funds in a standard bank statement.
 
-To solve this, [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) recommends the Guaranteed Investment Certificate (GIC). At [Proof of Fund NG](/), we advocate for the GIC because it provides the ultimate proof that your living expenses are already in Canada and ready to be used.
+To solve this, [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) recommends the Guaranteed Investment Certificate (GIC). At [POF NG by Clearato Global](/), we advocate for the GIC because it provides the ultimate proof that your living expenses are already in Canada and ready to be used.
 
 ![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](https://img.freepik.com/free-photo/male-manager-reviewing-data-clipboard_482257-119383.jpg)
 
@@ -53,13 +53,13 @@ These documents are your "golden tickets." Include them in your visa application
 
 ### Why Choose a GIC Over a Standard Statement?
 
-A GIC eliminates the "lack of trust" factor. It shows the visa officer that your money is not just "resting" in a Nigerian account to be withdrawn later—it is already in Canada.
+A GIC eliminates the "lack of trust" factor. It shows the visa officer that your money is not just "resting" in a Nigerian account to be withdrawn later, it is already in Canada.
 
 This significantly maximizes your chances of success, especially for Study Permit applications.
 
 ### Struggling to Raise the GIC Funds?
 
-Raising over $20,000 CAD plus tuition is a massive financial burden. If you are serious about your Canadian studies but lack the liquid cash to lock into a GIC, Proof of Fund NG can help.
+Raising over $20,000 CAD plus tuition is a massive financial burden. If you are serious about your Canadian studies but lack the liquid cash to lock into a GIC, POF NG by Clearato Global can help.
 
 We provide Proof of Funds services and financial assistance to ensure you have the required balance for your application into your naira account instead of GIC deposit to show you have the fund required for your visa type.
 
@@ -75,7 +75,7 @@ e the person is depositing the fund out of their own money to secure Canada visa
 
 *   [Official IRCC GIC Guidelines](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html%23financial-support)
 
-_Disclaimer: Proof of Fund NG provides financial support for documentation. We are not a bank or immigration legal firm.
+_Disclaimer: POF NG by Clearato Global provides financial support for documentation. We are not a bank or immigration legal firm.
 
 Please verify the current GIC amount on the official [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) website as rates are subject to change._
 

@@ -43,16 +43,16 @@ If you are a professional with skills that are in high demand in Ireland, the Cr
 
 To qualify, you need a job offer from an Irish employer for a role on this list, with a minimum annual salary of €32,000 (for most roles). This permit allows you to work in Ireland and eventually apply for long-term residency.
 
-![Proof of Fund NG: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/images/extracted/how-nigerians-can-japa-to-ireland-a-comprehensive-guide-4fd41de7cf.jpg)
+![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/images/extracted/how-nigerians-can-japa-to-ireland-a-comprehensive-guide-4fd41de7cf.jpg)
 
 ### The All-Important Proof of Funds (POF) Requirement
 Whether you are applying for a study or work visa, demonstrating sufficient financial capacity is non-negotiable. This is where many applicants face challenges.
 
 The Irish embassy needs to see that you can fund your stay without becoming a burden on the state. This is done through a document called Proof of Funds (POF).
 
-Sourcing a large sum of money and keeping it in your account for the required period can be difficult. That’s where we, at Proof of Fund NG, come in.
+Sourcing a large sum of money and keeping it in your account for the required period can be difficult. That’s where we, at POF NG by Clearato Global, come in.
 
-We connect you with trusted financial partners who can help you meet these requirements seamlessly. [Contact Proof of Fund NG](/) that is accepted by the Irish embassy.
+We connect you with trusted financial partners who can help you meet these requirements seamlessly. [Contact POF NG by Clearato Global](/) that is accepted by the Irish embassy.
 
 Our process is fast, secure, and designed to help you avoid the common pitfalls that lead to visa denials. We understand the specific requirements and ensure your documentation is perfect.
 
@@ -71,7 +71,7 @@ This includes your international passport, letter of acceptance from a school, o
 
 ### 3\. Secure Your Proof of Funds
 
-This is a critical step. Contact us at Proof of Fund NG to arrange for your verifiable financial documents.
+This is a critical step. Contact us at POF NG by Clearato Global to arrange for your verifiable financial documents.
 
 We can help you understand exactly [how Proof of Funds works](/learn-how-proof-of-fund-pof-works-in-nigeria-step-by-step-guide) to ensure you're fully prepared.
 
@@ -94,7 +94,7 @@ Moving to Ireland from Nigeria is a life-changing decision that requires careful
 
 The financial requirement, or Proof of Funds, is often the biggest hurdle, but it doesn't have to be.
 
-At Proof of Fund NG, we specialize in making this crucial step simple and stress-free. We provide fast, reliable, and embassy-approved POF solutions to help you achieve your goal.
+At POF NG by Clearato Global, we specialize in making this crucial step simple and stress-free. We provide fast, reliable, and embassy-approved POF solutions to help you achieve your goal.
 
 Let us handle the financial proof, so you can focus on starting your exciting new chapter in Ireland.
 

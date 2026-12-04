@@ -15,11 +15,11 @@ This requirement can feel daunting, but it doesn't have to be. The Japanese Emba
 
 > *"A client came to us after losing money to a fake [proof of funds provider](/10-best-proof-of-funds-providers-in-nigeria) online. They were devastated and skeptical. We guaranteed a verifiable, embassy-approved POF directly from a commercial bank. When their visa was approved, they couldn't stop thanking us for turning their nightmare into a success story."*
 
-> *"My [Canada express entry](/proof-of-funds-for-canada-express-entry-2026) application was almost ruined because of insufficient funds. A friend recommended this platform, and I honestly couldn't believe how smooth the process was. They helped me structure a verifiable POF that the embassy accepted without a single question. I just got my passport request!"* — Ngozi E., Abuja
+> *"My [Canada express entry](/proof-of-funds-for-canada-express-entry-2026) application was almost ruined because of insufficient funds. A friend recommended this platform, and I honestly couldn't believe how smooth the process was. They helped me structure a verifiable POF that the embassy accepted without a single question. I just got my passport request!"* - Ngozi E., Abuja
 
-At Proof of Fund NG, we help applicants like you meet this requirement every day, smoothly and securely.
+At POF NG by Clearato Global, we help applicants like you meet this requirement every day, smoothly and securely.
 
-To get Proof of Funds for a Japan visa in Nigeria, you need a bank statement showing sufficient funds to cover your flights, accommodation, and daily expenses for the duration of your stay. [Contact Proof of Fund NG](/) to arrange for the required amount to be shown in your account temporarily, ensuring your documents are authentic and verifiable by the embassy.
+To get Proof of Funds for a Japan visa in Nigeria, you need a bank statement showing sufficient funds to cover your flights, accommodation, and daily expenses for the duration of your stay. [Contact POF NG by Clearato Global](/) to arrange for the required amount to be shown in your account temporarily, ensuring your documents are authentic and verifiable by the embassy.
 
 ### Understanding Japan's Proof of Funds Requirement
 Proof of Funds is an official bank document that proves you can financially support yourself during your visit to Japan. It's not a loan; it's evidence of your financial stability.
@@ -49,7 +49,7 @@ Using our higher estimate of ¥800,000:
 
 ![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](/images/extracted/how-to-get-proof-of-funds-in-nigeria-for-japan-visa-21cbf8928a.jpg)
 
-### Step-by-Step Guide to Getting Your POF with Proof of Fund NG
+### Step-by-Step Guide to Getting Your POF with POF NG by Clearato Global
 What if you don't have that amount readily available in your account? This is where our service becomes invaluable.
 
 We provide a legitimate, verifiable, and stress-free way to meet the financial requirements. We connect you with verified finance partners who can help you arrange the funds.
@@ -80,11 +80,11 @@ Use an online currency converter to plan your finances accurately.
 ### Ready to Get Your Japan Visa?
 Securing your Proof of Funds for a Japan visa doesn't have to be a roadblock on your journey. By understanding the requirements, calculating the right amount, and using a trusted service, you can prepare a strong application.
 
-At Proof of Fund NG, we are committed to making your travel dreams a reality. We offer a fast, secure, and embassy-approved solution to your financial documentation needs.
+At POF NG by Clearato Global, we are committed to making your travel dreams a reality. We offer a fast, secure, and embassy-approved solution to your financial documentation needs.
 
 Let us handle the complexities so you can focus on planning your amazing trip to Japan.
 
-Contact Proof of Fund NG today for a free consultation and get your verifiable Proof of Funds within 72 hours!
+Contact POF NG by Clearato Global today for a free consultation and get your verifiable Proof of Funds within 72 hours!
 
 Prefer an in-person meeting?
 You can also visit us at our office:

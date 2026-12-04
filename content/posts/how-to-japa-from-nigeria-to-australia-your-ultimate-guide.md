@@ -17,7 +17,7 @@ Among the top destinations, Australia stands out with its vibrant economy, stunn
 
 We are here to guide you.
 
-> *"After two devastating visa refusals because of 'unclear source of funds', I knew I needed expert help. The team here didn't just give me the funds; they guided me on how to present a solid financial profile to the embassy. Third time's the charm—my visa was finally approved!"* — Blessing U., Enugu
+> *"After two devastating visa refusals because of 'unclear source of funds', I knew I needed expert help. The team here didn't just give me the funds; they guided me on how to present a solid financial profile to the embassy. Third time's the charm, my visa was finally approved!"* - Blessing U., Enugu
 
 Navigating the process of how to JAPA to Australia from Nigeria can seem complex, but with the right information and preparation, it is entirely achievable. This guide will break down the essential steps, focusing on the most popular pathways and highlighting critical requirements like Proof of Funds (POF).
 
@@ -76,7 +76,7 @@ This is where many applicants face challenges. Are you worried about meeting thi
 
 We can help.
 
-At Proof of Fund NG, we specialize in connecting you with reliable finance partners to secure verifiable and embassy-accepted Proof of Funds. We understand the specific [proof of funds requirements](/learn-about-proof-of-funds-requirements-in-nigeria) and ensure your documentation is perfect, preventing common mistakes that lead to rejection.
+At POF NG by Clearato Global, we specialize in connecting you with reliable finance partners to secure verifiable and embassy-accepted Proof of Funds. We understand the specific [proof of funds requirements](/learn-about-proof-of-funds-requirements-in-nigeria) and ensure your documentation is perfect, preventing common mistakes that lead to rejection.
 
 Our process is fast, secure, and designed to give you peace of mind.
 
@@ -105,13 +105,13 @@ The GTE is a personal statement where you must convince the immigration officer 
 A rejection can be heartbreaking and costly. To learn more about how to avoid these pitfalls, especially those related to financial proof, you can read our guide on [why visa applications get rejected because of POF](/why-visa-applications-get-rejected-because-of-pof-learn-how-to-avoid-it).
 
 ### Your Australian Dream Awaits
-The journey to JAPA from Nigeria to Australia requires careful planning and attention to detail, but the rewards are immense. au/) to securing your visa—you can successfully begin your new chapter Down Under.
+The journey to JAPA from Nigeria to Australia requires careful planning and attention to detail, but the rewards are immense. au/) to securing your visa, you can successfully begin your new chapter Down Under.
 
 Remember, the Proof of Funds requirement is a non-negotiable part of the process. Don’t let it become a barrier to your dreams.
 
 If you need assistance securing authentic, verifiable, and embassy-approved POF, we are here to help.
 
-Ready to take the next step? [Contact Proof of Fund NG](/) today to get a free consultation and let us help make your journey to Australia smooth and successful.
+Ready to take the next step? [Contact POF NG by Clearato Global](/) today to get a free consultation and let us help make your journey to Australia smooth and successful.
 
 Prefer an in-person meeting?
 You can also visit us at our office:

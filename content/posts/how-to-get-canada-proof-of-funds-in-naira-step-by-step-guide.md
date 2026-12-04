@@ -15,11 +15,11 @@ Don't worry, we've got you covered. This guide will break down the entire proces
 
 > *"A prospective student was frantic when their sponsor pulled out at the last minute. With no proof of funds, their admission was at risk. They contacted us immediately, and we provided a swift, verifiable POF solution that saved their application. They flew out just two weeks later!"*
 
-> *"I was scammed by a fake agent last year who gave me a forged bank statement. I almost got a 10-year ban. This time, I decided to do it the right way using a genuine [proof of funds provider](/10-best-proof-of-funds-providers-in-nigeria). The difference was clear—real bank alerts, verifiable statements, and a successful US student visa approval. Don't risk your future with fake documents."* — Oluwaseun T., Ibadan
+> *"I was scammed by a fake agent last year who gave me a forged bank statement. I almost got a 10-year ban. This time, I decided to do it the right way using a genuine [proof of funds provider](/10-best-proof-of-funds-providers-in-nigeria). The difference was clear, real bank alerts, verifiable statements, and a successful US student visa approval. Don't risk your future with fake documents."* - Oluwaseun T., Ibadan
 
 We’ll show you exactly how to calculate your Canada Proof of Funds in Naira, complete with examples, so you can prepare for your visa application with confidence.
 
-![Proof of Fund NG: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/10/ai-generated-5uvtlmi0lfj.jpg)
+![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/10/ai-generated-5uvtlmi0lfj.jpg)
 
 ### First, What Exactly is Proof of Funds for Canada?
 Proof of Funds is official evidence that you have sufficient money to cover your living expenses and, if applicable, tuition fees for your first year in Canada.
@@ -74,7 +74,7 @@ Want a faster way to estimate? Try our handy [Proof of Fund Calculator](/proof-o
 ### What if You Don't Have the Full Amount?
 It's common for applicants not to have such a large sum of money sitting in their bank account. So, what are your options?
 
-This is where a trusted service like Proof of Fund NG comes in. We understand the challenges and connect you with reliable finance companies that provide verified and authentic Proof of Funds documents.
+This is where a trusted service like POF NG by Clearato Global comes in. We understand the challenges and connect you with reliable finance companies that provide verified and authentic Proof of Funds documents.
 
 Our service allows you to meet embassy requirements without tying up your personal capital. The funds are verifiable and valid for all visa and admission checks, ensuring your application process is smooth and stress-free.
 
@@ -94,12 +94,12 @@ Understanding these issues is key. You can learn more about [why visa applicatio
 
 Navigating the Proof of Funds requirement for Canada is a crucial step in your journey. By following this guide, you can accurately calculate the amount you need in Naira and prepare your documents correctly.
 
-[Contact Proof of Fund NG](/), a well-prepared application is your ticket to success. ca/financial-aid-awards/university-fees/tuition-fees).
+[Contact POF NG by Clearato Global](/), a well-prepared application is your ticket to success. ca/financial-aid-awards/university-fees/tuition-fees).
 
 * * *
 
 ### Need Help Providing Your Proof of Funds?
-At Proof of Fund NG, we specialize in helping Nigerians navigate the POF process smoothly. Whether you need guidance on document preparation, assistance with third-party POF services, or expert review of your financial documentation, we're here to help.
+At POF NG by Clearato Global, we specialize in helping Nigerians navigate the POF process smoothly. Whether you need guidance on document preparation, assistance with third-party POF services, or expert review of your financial documentation, we're here to help.
 
 Get started today – Contact our team for personalized POF assistance and increase your chances of approval.
 
@@ -107,7 +107,7 @@ Get started today – Contact our team for personalized POF assistance and incre
 
 _Questions about providing proof of funds? Our experts are ready to help.
 
-Reach out to Proof of Fund NG for professional guidance tailored to your specific situation._
+Reach out to POF NG by Clearato Global for professional guidance tailored to your specific situation._
 
 Prefer an in-person meeting?
 You can also visit us at our office:

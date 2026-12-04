@@ -13,7 +13,7 @@ That’s not true. As a beneficiary of a scholarship myself, let me clarify the 
 
 ### Understanding Proof of Funds for Italy
 
-> *"I was so stressed about my [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because my bank statement wasn't ready. I thought my Japa dreams were over for the year. I reached out for proof of funds assistance, and within 48 hours, my financial documents were perfectly structured. My visa was approved last month, and I'm now studying in London! If you're struggling, don't give up—get the right help."* — Chidi A., Lagos
+> *"I was so stressed about my [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) because my bank statement wasn't ready. I thought my Japa dreams were over for the year. I reached out for proof of funds assistance, and within 48 hours, my financial documents were perfectly structured. My visa was approved last month, and I'm now studying in London! If you're struggling, don't give up, get the right help."* - Chidi A., Lagos
 
 Proof of funds (POF) is a requirement by Italian immigration authorities to make sure that international students can cover:
 
@@ -21,7 +21,7 @@ Proof of funds (POF) is a requirement by Italian immigration authorities to make
 *   Living expenses
 *   Other costs related to studying and staying in Italy
 
-If you’re applying for a master’s degree in Italy without a scholarship, you must show proof of funds worth at least €14,000 for a two-year course. ![Proof of Fund NG: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8-300x164.jpg)
+If you’re applying for a master’s degree in Italy without a scholarship, you must show proof of funds worth at least €14,000 for a two-year course. ![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8-300x164.jpg)
 
 ### How Scholarship Affects Proof of Funds
 
@@ -32,7 +32,7 @@ Here’s where the difference comes in:
     *   Enough money for your flight ticket
     *   Some basic living costs until your scholarship money is released
 
-This is because your scholarship covers part (or all) of your expenses, reducing the financial proof required. ![Proof of Fund NG: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/09/4a8cdc82-ac5b-4cb4-a13f-4b4b2afd82dd-300x210.jpg)
+This is because your scholarship covers part (or all) of your expenses, reducing the financial proof required. ![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](/wp-content/uploads/2025/09/4a8cdc82-ac5b-4cb4-a13f-4b4b2afd82dd-300x210.jpg)
 
 ### Common Misconceptions
 
@@ -44,12 +44,16 @@ This is because your scholarship covers part (or all) of your expenses, reducing
 
 *   Always read the scholarship terms carefully to know what it covers.
 *   Prepare a small buffer fund for living expenses before your scholarship payments start.
-*   Keep your documents accurate — embassies value transparency, and fake or misleading documents can result in a visa refusal.
+*   Keep your documents accurate - embassies value transparency, and fake or misleading documents can result in a visa refusal.
 *   Seek clarity when in doubt, instead of spreading or relying on misinformation.
 
 ### FAQs About Scholarship and Proof of Funds in Italy
 
-1\. Does scholarship remove the need for proof of funds in Italy? No. Scholarship reduces the amount of proof of funds required, but you’ll still need to show money for flights and basic living expenses. 2\. How much proof of funds do I need without a scholarship? For a master’s program in Italy, you need to show about €14,000 for a two-year course. 3\. What if my scholarship covers tuition but not living expenses? You’ll still need to show proof of funds to cover living expenses not included in the scholarship. 4\. How much should I show if I have a scholarship that covers both tuition and living costs? You only need to show enough for travel and basic survival costs until the scholarship money is released. 5\. Can scholarship holders still get rejected for insufficient POF? Yes, if you fail to show at least some funds for basic needs. Always provide supporting financial evidence.
+1. Does scholarship remove the need for proof of funds in Italy? No. Scholarship reduces the amount of proof of funds required, but you’ll still need to show money for flights and basic living expenses.
+2. How much proof of funds do I need without a scholarship? For a master’s program in Italy, you need to show about €14,000 for a two-year course.
+3. What if my scholarship covers tuition but not living expenses? You’ll still need to show proof of funds to cover living expenses not included in the scholarship.
+4. How much should I show if I have a scholarship that covers both tuition and living costs? You only need to show enough for travel and basic survival costs until the scholarship money is released.
+5. Can scholarship holders still get rejected for insufficient POF? Yes, if you fail to show at least some funds for basic needs. Always provide supporting financial evidence.
 
 ### Final Thoughts
 

@@ -11,7 +11,7 @@ Moving to Canada is a dream for many Nigerians. You have filled out the forms, g
 
 But there is one big step that can feel confusing: showing proof of funds. This is a key part of your application, and getting it right is very important.
 
-![Proof of Fund NG | Process From Anywhere in Nigeria | Call 08103669924](https://img.freepik.com/free-photo/male-manager-reviewing-data-clipboard_482257-119383.jpg)
+![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](https://img.freepik.com/free-photo/male-manager-reviewing-data-clipboard_482257-119383.jpg)
 
 
 
@@ -19,7 +19,7 @@ Many people worry about this step, but we are here to help. This guide will brea
 
 > *"A client came to us after losing money to a fake [proof of funds provider](/10-best-proof-of-funds-providers-in-nigeria) online. They were devastated and skeptical. We guaranteed a verifiable, embassy-approved POF directly from a commercial bank. When their visa was approved, they couldn't stop thanking us for turning their nightmare into a success story."*
 
-> *"Applying for my family's [Schengen visa](/schengen-visa-bank-statement-requirements-from-nigeria-6-months) was a nightmare because I didn't have the required bulk cash sitting in my account. I was advised to use this POF service, and they completely sorted out my financial requirements legally and transparently. We are currently enjoying our summer vacation in France!"* — Amina Y., Kano
+> *"Applying for my family's [Schengen visa](/schengen-visa-bank-statement-requirements-from-nigeria-6-months) was a nightmare because I didn't have the required bulk cash sitting in my account. I was advised to use this POF service, and they completely sorted out my financial requirements legally and transparently. We are currently enjoying our summer vacation in France!"* - Amina Y., Kano
 
 To show proof of funds for Canada immigration in Nigeria, you must get an official letter and recent statements from your bank. These papers must show you have enough money to support yourself and your family.
 
@@ -69,7 +69,7 @@ This is a common challenge for many applicants in Nigeria. Saving up the full se
 
 You might have the money in assets like land, or you might be short of the required total. So, what can you do?
 
-This is where a trusted service like Proof of Fund NG can help, matching you with a solution suited to the specific needs of Canadian immigration.
+This is where a trusted service like POF NG by Clearato Global can help, matching you with a solution suited to the specific needs of Canadian immigration.
 
 We connect you with verified financial partners who can help you meet the proof of funds requirement legally and safely. You don’t have to put your dream on hold.
 
@@ -82,8 +82,8 @@ A letter from your spouse confirming this is a good idea.
 
 Remember, you cannot use funds from other family members like parents or siblings unless it is a formal, documented gift. The main applicant or their spouse must be in control of the money.
 
-### How Proof of Fund NG Makes It Easy and Safe
-Getting your proof of funds doesn’t have to be stressful. At Proof of Fund NG, we make it simple.
+### How POF NG by Clearato Global Makes It Easy and Safe
+Getting your proof of funds doesn’t have to be stressful. At POF NG by Clearato Global, we make it simple.
 
 We are the top-rated proof of funds agent in Nigeria because we focus on trust and reliability.
 
@@ -104,11 +104,11 @@ Showing proof of funds is a serious step, but it is not impossible. By understan
 
 Remember to be honest and provide clear, official proof.
 
-If you need help meeting the financial requirement, don’t worry. Proof of Fund NG is here to support you.
+If you need help meeting the financial requirement, don’t worry. POF NG by Clearato Global is here to support you.
 
 We provide a safe, reliable, and easy way to get the proof of funds you need for your Canada immigration application.
 
-Ready to take the next step? [Contact Proof of Fund NG](/) or contact us today to get started!
+Ready to take the next step? [Contact POF NG by Clearato Global](/) or contact us today to get started!
 
 Prefer an in-person meeting?
 You can also visit us at our office:

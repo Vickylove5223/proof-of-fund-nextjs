@@ -11,12 +11,12 @@ If you are planning to study in Canada, one of the most important requirements f
 
 This guide explains step by step how to calculate your Canada student visa proof of funds based on tuition fees, living expenses, and exchange rates. We’ll also look at how to adjust the calculation if you’ve already paid part of your tuition.
 
-![Proof of Fund NG | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8.jpg)
+![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8.jpg)
 
 
 
 ### What Is Proof of Funds for Canada Student Visa?
-> *"I was worried that using a third-party proof of funds would look suspicious to the embassy. But the team explained the legal framework and provided all the backing documents I needed. The visa officer checked the statement, and everything was 100% genuine. I'm typing this from my dorm room in Germany."* — Emmanuel K., Lagos
+> *"I was worried that using a third-party proof of funds would look suspicious to the embassy. But the team explained the legal framework and provided all the backing documents I needed. The visa officer checked the statement, and everything was 100% genuine. I'm typing this from my dorm room in Germany."* - Emmanuel K., Lagos
 
 Proof of Funds (POF) is the minimum amount of money required to cover your tuition fees and living expenses in Canada. Immigration, Refugees and Citizenship Canada ([IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html)) requires international students to demonstrate that they can pay for their education and cost of living without financial difficulty.
 

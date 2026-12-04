@@ -7,8 +7,8 @@ export const metadata: Metadata = {
     canonical: 'https://proofoffund.com.ng/see-requirements',
   },
   openGraph: {
-    title: 'POF Requirements | Proof of Funds Nigeria',
-    description: 'Fast processing, transparent requirements, and 100% verifiable bank statements.',
+    title: 'POF Requirements | POF NG by Clearato Global',
+    description: 'Fast processing, transparent requirements, and 100% verifiable bank statements from POF NG by Clearato Global.',
     url: 'https://proofoffund.com.ng/see-requirements',
   }
 };

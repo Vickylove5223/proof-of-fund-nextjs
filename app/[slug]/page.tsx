@@ -21,14 +21,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const page = getPostBySlug(slug, 'pages');
     const title = page.meta.seo_title || page.meta.title;
     const description = page.meta.description || `Information about ${page.meta.title}`;
+    const canonical = page.meta.canonical || `/${slug}`;
     return {
-      title: `${title} | Proof of Funds Nigeria`,
+      title,
       description,
-      alternates: { canonical: `/${slug}` },
+      alternates: { canonical },
       openGraph: {
         title,
         description,
-        url: `/${slug}`,
+        url: canonical,
         type: 'website',
         images: page.meta.image ? [{ url: page.meta.image }] : undefined,
       },
@@ -44,14 +45,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       const post = getPostBySlug(slug, 'posts');
       const title = post.meta.seo_title || post.meta.title;
       const description = post.meta.description || `Read about ${post.meta.title}`;
+      const canonical = post.meta.canonical || `/${slug}`;
       return {
-        title: `${title} | Proof of Funds Nigeria`,
+        title,
         description,
-        alternates: { canonical: `/${slug}` },
+        alternates: { canonical },
         openGraph: {
           title,
           description,
-          url: `/${slug}`,
+          url: canonical,
           type: 'article',
           images: post.meta.image ? [{ url: post.meta.image }] : undefined,
         },
@@ -89,17 +91,32 @@ function PageView({ page, contentHtml }: { page: any; contentHtml: string }) {
   );
 }
 
-// Splits post HTML at safe block-level boundaries into `parts` roughly equal
+// Splits post HTML at safe top-level block-level boundaries into `parts` roughly equal
 // chunks, so CTAs and testimonials can be interleaved through the article
 // instead of only ever appearing after all the content.
 function splitContentIntoChunks(html: string, parts: number): string[] {
   if (parts <= 1) return [html];
 
-  const boundaryRe = /<\/(p|ul|ol|blockquote|h2|h3|h4)>/g;
+  const containerTags = new Set(['ul', 'ol', 'blockquote', 'table']);
+  const tagRe = /<(\/?)(ul|ol|blockquote|table|p|h2|h3|h4)\b[^>]*>/gi;
   const positions: number[] = [];
+  let depth = 0;
   let m;
-  while ((m = boundaryRe.exec(html))) {
-    positions.push(m.index + m[0].length);
+  while ((m = tagRe.exec(html))) {
+    const isClose = m[1] === '/';
+    const tag = m[2].toLowerCase();
+    if (containerTags.has(tag)) {
+      if (isClose) {
+        depth = Math.max(0, depth - 1);
+        if (depth === 0) {
+          positions.push(m.index + m[0].length);
+        }
+      } else if (!m[0].endsWith('/>')) {
+        depth++;
+      }
+    } else if (isClose && depth === 0) {
+      positions.push(m.index + m[0].length);
+    }
   }
   if (positions.length === 0) {
     return [html, ...Array(parts - 1).fill('')];
@@ -133,11 +150,16 @@ function splitContentIntoChunks(html: string, parts: number): string[] {
 }
 
 const PROSE_CLASSES =
-  'prose prose-slate prose-lg max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6';
+  'prose prose-slate prose-lg md:text-[23px] max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6';
 
 function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml: string; relatedPosts: any[] }) {
   const chunks = splitContentIntoChunks(contentHtml, 4);
   const postTestimonials = getTestimonialsForSlug(post.slug, 3);
+  const displayDate = post.meta.date ? new Date(post.meta.date) : new Date('2026-12-04T00:00:00.000Z');
+  const isoDate = Number.isNaN(displayDate.getTime()) ? '2026-12-04T00:00:00.000Z' : displayDate.toISOString();
+  const formattedDate = Number.isNaN(displayDate.getTime())
+    ? 'December 2026'
+    : displayDate.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -147,12 +169,13 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
     author: { '@type': 'Person', name: 'Victoria Ajetomobi' },
     publisher: {
       '@type': 'Organization',
-      name: 'Proof of Funds Nigeria',
+      name: 'POF NG by Clearato Global',
+      alternateName: ['POF NG', 'Clearato Global'],
       logo: { '@type': 'ImageObject', url: 'https://proofoffund.com.ng/logo.png' },
     },
-    datePublished: post.meta.date,
-    dateModified: post.meta.date,
-    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://proofoffund.com.ng/${post.slug}` },
+    datePublished: isoDate,
+    dateModified: isoDate,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://proofoffund.com.ng${post.meta.canonical || `/${post.slug}`}` },
   };
   return (
     <div className="bg-[#F3F0FF] min-h-screen">
@@ -161,7 +184,7 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <section className="bg-[#2E1499] text-white pt-24 pb-20 px-6">
-        <div className="max-w-3xl mx-auto text-center">
+        <div className="max-w-5xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
             {post.meta.title}
           </h1>
@@ -171,14 +194,14 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
               <span>By Victoria Ajetomobi</span>
             </div>
             <span>•</span>
-            <time dateTime={new Date().toISOString()}>
-              Last Updated {new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}
+            <time dateTime={isoDate}>
+              Last Updated {formattedDate}
             </time>
           </div>
         </div>
       </section>
 
-      <article className="max-w-3xl mx-auto px-6 pt-16 pb-16">
+      <article className="max-w-5xl mx-auto px-6 pt-16 pb-16">
         {post.meta.image && (
           <img
             src={post.meta.image}
@@ -215,7 +238,7 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
           <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-24 h-24 rounded-full object-cover border-[3px] border-[#120E00] shadow-sm" />
           <div className="text-center md:text-left">
             <h3 className="text-xl font-bold text-[#120E00] mb-2 font-serif">Victoria Ajetomobi</h3>
-            <p className="text-slate-600 text-[15px] leading-relaxed mb-4">
+            <p className="text-slate-600 text-[23px] leading-relaxed mb-4">
               Victoria is an expert study abroad and visa consultant with years of experience helping Nigerian students and professionals navigate complex proof of funds requirements.
             </p>
             <a href="https://wa.me/2348103669924" target="_blank" rel="noopener noreferrer" className="inline-block bg-[#2E1499] text-white px-6 py-2 rounded-full font-bold text-sm border-[2px] border-[#120E00] hover:shadow-[-4px_4px_0px_#120E00] transition-all">
@@ -268,7 +291,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     const contentHtml = await markdownToHtml(page.content || '');
     return <PageView page={page} contentHtml={contentHtml} />;
   } catch (e) {
-    // not a page — fall through to try posts
+    // not a page - fall through to try posts
   }
 
   try {

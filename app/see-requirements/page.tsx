@@ -83,7 +83,7 @@ export default function RequirementsPage() {
             <li>Utility Bill (current)</li>
             <li>Passport Photograph</li>
             <li>Signature signed on plain paper</li>
-            <li>Proof of Travel — Admission Letter, Contract Letter, Visa, or other (optional, if applicable)</li>
+            <li>Proof of Travel: Admission Letter, Contract Letter, Visa, or other (optional, if applicable)</li>
           </ul>
 
           <h4 className="font-bold text-lg mb-3">How to Get Funds</h4>
@@ -92,7 +92,7 @@ export default function RequirementsPage() {
             <li>Family Sponsorship</li>
             <li>Educational Loans</li>
             <li>Scholarships or Grants</li>
-            <li>Verified POF Providers (like POFNG)</li>
+            <li>Verified POF Providers (like POF NG by Clearato Global)</li>
           </ul>
 
           <h4 className="font-bold text-lg mb-3">Why These Requirements Matter</h4>
@@ -129,7 +129,7 @@ export default function RequirementsPage() {
 
           <h3 className="text-2xl font-bold mb-4 mt-12">Final Thoughts</h3>
           <p className="text-slate-700 leading-relaxed">
-            While these lists cover standard requirements, every institution or embassy has specific nuances regarding formatting, currency conversions, and holding periods. Working with experienced professionals like POFNG ensures your documentation is structured perfectly the first time, avoiding costly delays or rejections.
+            While these lists cover standard requirements, every institution or embassy has specific nuances regarding formatting, currency conversions, and holding periods. Working with experienced professionals like POF NG by Clearato Global ensures your documentation is structured perfectly the first time, avoiding costly delays or rejections.
           </p>
         </div>
       </div>

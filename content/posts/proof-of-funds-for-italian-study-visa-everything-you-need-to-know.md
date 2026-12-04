@@ -15,11 +15,11 @@ Unlike other destinations, Italy has specific requirements and a high level of s
 
 
 
-At [Proof of Fund NG](/), we understand the nuances of the Italian embassy's requirements. If you don't have the assets or personal money to deposit for your application, we provide [Proof of Funds services](/) at an affordable rate to help you secure your Italian study visa.
+At [POF NG by Clearato Global](/), we understand the nuances of the Italian embassy's requirements. If you don't have the assets or personal money to deposit for your application, we provide [Proof of Funds services](/) at an affordable rate to help you secure your Italian study visa.
 
 > *"We had a client who was completely overwhelmed by the strict financial requirements for the [Schengen visa](/schengen-visa-bank-statement-requirements-from-nigeria-6-months). They had the personal cash but didn't know how to present it correctly. Our team audited their account, optimized their presentation, and within weeks, their visa was approved without a single query."*
 
-> *"I almost gave up on my dream of studying in Australia because the POF requirement was just too high. Then I discovered I could legally get a POF loan. They funded the exact amount I needed for my visa application, and my student visa was granted two weeks ago. Highly recommended!"* — David O., Port Harcourt
+> *"I almost gave up on my dream of studying in Australia because the POF requirement was just too high. Then I discovered I could legally get a POF loan. They funded the exact amount I needed for my visa application, and my student visa was granted two weeks ago. Highly recommended!"* - David O., Port Harcourt
 
 ### Key Requirements for Italian Study Visa POF
 
@@ -63,7 +63,7 @@ If you are sponsoring yourself, you must provide a well-documented trail of how 
 
 ### Don’t Let Financial Barriers Stop Your Italian Dream
 
-Building a six-month bank statement that satisfies Italian consular officers is a marathon. If you are short on time or funds, Proof of Fund NG is here to support you.
+Building a six-month bank statement that satisfies Italian consular officers is a marathon. If you are short on time or funds, POF NG by Clearato Global is here to support you.
 
 We provide legitimate financial documentation and funds to ensure your bank statement is robust and ready for the TLS contact or embassy appointment.
 
@@ -77,7 +77,7 @@ We provide legitimate financial documentation and funds to ensure your bank stat
 
 *   [TLScontact Nigeria - Visa Application Center](https://it.tlscontact.com/ng/abj/index.php)
 
-_Disclaimer: Proof of Fund NG provides financial support for visa documentation. We are not immigration lawyers.
+_Disclaimer: POF NG by Clearato Global provides financial support for visa documentation. We are not immigration lawyers.
 
 Always check the latest requirements on the official Italian Embassy or TLScontact website._
 
