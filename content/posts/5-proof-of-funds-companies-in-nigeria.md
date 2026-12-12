@@ -20,7 +20,6 @@ To help you navigate your options, we’ve compiled a list of 5 proof of funds c
 
 ## 1 POF NG by Clearato Global
 
-![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](https://images.unsplash.com/photo-1761625424632-c6adc86211d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxQcm9vZm9mZnVuZCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzNHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 POF NG by Clearato Global positions itself as a leading agent in Nigeria, connecting applicants with verified finance companies. The company's primary goal is to provide authentic and verifiable POF documents for visa, school, or travel purposes.
 
@@ -38,7 +37,6 @@ The service works by arranging for funds to be temporarily placed in an account,
 
 ## 2 Davcrest Consult
 
-![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](https://images.unsplash.com/photo-1585822127777-5275a343d302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxEYXZjcmVzdCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzN3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Davcrest Consult is another well-known name in the financial services space in Nigeria. While they offer a range of services, their financial documentation support, including proof of funds, is popular among visa applicants.
 
@@ -56,7 +54,6 @@ While turnaround times can vary, they are known for their professional approach 
 
 ## 3 Veri Funds
 
-![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](https://images.unsplash.com/photo-1601143497011-146b6f52d085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxWZXJpZnVuZHMtbmlnZXJpYSUyMGxvZ298ZW58MHwwfHx8MTc2MzM4NDQ0Nnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Veri Funds is a service provider that focuses on handling proof of funds for both individuals and small businesses. They aim to simplify the process of demonstrating financial stability for various applications, from student visas to investment opportunities.
 
@@ -74,7 +71,6 @@ This makes them a viable option for those who need a reliable service without ex
 
 ## 4 Glow Funds
 
-![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](https://images.unsplash.com/photo-1602965863959-9a2e7f980c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxHbG93ZnVuZHMtbmlnZXJpYSUyMGxvZ298ZW58MHwwfHx8MTc2MzM4NDQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Glow Funds is another player in the Nigerian market that offers proof of funds services to prospective travelers and students. Their main objective is to bridge the financial gap for applicants who have secured admission or have travel plans but lack the required liquid cash to show in their accounts.
 
@@ -92,7 +88,6 @@ They are a considerable choice for those looking for a direct and no-frills POF 
 
 ## 5 Easify Fund
 
-![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](https://images.unsplash.com/photo-1601143497011-146b6f52d085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxFYXNpZnlmdW5kLW5pZ2VyaWElMjBsb2dvfGVufDB8MHx8fDE3NjMzODQ0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 Easify Fund aims to live up to its name by making the process of obtaining proof of funds as easy as possible. au/trav/stud/more/student-visa-living-costs-and-evidence-of-funds).
 

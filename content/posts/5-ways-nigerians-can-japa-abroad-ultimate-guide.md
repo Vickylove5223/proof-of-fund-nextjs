@@ -7,7 +7,6 @@ seo_title: '5 Ways Nigerians Can Japa Abroad: Your Ultimate Guide'
 image: /wp-content/uploads/2025/09/application-form-information-employment-concept_53876-128011.jpg
 date: '2025-11-27T12:00:00.000Z'
 ---
-![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
 
 The desire to move abroad for better opportunities, often referred to as ‘japa,’ is a significant goal for many Nigerians. While the ambition is clear, the pathways to achieving it can seem complex.
 
@@ -45,7 +44,6 @@ If you have a close family member, such as a spouse, parent, or child, who is a 
 
 The specific requirements vary significantly by country, but the sponsor generally must prove they can financially support the applicant. While the sponsor takes on the primary financial responsibility, the applicant may still need to provide certain financial documents to complete the process.
 
-![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](https://images.pexels.com/photos/3865911/pexels-photo-3865911.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
 
 ## 4 Investment or Entrepreneurship Visas
 

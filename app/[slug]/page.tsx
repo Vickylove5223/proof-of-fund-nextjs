@@ -6,8 +6,6 @@ import PostCard from '../components/PostCard';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 import PostIntroCTA from '../components/PostIntroCTA';
 import PostOutroCTA from '../components/PostOutroCTA';
-import PostTestimonial from '../components/PostTestimonial';
-import { getTestimonialsForSlug } from '../../lib/testimonials';
 
 export async function generateStaticParams() {
   const pages = getPostSlugs('pages');
@@ -94,7 +92,7 @@ function PageView({ page, contentHtml }: { page: any; contentHtml: string }) {
 }
 
 // Splits post HTML at safe top-level block-level boundaries into `parts` roughly equal
-// chunks, so CTAs and testimonials can be interleaved through the article
+// chunks, so CTA banners can be interleaved through the article
 // instead of only ever appearing after all the content.
 function splitContentIntoChunks(html: string, parts: number): string[] {
   if (parts <= 1) return [html];
@@ -156,7 +154,6 @@ const PROSE_CLASSES =
 
 function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml: string; relatedPosts: any[] }) {
   const chunks = splitContentIntoChunks(contentHtml, 4);
-  const postTestimonials = getTestimonialsForSlug(post.slug, 3);
   const displayDate = post.meta.date ? new Date(post.meta.date) : new Date('2026-12-04T00:00:00.000Z');
   const isoDate = Number.isNaN(displayDate.getTime()) ? '2026-12-04T00:00:00.000Z' : displayDate.toISOString();
   const formattedDate = Number.isNaN(displayDate.getTime())
@@ -214,8 +211,6 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
 
         <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[0] }} />
 
-        {postTestimonials[0] && <PostTestimonial testimonial={postTestimonials[0]} />}
-
         {chunks[1] && (
           <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[1] }} />
         )}
@@ -226,13 +221,11 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
           <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[2] }} />
         )}
 
-        {postTestimonials[1] && <PostTestimonial testimonial={postTestimonials[1]} />}
+        <PostOutroCTA />
 
         {chunks[3] && (
           <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[3] }} />
         )}
-
-        {postTestimonials[2] && <PostTestimonial testimonial={postTestimonials[2]} />}
 
         <div className="mt-16 bg-[#2E1499] text-white rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center md:items-start gap-6">
           <Image src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" width={96} height={96} className="w-24 h-24 rounded-full object-cover" />

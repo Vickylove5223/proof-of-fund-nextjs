@@ -42,7 +42,6 @@ Here is our breakdown of the best POF agents in Nigeria to help you make an info
 
 ### 1 POF NG by Clearato Global
 
-![POF NG by Clearato Global: Your Trusted Partner for Visa Funding. WhatsApp 08103669924](https://images.unsplash.com/photo-1761625424632-c6adc86211d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxQcm9vZm9mZnVuZCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzNHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 POF NG by Clearato Global consistently ranks at the top due to its excellent track record, speed, and robust verification process. They act as a bridge, connecting applicants with verified finance companies to secure authentic POF documents.
 
@@ -56,7 +55,6 @@ They explained everything clearly, and I got my bank statement in two days. My C
 
 ### 2 Davcrest Consult
 
-![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](https://images.unsplash.com/photo-1585822127777-5275a343d302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxEYXZjcmVzdCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzN3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Davcrest Consult is another well-regarded name in the industry. They offer a range of financial documentation services, including temporary proof of funds and bank reference letters.
 
@@ -66,7 +64,6 @@ Clients often choose Davcrest for its established reputation and reliability. Wh
 
 ### 3 Veri Funds
 
-![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](https://images.unsplash.com/photo-1663992051824-f82c1720785a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxWZXJpZnVuZHMlMjBsb2dvfGVufDB8MHx8fDE3NjMzODQxMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 Veri Funds (also known as Verifund Africa) carves out a niche by serving both individuals and small businesses. This makes them a versatile option for different needs, whether it's for a student visa or for proving financial capacity for a business trip abroad.
 
@@ -76,7 +73,6 @@ They focus heavily on ensuring the legitimacy of the funds, providing clients wi
 
 ### 4 Glow Funds
 
-![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](https://images.unsplash.com/photo-1602965863959-9a2e7f980c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxHbG93ZnVuZHMlMjBsb2dvfGVufDB8MHx8fDE3NjMzODQxNDB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 Glow Funds is praised for its customer-centric approach and transparent fee structure. They guide clients through the entire process, making it less intimidating for first-time applicants.
 
@@ -86,7 +82,6 @@ While they may be a smaller player compared to others on this list, their dedica
 
 ### 5 Easify Fund
 
-![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](https://images.unsplash.com/photo-1653499676737-becf2c9562c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxFYXNpZnlmdW5kJTIwbG9nb3xlbnwwfDB8fHwxNzYzMzg0MTUyfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 As the name suggests, Easify Fund aims to make the proof of funds process as simple as possible. They are a great option for straightforward applications where speed and ease of use are the top priorities.
 

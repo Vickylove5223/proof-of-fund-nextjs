@@ -31,7 +31,6 @@ Your goal is to be clear, honest, and consistent with your application.
 
 Here are the questions you are most likely to encounter, along with tips on how to answer them effectively.
 
-![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](https://images.pexels.com/photos/5563472/pexels-photo-5563472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
 
 ### 1 Why do you want to go to Canada?
 

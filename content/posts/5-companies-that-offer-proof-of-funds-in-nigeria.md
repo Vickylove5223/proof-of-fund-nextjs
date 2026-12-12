@@ -34,7 +34,6 @@ Here are five of the most trusted companies that offer Proof of Funds services i
 
 ## 1 POF NG by Clearato Global
 
-![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](https://images.unsplash.com/photo-1761625424632-c6adc86211d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxQcm9vZm9mZnVuZCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzNHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 As the top-ranked and most trusted POF agent in Nigeria, we at POF NG by Clearato Global specialize in connecting you with reliable finance companies to secure authentic financial documents. Our primary goal is to make your visa, school, or travel application process as seamless as possible.
 
@@ -46,7 +45,6 @@ We pride ourselves on transparency, affordability, and providing expert support 
 
 ## 2 Davcrest Consult
 
-![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](https://images.unsplash.com/photo-1585822127777-5275a343d302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxEYXZjcmVzdCUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzEzN3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Davcrest Consult is another well-regarded name in the industry. They offer a range of financial documentation support services, including temporary proof of funds and bank reference letters.
 
@@ -56,7 +54,6 @@ They are trusted for their professional approach and ability to handle different
 
 ## 3 Verifund Africa
 
-![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](https://images.unsplash.com/photo-1655102717581-a6a3fa59a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxWZXJpZnVuZGFmcmljYSUyMGxvZ298ZW58MHwwfHx8MTc2MzM4MzE0MHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 Verifund Africa carves out a niche by serving both individuals and small businesses. This versatility makes them a go-to option for a broader audience, from students applying for study visas to entrepreneurs needing to show financial capacity for business travel or investments.
 
@@ -66,7 +63,6 @@ Official student-visa finance guidance pages emphasize the importance of such ta
 
 ## 4 PrimeVault Finance
 
-![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](https://images.unsplash.com/photo-1589640255711-f496d6eefe02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyMjc4ODd8MHwxfHNlYXJjaHwxfHxQcmltZXZhdWx0JTIwbG9nb3xlbnwwfDB8fHwxNzYzMzgzMTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 For those with needs beyond standard visa applications, PrimeVault Finance is a specialist provider. They focus on high-value corporate proof of funds, handling large transactions and documentation for investors and businesses.
 
