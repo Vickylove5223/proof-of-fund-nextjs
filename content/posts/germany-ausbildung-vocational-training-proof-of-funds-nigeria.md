@@ -9,6 +9,8 @@ image: /wp-content/uploads/2025/02/colleagues-studying-together-university-libra
 ---
 For a German **Ausbildung** (vocational training) visa from Nigeria, you must prove monthly living coverage between **€959 and €1,091 per month**; if your signed German employer training allowance (*Ausbildungsvergütung*) meets or exceeds that statutory threshold, you may not need a blocked account, otherwise you must block the exact shortfall.
 
+> **Note:** POF NG by Clearato Global does not set up or fund blocked accounts (Sperrkonto) for any country. If your visa requires one, open it directly with an approved provider such as Fintiba or Expatrio. What we do provide is verifiable Proof of Funds from Nigerian banks for visa applications that accept a bank statement. [See our POF requirements](/see-requirements).
+
 > **Quick Answer:** Under [German Missions in Nigeria](https://nigeria.diplo.de/) and federal vocational rules, **dual Ausbildung** trainees earn a monthly training salary from their German employer. If your net monthly salary equals at least the statutory living baseline (around **€959–€1,091/month** depending on school-based vs dual rules), your contract satisfies financial proof. If your training is unpaid (school-based) or pays less than the minimum, you must fund a **Blocked Account (*Sperrkonto*)** for the annual shortfall. [POF NG by Clearato Global](/) assists applicants with verifiable Nigerian commercial bank POF within 24 to 48 hours.
 > Call: [08103669924](tel:08103669924) | WhatsApp: [Chat with POF NG by Clearato Global](https://wa.me/2348103669924)
 

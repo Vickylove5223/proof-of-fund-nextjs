@@ -1,6 +1,7 @@
 'use client';
 
 import WhatsAppIcon from "./WhatsAppIcon";
+import Image from 'next/image';
 import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
@@ -16,7 +17,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <Link href="/" onClick={closeMenu} className="flex flex-col items-start">
-          <img src="/logo.png" alt="POF NG by Clearato Global Logo" className="h-8 md:h-9 w-auto" />
+          <Image src="/logo.png" alt="POF NG by Clearato Global Logo" width={159} height={71} priority className="h-8 md:h-9 w-auto" />
           <span className="text-[10px] md:text-[11px] font-bold tracking-wider uppercase text-[#2E1499] mt-0.5 leading-none">
             by Clearato Global
           </span>

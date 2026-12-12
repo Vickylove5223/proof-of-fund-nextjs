@@ -43,6 +43,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 0.9,
     },
+    {
+      url: `${baseUrl}/testimonials`,
+      lastModified: DEFAULT_LASTMOD,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
     ...posts,
     ...pages,
   ];

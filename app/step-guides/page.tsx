@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ChevronDown, ArrowRight } from 'lucide-react';
 
@@ -152,7 +153,7 @@ export default function HowWeWorkPage() {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 -mt-16 relative z-10 mb-20">
         <div className="relative rounded-3xl overflow-hidden border-[3px] border-[#120E00]">
-          <img src="/featured-info-v2.jfif" alt="Featured Proof of Funds Information" className="w-full h-auto object-cover" />
+          <Image src="/featured-info-v2.webp" alt="Featured Proof of Funds Information" width={1024} height={559} priority sizes="(min-width: 1152px) 1152px, 100vw" className="w-full h-auto object-cover" />
         </div>
       </div>
 

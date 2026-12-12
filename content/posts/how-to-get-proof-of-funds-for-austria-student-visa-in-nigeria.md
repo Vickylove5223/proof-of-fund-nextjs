@@ -9,6 +9,8 @@ image: /wp-content/uploads/2025/02/family-enjoying-their-winter-time-together_23
 ---
 Dreaming of studying in the beautiful cities of Vienna, Salzburg, or Innsbruck? Austria offers world-class education and a rich cultural experience.
 
+> **Note:** POF NG by Clearato Global does not set up or fund blocked accounts (Sperrkonto) for any country. If your visa requires one, open it directly with an approved provider such as Fintiba or Expatrio. What we do provide is verifiable Proof of Funds from Nigerian banks for visa applications that accept a bank statement. [See our POF requirements](/see-requirements).
+
 For many Nigerian students, this dream is within reach, but one of the most critical steps is securing your student visa. A key part of this process is providing Proof of Funds (POF), which can often feel like a major hurdle.
 
 ![POF NG by Clearato Global | Process From Anywhere in Nigeria | Call 08103669924](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)

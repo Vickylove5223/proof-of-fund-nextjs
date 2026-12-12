@@ -1,4 +1,5 @@
 import { getPostBySlug, getPostSlugs, markdownToHtml, getAllPosts } from '../../lib/markdown';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import PostCard from '../components/PostCard';
@@ -191,7 +192,7 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
           </h1>
           <div className="flex items-center gap-4 text-[#120E00]/70 font-medium text-sm">
             <div className="flex items-center gap-2">
-              <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-8 h-8 rounded-full object-cover shadow-sm border border-[#120E00]/20" />
+              <Image src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" width={32} height={32} className="w-8 h-8 rounded-full object-cover shadow-sm border border-[#120E00]/20" />
               <span>By Victoria Ajetomobi</span>
             </div>
             <span>•</span>
@@ -204,11 +205,9 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
 
       <article className="max-w-[75rem] mx-auto px-6 pt-8 pb-16">
         {post.meta.image && (
-          <img
-            src={post.meta.image}
-            alt={post.meta.title}
-            className="w-full h-auto max-h-[420px] object-cover rounded-3xl mb-10"
-          />
+          <div className="relative w-full h-[220px] sm:h-[320px] md:h-[420px] rounded-3xl overflow-hidden mb-10">
+            <Image src={post.meta.image} alt={post.meta.title} fill priority sizes="(min-width: 1200px) 1152px, 100vw" className="object-cover" />
+          </div>
         )}
 
         <PostIntroCTA />
@@ -236,7 +235,7 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
         {postTestimonials[2] && <PostTestimonial testimonial={postTestimonials[2]} />}
 
         <div className="mt-16 bg-[#2E1499] text-white rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center md:items-start gap-6">
-          <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-24 h-24 rounded-full object-cover" />
+          <Image src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" width={96} height={96} className="w-24 h-24 rounded-full object-cover" />
           <div className="text-center md:text-left">
             <h3 className="text-2xl font-medium tracking-tight text-white mb-2">Victoria Ajetomobi</h3>
             <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-5">

@@ -1,4 +1,5 @@
 import WhatsAppIcon from "./components/WhatsAppIcon";
+import Image from 'next/image';
 import { Metadata } from 'next';
 import './globals.css';
 import Link from 'next/link';
@@ -149,9 +150,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                       <WhatsAppIcon className="w-5 h-5" />Ask us on WhatsApp →
                     </a>
                   </div>
-                  <img
+                  <Image
                     src="/images/extracted/how-to-get-proof-of-funds-in-nigeria-for-embassy-interview-ad7a37ff7f.jpg"
                     alt="POF requirements checklist"
+                    width={600}
+                    height={400}
+                    sizes="(min-width: 640px) 400px, 100vw"
                     className="mt-6 w-full h-44 object-cover rounded-lg shadow-2xl sm:mt-0 sm:h-auto sm:absolute sm:right-6 sm:-top-10 sm:bottom-0 sm:w-[38%] sm:rotate-3"
                   />
                 </div>
@@ -167,7 +171,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
               {/* Brand logo (same as header) */}
               <div className="mt-10 pb-10 md:pb-14 flex flex-col items-center">
-                <img src="/logo-footer.png" alt="POF NG by Clearato Global" className="w-full h-auto select-none" />
+                <Image src="/logo-footer.png" alt="POF NG by Clearato Global" width={1257} height={345} sizes="(min-width: 1152px) 1152px, 100vw" className="w-full h-auto select-none" />
                 <span className="mt-4 text-sm md:text-base font-bold tracking-[0.25em] uppercase text-[#b9a8f5]">by Clearato Global</span>
               </div>
             </div>

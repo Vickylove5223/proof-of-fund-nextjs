@@ -22,7 +22,8 @@ export function getPostBySlug(slug: string, type: 'posts' | 'pages') {
 
 export async function markdownToHtml(markdown: string) {
   const result = await remark().use(remarkGfm).use(html).process(markdown);
-  return result.toString();
+  // Lazy-load and async-decode images inside post bodies
+  return result.toString().replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"');
 }
 
 export function getAllPosts(type: 'posts' | 'pages') {

@@ -9,6 +9,8 @@ image: /wp-content/uploads/2025/02/family-enjoying-their-winter-time-together_23
 ---
 For a **Germany Family Reunion (Spouse) Visa** from Nigeria, the sponsoring spouse in Germany must normally prove stable local employment income and adequate apartment space to support the family without German public welfare, unless exempted under EU Blue Card or skilled-worker rules.
 
+> **Note:** POF NG by Clearato Global does not set up or fund blocked accounts (Sperrkonto) for any country. If your visa requires one, open it directly with an approved provider such as Fintiba or Expatrio. What we do provide is verifiable Proof of Funds from Nigerian banks for visa applications that accept a bank statement. [See our POF requirements](/see-requirements).
+
 > **Quick Answer:** Under [German Residence Act & Mission Nigeria guidelines](https://nigeria.diplo.de/), the spouse living in Germany submits their last 3 months of German payslips, employment contract, and rental lease (*Wohnraumbescheinigung*). If the German sponsor's income is slightly tight or the applicant is joining a student, a **Blocked Account (*Sperrkonto*)** or Nigerian commercial bank savings buffer may be requested to prove subsistence. [POF NG by Clearato Global](/) assists families with verifiable commercial POF within 24 to 48 hours.
 > Call: [08103669924](tel:08103669924) | WhatsApp: [Chat with POF NG by Clearato Global](https://wa.me/2348103669924)
 

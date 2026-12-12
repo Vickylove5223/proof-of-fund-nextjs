@@ -9,6 +9,8 @@ image: /wp-content/uploads/2025/09/visa-application-composition-with-different-f
 ---
 Planning to study in Germany from Nigeria? One of the most critical requirements you must meet is proof of funds for your Germany student visa.
 
+> **Note:** POF NG by Clearato Global does not set up or fund blocked accounts (Sperrkonto) for any country. If your visa requires one, open it directly with an approved provider such as Fintiba or Expatrio. What we do provide is verifiable Proof of Funds from Nigerian banks for visa applications that accept a bank statement. [See our POF requirements](/see-requirements).
+
 The German embassy is strict about this, without the right documentation showing you can financially support yourself throughout your studies, your visa application will be rejected.
 
 ![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)
@@ -86,7 +88,7 @@ Processing time: Fintiba setup typically takes 3–5 business days after your fu
 ### What If You Do Not Have the Funds? Getting Proof of Funds in Nigeria
 Many Nigerian students do not personally have €11,904 ready. This is a very common situation, and there are legitimate solutions.
 
-At POF NG by Clearato Global, we offer up to ₦300 million in verified proof of funds disbursed within 24–48 hours, with no collateral required. You can use this to fund your Sperrkonto or obtain a verifiable bank confirmation letter for your visa application.
+At POF NG by Clearato Global, we offer up to ₦300 million in verified proof of funds disbursed within 24–48 hours, with no collateral required. This is for visa applications that accept a verifiable bank statement. We do not open or fund a Sperrkonto, so set that up directly with your chosen provider.
 
 Always use a registered, legitimate provider. Fraudulent or altered bank documents result in an immediate visa denial and a multi-year ban from the Schengen Zone.
 
@@ -114,7 +116,7 @@ The German embassy may request additional documentation for third-party sponsors
 
 ### How long does it take to get proof of funds for Germany visa in Nigeria?
 
-Through POF NG by Clearato Global, funds are disbursed within 24–48 hours. Opening a Sperrkonto via Fintiba takes an additional 3–5 business days after the transfer clears.
+Opening a Sperrkonto via Fintiba is handled directly with the provider and typically takes 3–5 business days after your transfer clears.
 
 ### What happens if my proof of funds is rejected by the German embassy?
 
@@ -123,7 +125,7 @@ Your entire visa application will be refused. You can reapply, but must correct 
 Using a legitimate Sperrkonto largely eliminates these rejection risks.
 
 ### Ready to Get Your Germany Student Visa Proof of Funds?
-Getting the right proof of funds is the difference between your Germany student visa being approved or rejected. POF NG by Clearato Global can help you get up to ₦300 million in verified proof of funds within 24–48 hours, no collateral required.
+Getting the right proof of funds is the difference between your Germany student visa being approved or rejected. For visas that accept a bank statement, POF NG by Clearato Global can help you get up to ₦300 million in verified proof of funds within 24–48 hours, no collateral required. We do not process blocked accounts.
 
 [Contact POF NG by Clearato Global](/) to get started.
 

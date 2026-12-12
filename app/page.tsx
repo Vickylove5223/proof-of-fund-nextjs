@@ -1,6 +1,7 @@
 "use client";
 
 import WhatsAppIcon from "./components/WhatsAppIcon";
+import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import {
@@ -168,14 +169,14 @@ export default function Home() {
           {/* Organic image shapes */}
           <div className="relative mt-8 md:mt-2 -mx-6 grid grid-cols-12 gap-3 md:gap-4 items-end h-[220px] sm:h-[300px] md:h-[380px]">
             <div className="hidden sm:block col-span-2 h-[55%] bg-[#2E1499] rounded-tl-none rounded-tr-[140px] rounded-bl-none" />
-            <div className="col-span-7 sm:col-span-4 h-[88%] rounded-t-[45%_38%] overflow-hidden">
-              <img src="/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg" alt="Students preparing a visa application with proof of funds" className="w-full h-full object-cover" />
+            <div className="relative col-span-7 sm:col-span-4 h-[88%] rounded-t-[45%_38%] overflow-hidden">
+              <Image src="/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg" alt="Students preparing a visa application with proof of funds" fill priority sizes="(min-width: 640px) 33vw, 58vw" className="object-cover" />
             </div>
-            <div className="col-span-5 sm:col-span-3 h-full rounded-t-[120px] rounded-br-none overflow-hidden rounded-tr-[24px]">
-              <img src="/wp-content/uploads/2025/02/tourist-carrying-baggage_23-2151747389.jpg" alt="Traveller ready for a visa trip abroad" className="w-full h-full object-cover" />
+            <div className="relative col-span-5 sm:col-span-3 h-full rounded-t-[120px] rounded-br-none overflow-hidden rounded-tr-[24px]">
+              <Image src="/wp-content/uploads/2025/02/tourist-carrying-baggage_23-2151747389.jpg" alt="Traveller ready for a visa trip abroad" fill priority sizes="(min-width: 640px) 25vw, 42vw" className="object-cover" />
             </div>
-            <div className="hidden sm:block sm:col-span-3 h-[72%] rounded-t-[140px] rounded-br-none overflow-hidden rounded-tr-[24px]">
-              <img src="/images/unsplash/student.jpg" alt="Smiling graduate holding her university diploma" className="w-full h-full object-cover object-[40%_20%]" />
+            <div className="relative hidden sm:block sm:col-span-3 h-[72%] rounded-t-[140px] rounded-br-none overflow-hidden rounded-tr-[24px]">
+              <Image src="/images/unsplash/student.jpg" alt="Smiling graduate holding her university diploma" fill sizes="25vw" className="object-cover object-[40%_20%]" />
             </div>
           </div>
       </section>
@@ -295,10 +296,12 @@ export default function Home() {
         </div>
 
         <div className="relative min-h-[380px] lg:min-h-0 overflow-hidden">
-          <img
+          <Image
             src="/images/unsplash/team.jpg"
             alt="Smiling team of Nigerian professionals standing together"
-            className="absolute inset-0 w-full h-full object-cover object-center"
+            fill
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-cover object-center"
           />
         </div>
       </section>
