@@ -1,7 +1,8 @@
 import { getPostBySlug, getPostSlugs, markdownToHtml, getAllPosts } from '../../lib/markdown';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ChevronRight } from 'lucide-react';
+import PostCard from '../components/PostCard';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 import PostIntroCTA from '../components/PostIntroCTA';
 import PostOutroCTA from '../components/PostOutroCTA';
 import PostTestimonial from '../components/PostTestimonial';
@@ -72,18 +73,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 function PageView({ page, contentHtml }: { page: any; contentHtml: string }) {
   return (
-    <div className="bg-[#F3F0FF] min-h-screen">
-      <section className="bg-[#2E1499] text-white pt-24 pb-20 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+    <div className="bg-[#EEE9FD] min-h-screen">
+      <section className="bg-[#EEE9FD] text-[#120E00] pt-8 md:pt-12 pb-4 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h1 className="text-[2.75rem] sm:text-6xl md:text-7xl font-medium tracking-tight leading-[1.05] text-[#120E00] max-w-4xl">
             {page.meta.title}
           </h1>
         </div>
       </section>
 
-      <article className="max-w-4xl mx-auto px-6 pt-16 pb-20">
+      <article className="max-w-[75rem] mx-auto px-6 pt-8 pb-20">
         <div
-          className="prose prose-slate prose-lg max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6"
+          className="prose prose-slate prose-lg max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-headings:font-medium prose-headings:tracking-tight prose-headings:text-[#120E00] prose-a:text-[#2E1499] prose-strong:text-[#120E00] prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-3xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6"
           dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
       </article>
@@ -150,7 +151,7 @@ function splitContentIntoChunks(html: string, parts: number): string[] {
 }
 
 const PROSE_CLASSES =
-  'prose prose-slate prose-lg md:text-[23px] max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-2xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6';
+  'prose prose-slate prose-lg md:text-[23px] max-w-none text-slate-800 prose-p:leading-relaxed prose-p:mb-6 prose-headings:mt-12 prose-headings:mb-6 prose-headings:font-medium prose-headings:tracking-tight prose-headings:text-[#120E00] prose-a:text-[#2E1499] prose-strong:text-[#120E00] prose-li:mb-2 [&_li::marker]:text-[#2E1499] prose-img:w-full prose-img:rounded-3xl prose-img:object-cover prose-blockquote:bg-[#2E1499]/5 prose-blockquote:border-l-4 prose-blockquote:border-[#2E1499] prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:rounded-r-xl prose-blockquote:py-4 prose-blockquote:px-6';
 
 function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml: string; relatedPosts: any[] }) {
   const chunks = splitContentIntoChunks(contentHtml, 4);
@@ -178,19 +179,19 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
     mainEntityOfPage: { '@type': 'WebPage', '@id': `https://proofoffund.com.ng${post.meta.canonical || `/${post.slug}`}` },
   };
   return (
-    <div className="bg-[#F3F0FF] min-h-screen">
+    <div className="bg-[#EEE9FD] min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <section className="bg-[#2E1499] text-white pt-24 pb-20 px-6">
-        <div className="max-w-5xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+      <section className="bg-[#EEE9FD] text-[#120E00] pt-8 md:pt-12 pb-4 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h1 className="text-[2.75rem] sm:text-6xl md:text-7xl font-medium tracking-tight leading-[1.05] text-[#120E00] max-w-5xl mb-8">
             {post.meta.title}
           </h1>
-          <div className="flex items-center justify-center gap-4 text-white/80 font-medium text-sm">
+          <div className="flex items-center gap-4 text-[#120E00]/70 font-medium text-sm">
             <div className="flex items-center gap-2">
-              <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-8 h-8 rounded-full object-cover shadow-sm border border-white/50" />
+              <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-8 h-8 rounded-full object-cover shadow-sm border border-[#120E00]/20" />
               <span>By Victoria Ajetomobi</span>
             </div>
             <span>•</span>
@@ -201,12 +202,12 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
         </div>
       </section>
 
-      <article className="max-w-5xl mx-auto px-6 pt-16 pb-16">
+      <article className="max-w-[75rem] mx-auto px-6 pt-8 pb-16">
         {post.meta.image && (
           <img
             src={post.meta.image}
             alt={post.meta.title}
-            className="w-full h-auto max-h-[420px] object-cover rounded-2xl mb-10"
+            className="w-full h-auto max-h-[420px] object-cover rounded-3xl mb-10"
           />
         )}
 
@@ -234,46 +235,27 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
 
         {postTestimonials[2] && <PostTestimonial testimonial={postTestimonials[2]} />}
 
-        <div className="mt-16 bg-white rounded-3xl p-8 border-[3px] border-[#120E00] shadow-[-8px_8px_0px_#120E00] flex flex-col md:flex-row items-center md:items-start gap-6">
-          <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-24 h-24 rounded-full object-cover border-[3px] border-[#120E00] shadow-sm" />
+        <div className="mt-16 bg-[#2E1499] text-white rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center md:items-start gap-6">
+          <img src="/victoria-avatar.jpg" alt="Victoria Ajetomobi" className="w-24 h-24 rounded-full object-cover" />
           <div className="text-center md:text-left">
-            <h3 className="text-xl font-bold text-[#120E00] mb-2 font-serif">Victoria Ajetomobi</h3>
-            <p className="text-slate-600 text-[23px] leading-relaxed mb-4">
+            <h3 className="text-2xl font-medium tracking-tight text-white mb-2">Victoria Ajetomobi</h3>
+            <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-5">
               Victoria is an expert study abroad and visa consultant with years of experience helping Nigerian students and professionals navigate complex proof of funds requirements.
             </p>
-            <a href="https://wa.me/2348103669924" target="_blank" rel="noopener noreferrer" className="inline-block bg-[#2E1499] text-white px-6 py-2 rounded-full font-bold text-sm border-[2px] border-[#120E00] hover:shadow-[-4px_4px_0px_#120E00] transition-all">
-              Chat with Victoria
+            <a href="https://wa.me/2348103669924" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 bg-white hover:bg-[#EEE9FD] text-[#120E00] px-7 py-3 rounded-full font-medium text-base transition-colors">
+              <WhatsAppIcon className="w-5 h-5" />Chat with Victoria
             </a>
           </div>
         </div>
       </article>
 
       {relatedPosts.length > 0 && (
-        <section className="border-t border-slate-200 py-20">
+        <section className="border-t border-[#120E00]/10 py-20">
           <div className="max-w-7xl mx-auto px-6">
-            <h3 className="text-2xl font-bold text-[#120E00] mb-10 text-center">More Insights & Updates</h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <h3 className="text-4xl md:text-5xl font-medium tracking-tight leading-[1.05] text-[#120E00] mb-12 text-center">More insights &amp; <span className="font-[family-name:var(--font-accent),Georgia,serif] italic font-normal text-[#2E1499]">updates</span></h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
               {relatedPosts.map((rp) => (
-                <div key={rp.slug} className="bg-[#F3F0FF] rounded-3xl overflow-hidden border-[3px] border-[#120E00] shadow-[-10px_10px_0px_#120E00] flex flex-col h-full text-left">
-                  {rp.meta.image && (
-                    <img src={rp.meta.image} alt={rp.meta.title} className="w-full h-48 object-cover border-b-[3px] border-[#120E00]" />
-                  )}
-                  <div className="p-6 flex flex-col flex-grow">
-                    <h4 className="font-bold font-serif text-[1.25rem] text-[#120E00] mb-3 leading-tight tracking-wide">
-                      <Link href={`/${rp.slug}`} className="hover:text-[#2E1499] transition-colors">
-                        {rp.meta.title}
-                      </Link>
-                    </h4>
-                    <p className="text-[15px] text-[#120E00] leading-relaxed mb-6 flex-grow">
-                      {rp.meta.excerpt || "Comprehensive guide and updates regarding proof of funds processing, requirements, and insights for Nigerian students..."}
-                    </p>
-                    <div className="mt-auto">
-                      <Link href={`/${rp.slug}`} className="text-sm font-black text-[#2E1499] uppercase tracking-widest hover:text-blue-700 transition-colors flex items-center gap-1 w-max">
-                        READ MORE <ChevronRight size={14} />
-                      </Link>
-                    </div>
-                  </div>
-                </div>
+                <PostCard key={rp.slug} slug={rp.slug} title={rp.meta.title} image={rp.meta.image} />
               ))}
             </div>
           </div>

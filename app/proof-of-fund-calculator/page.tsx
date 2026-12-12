@@ -1,8 +1,7 @@
 "use client";
 
-import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { ChevronRight, ChevronDown } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
@@ -82,17 +81,12 @@ export default function CalculatorPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F3F0FF] pb-24 font-sans text-[#120E00]">
+    <div className="min-h-screen bg-[#EEE9FD] pb-24 font-sans text-[#120E00]">
       {/* Header Section */}
-      <div className="bg-[#2E1499] text-white pt-20 pb-32 px-4 sm:px-6 text-center">
-        <div className="max-w-4xl mx-auto">
-          <p className="text-sm text-blue-200 mb-4 font-medium flex items-center justify-center gap-2">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link> 
-            <ChevronRight size={14} /> 
-            <span>Proof Of Fund Calculator</span>
-          </p>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold mb-6">Proof Of Fund Calculator</h1>
-          <p className="text-indigo-100 text-base sm:text-lg max-w-2xl mx-auto px-2">
+      <div className="bg-[#EEE9FD] text-[#120E00] pt-8 md:pt-12 pb-32 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h1 className="text-[2.75rem] sm:text-6xl md:text-7xl lg:text-[5.5rem] font-medium tracking-tight leading-[1.05] text-[#120E00] max-w-4xl">Proof Of Fund <span className="font-[family-name:var(--font-accent),Georgia,serif] italic font-normal text-[#2E1499]">Calculator</span></h1>
+          <p className="mt-8 text-base md:text-lg text-[#120E00]/80 max-w-xl md:max-w-3xl leading-relaxed">
             A simple tool to help you calculate Proof of Funds for various purposes. Get a detailed breakdown of your payments.
           </p>
         </div>

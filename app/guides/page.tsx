@@ -1,6 +1,4 @@
-import Link from 'next/link';
 import { getAllPosts } from '../../lib/markdown';
-import { ChevronRight } from 'lucide-react';
 import BlogListClient from './BlogListClient';
 
 export const metadata = {
@@ -26,18 +24,13 @@ export default function BlogList() {
   }));
 
   return (
-    <div className="min-h-screen bg-[#F3F0FF] pb-24">
+    <div className="min-h-screen bg-[#EEE9FD] pb-24">
       {/* Header Section */}
-      <div className="bg-[#2E1499] text-white py-20 px-6 text-center">
-        <div className="max-w-4xl mx-auto">
-          <p className="text-sm text-blue-200 mb-4 font-medium uppercase tracking-wider flex items-center justify-center gap-2">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link> 
-            <ChevronRight size={14} /> 
-            <span>Insights & Updates</span>
-          </p>
-          <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4">Insights & Updates</h1>
-          <p className="text-indigo-100 text-lg">
-            get the latest proof of funds updates on our pages as we drop them
+      <div className="bg-[#EEE9FD] text-[#120E00] pt-8 md:pt-12 pb-4 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h1 className="text-[2.75rem] sm:text-6xl md:text-7xl lg:text-[5.5rem] font-medium tracking-tight leading-[1.05] text-[#120E00] max-w-4xl">Insights &amp; <span className="font-[family-name:var(--font-accent),Georgia,serif] italic font-normal text-[#2E1499]">Updates</span></h1>
+          <p className="mt-8 text-base md:text-lg text-[#120E00]/80 max-w-xl md:max-w-3xl leading-relaxed">
+            Get the latest proof of funds guides and updates as we publish them.
           </p>
         </div>
       </div>
