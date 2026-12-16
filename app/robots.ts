@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/private/'],
     },
-    sitemap: 'https://proofoffund.com.ng/sitemap.xml',
+    sitemap: 'https://www.proofoffund.com.ng/sitemap.xml',
   };
 }

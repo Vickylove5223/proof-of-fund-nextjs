@@ -6,7 +6,7 @@ import { testimonials } from '../../lib/testimonials';
 export const metadata: Metadata = {
   title: 'Collected Client Stories | POF NG by Clearato Global',
   description: 'Read what our clients say about getting their proof of funds with POF NG, and how they found us.',
-  alternates: { canonical: 'https://proofoffund.com.ng/testimonials' },
+  alternates: { canonical: 'https://www.proofoffund.com.ng/testimonials' },
   robots: { index: true, follow: true },
 };
 

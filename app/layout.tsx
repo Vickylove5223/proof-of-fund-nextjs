@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'sw
 const instrumentSerif = Instrument_Serif({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], variable: '--font-accent', display: 'swap' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://proofoffund.com.ng'),
+  metadataBase: new URL('https://www.proofoffund.com.ng'),
   title: {
     default: 'POF NG by Clearato Global | 100% Verifiable Proof of Funds Nigeria',
     template: '%s | POF NG by Clearato Global'
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'POF NG by Clearato Global | 100% Verifiable Proof of Funds',
     description: 'Get your proof of funds sorted in 24-48 hours with POF NG by Clearato Global. Fast, reliable, and verifiable for visa or business applications.',
-    url: 'https://proofoffund.com.ng',
+    url: 'https://www.proofoffund.com.ng',
     siteName: 'POF NG by Clearato Global',
     images: [
       {
@@ -52,8 +52,8 @@ const jsonLd = {
   '@type': 'FinancialService',
   name: 'POF NG by Clearato Global',
   alternateName: ['POF NG', 'POFNG', 'Proof of Fund NG', 'Proof of Funds Nigeria', 'Clearato Global'],
-  url: 'https://proofoffund.com.ng',
-  logo: 'https://proofoffund.com.ng/logo.png',
+  url: 'https://www.proofoffund.com.ng',
+  logo: 'https://www.proofoffund.com.ng/logo.png',
   telephone: '+2348103669924',
   email: 'info@proofoffund.com.ng',
   description: 'Fast, reliable, and verifiable Proof of Funds in Nigeria provided by POF NG by Clearato Global for visa, business, and education applications.',

@@ -4,12 +4,12 @@ export const metadata: Metadata = {
   title: 'Proof Of Fund Calculator',
   description: 'Calculate your Proof of Funds effortlessly. Get a detailed breakdown of monthly and total interest for Nigerian banks.',
   alternates: {
-    canonical: 'https://proofoffund.com.ng/proof-of-fund-calculator',
+    canonical: 'https://www.proofoffund.com.ng/proof-of-fund-calculator',
   },
   openGraph: {
     title: 'Proof Of Fund Calculator | POF NG by Clearato Global',
     description: 'Calculate your Proof of Funds effortlessly with POF NG by Clearato Global. Get a detailed breakdown of monthly and total interest for Nigerian banks.',
-    url: 'https://proofoffund.com.ng/proof-of-fund-calculator',
+    url: 'https://www.proofoffund.com.ng/proof-of-fund-calculator',
   }
 };
 

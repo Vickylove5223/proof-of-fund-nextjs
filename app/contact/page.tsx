@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Us | POF NG by Clearato Global',
     description: 'Get in touch with POF NG by Clearato Global. We process 100% verifiable proof of funds within 24-48 hours.',
-    url: 'https://proofoffund.com.ng/contact',
+    url: 'https://www.proofoffund.com.ng/contact',
   },
 };
 
@@ -20,7 +20,7 @@ const jsonLd = {
   '@type': 'ContactPage',
   name: 'Contact POF NG by Clearato Global',
   description: 'Contact POF NG by Clearato Global for fast, reliable, and verifiable proof of funds.',
-  url: 'https://proofoffund.com.ng/contact',
+  url: 'https://www.proofoffund.com.ng/contact',
   mainEntity: {
     '@type': 'Organization',
     name: 'POF NG by Clearato Global',

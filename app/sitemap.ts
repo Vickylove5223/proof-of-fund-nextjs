@@ -4,7 +4,7 @@ import { getAllPosts } from '../lib/markdown';
 const DEFAULT_LASTMOD = new Date('2026-12-04T00:00:00.000Z');
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://proofoffund.com.ng';
+  const baseUrl = 'https://www.proofoffund.com.ng';
 
   const posts = getAllPosts('posts')
     .filter((post) => !post.meta.canonical)

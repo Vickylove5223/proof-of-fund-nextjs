@@ -33,7 +33,7 @@ export default function HowWeWorkPage() {
     },
     { 
       q: "What are the documents required for starting?", href: "/see-requirements", cat: "before", 
-      a: "See the requirement here: https://proofoffund.com.ng/see-requirements/" 
+      a: "See the requirement here: https://www.proofoffund.com.ng/see-requirements/" 
     },
     { 
       q: "How long will this take?", href: "/how-long-does-it-take-to-arrange-proof-of-funds-in-nigeria", cat: "during", 

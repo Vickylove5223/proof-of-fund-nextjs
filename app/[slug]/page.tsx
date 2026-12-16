@@ -164,17 +164,17 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
     '@type': 'Article',
     headline: post.meta.title,
     description: post.meta.description || post.meta.title,
-    image: post.meta.image ? [`https://proofoffund.com.ng${post.meta.image}`] : undefined,
+    image: post.meta.image ? [`https://www.proofoffund.com.ng${post.meta.image}`] : undefined,
     author: { '@type': 'Person', name: 'Victoria Ajetomobi' },
     publisher: {
       '@type': 'Organization',
       name: 'POF NG by Clearato Global',
       alternateName: ['POF NG', 'Clearato Global'],
-      logo: { '@type': 'ImageObject', url: 'https://proofoffund.com.ng/logo.png' },
+      logo: { '@type': 'ImageObject', url: 'https://www.proofoffund.com.ng/logo.png' },
     },
     datePublished: isoDate,
     dateModified: isoDate,
-    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://proofoffund.com.ng${post.meta.canonical || `/${post.slug}`}` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://www.proofoffund.com.ng${post.meta.canonical || `/${post.slug}`}` },
   };
   return (
     <div className="bg-[#EEE9FD] min-h-screen">

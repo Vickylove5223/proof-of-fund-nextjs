@@ -9,6 +9,11 @@ const nextConfig = {
   compress: true,
   async redirects() {
     return [
+      // Specific legacy /guides/ URLs first: single hop, no redirect chains.
+      { source: '/guides/how-to-use-real-estate-and-land-as-proof-of-funds-for-your-visa', destination: '/guides', permanent: true },
+      { source: '/guides/how-to-get-proof-of-funds', destination: '/how-to-get-proof-of-fund-in-nigeria', permanent: true },
+      { source: '/guides/how-to-get-proof-of-funds-in-nigeria', destination: '/how-to-get-proof-of-fund-in-nigeria', permanent: true },
+      { source: '/guides/australia-student-visa-proof-of-funds', destination: '/australia-student-visa-proof-of-funds-from-nigeria-2026-complete-requirements-guide', permanent: true },
       {
         source: '/guides/:slug',
         destination: '/:slug',
