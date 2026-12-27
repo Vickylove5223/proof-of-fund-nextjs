@@ -6,6 +6,7 @@ import PostCard from '../components/PostCard';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 import PostIntroCTA from '../components/PostIntroCTA';
 import PostOutroCTA from '../components/PostOutroCTA';
+import MySellerBanner from '../components/MySellerBanner';
 
 export async function generateStaticParams() {
   const pages = getPostSlugs('pages');
@@ -210,6 +211,8 @@ function PostView({ post, contentHtml, relatedPosts }: { post: any; contentHtml:
         <PostIntroCTA />
 
         <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[0] }} />
+
+        <MySellerBanner className="my-12" />
 
         {chunks[1] && (
           <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: chunks[1] }} />
