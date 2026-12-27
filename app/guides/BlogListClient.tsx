@@ -19,7 +19,6 @@ export default function BlogListClient({ posts }: { posts: any[] }) {
     });
   }, [posts, searchQuery]);
 
-  const currentPosts = filteredPosts.slice(0, visibleCount);
   const hasMore = visibleCount < filteredPosts.length;
 
   const loadMore = () => {
@@ -63,8 +62,12 @@ export default function BlogListClient({ posts }: { posts: any[] }) {
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-6 lg:gap-x-8 gap-y-8 sm:gap-y-14 min-h-[400px]">
-          {currentPosts.map((post) => (
-            <PostCard key={post.slug} slug={post.slug} title={post.meta.title} image={post.meta.image} />
+          {/* Every card stays in the HTML so crawlers can follow all links;
+              cards past the current page are only hidden. */}
+          {filteredPosts.map((post, index) => (
+            <div key={post.slug} className={index < visibleCount ? undefined : 'hidden'}>
+              <PostCard slug={post.slug} title={post.meta.title} image={post.meta.image} />
+            </div>
           ))}
         </div>
       )}

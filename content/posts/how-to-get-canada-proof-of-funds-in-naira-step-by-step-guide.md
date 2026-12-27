@@ -39,7 +39,7 @@ Let's walk through it step-by-step.
 
 The amount you need depends on your immigration program and the number of family members coming with you. For students, the minimum amount for living expenses (outside of Quebec) is currently set by [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html).
 
-Check IRCC's official website for the most up-to-date figures, as they can change. For our example, let's use the requirement for a single student, which is $10,000 CAD for living expenses.
+Check IRCC's official website for the most up-to-date figures, as they can change. For our example, let's use the requirement for a single student, which is $23,448 CAD for living expenses (applications from 1 September 2026).
 
 ### Step 2: Add Your First-Year Tuition Fees (For Students)
 
@@ -47,7 +47,7 @@ If you're applying for a study permit, you must add the full cost of your first 
 
 Let's assume your tuition is $18,000 CAD.
 
-Your total required amount in CAD would be: $10,000 (living expenses) + $18,000 (tuition) = $28,000 CAD.
+Your total required amount in CAD would be: $23,448 (living expenses) + $18,000 (tuition) = $41,448 CAD.
 
 ![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](/wp-content/uploads/2025/10/ai-generated-8s533mvebvh.jpg)
 
@@ -63,11 +63,11 @@ For this guide, let's use an example exchange rate of 1 CAD = 1,100 NGN.
 
 Now, simply multiply your total required amount in CAD by the current exchange rate to get the equivalent in Naira.
 
-Using our example: $28,000 CAD x 1,100 NGN/CAD = ₦30,800,000.
+Using our example: $41,448 CAD x 1,100 NGN/CAD = ₦45,592,800.
 
 To be safe, we always recommend adding a 10-15% buffer to your final amount. This covers any sudden currency fluctuations and shows the visa officer you have more than just the bare minimum.
 
-With a 10% buffer, your target amount would be approximately ₦33,880,000.
+With a 10% buffer, your target amount would be approximately ₦50,152,000.
 
 Want a faster way to estimate? Try our handy [Proof of Fund Calculator](/proof-of-fund-calculator) to get a quick idea of what you'll need.
 

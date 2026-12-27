@@ -1,4 +1,4 @@
-import { getPostBySlug, getPostSlugs, markdownToHtml, getAllPosts } from '../../lib/markdown';
+import { getPostBySlug, getPostSlugs, markdownToHtml, getRelatedPosts } from '../../lib/markdown';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
@@ -274,8 +274,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   try {
     const post = getPostBySlug(slug, 'posts');
     const contentHtml = await markdownToHtml(post.content || '');
-    const allPosts = getAllPosts('posts');
-    const relatedPosts = allPosts.filter((p) => p.slug !== slug).slice(0, 3);
+    const relatedPosts = getRelatedPosts(slug);
     return <PostView post={post} contentHtml={contentHtml} relatedPosts={relatedPosts} />;
   } catch (e) {
     notFound();

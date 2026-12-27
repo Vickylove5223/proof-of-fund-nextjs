@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.6,
     },
+    ...['/step-guides', '/contact'].map((path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: DEFAULT_LASTMOD,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     ...posts,
     ...pages,
   ];

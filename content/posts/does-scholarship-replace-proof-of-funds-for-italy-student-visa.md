@@ -67,3 +67,10 @@ Keeping your documents accurate and understanding the real requirements will sav
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Does a Scholarship Replace Proof of Funds for UK, Canada, Germany & USA Visas?](/does-scholarship-replace-proof-of-funds-uk-canada-germany-usa)
+- [Proof of Funds for Italy Student Visa from Nigeria (2026 Guide)](/proof-of-funds-for-italy-student-visa-from-nigeria)
+- [Embassy of Italy in Abuja](https://ambabuja.esteri.it/en/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

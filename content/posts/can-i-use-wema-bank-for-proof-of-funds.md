@@ -2,36 +2,44 @@
 title: Can I use Wema Bank for proof of funds in Nigeria?
 slug: can-i-use-wema-bank-for-proof-of-funds
 type: post
-description: Find out if you can use Wema Bank for your proof of funds when applying for a visa, study permit, or immigration from Nigeria.
+description: 'Wema Bank and ALAT statements for visa applications: digital copies, consent and verification.'
 seo_title: Can I use Wema Bank for proof of funds?
 image: /wp-content/uploads/2025/02/two-business-woman-cafe_1157-14528.jpg
 date: '2025-11-27T12:00:00.000Z'
 ---
- Stop risking your visa approval with insufficient funds!
-POF NG by Clearato Global provides 100% verifiable bank statements from top commercial banks.
- Call: [08103669924](tel:08103669924) |  WhatsApp: [Message us now](https://wa.me/2348103669924)
+Yes. If you bank digitally through ALAT, the main thing to settle is whether your destination accepts an electronic statement or wants a stamped one.
 
-### How to Get Your Proof of Funds using Wema Bank
+*Checked 27 December 2026. Confirm current bank procedures with the bank and document rules with your embassy.*
 
-1. Direct Deposit: If you already have the required funds, simply leave them in your Wema Bank account for the required duration (e.g., 28 days for the UK, or up to 6 months for Canada).
-2. Using a POF Service: If you don't have the liquid cash, you can use a verified Proof of Funds service like POF NG by Clearato Global. We work with finance partners to temporarily fund your Wema Bank account securely so you can generate a legitimate, verifiable statement.
+## Digital statements
 
-> *"We help hundreds of applicants secure their visas by ensuring their bank statements meet all embassy requirements without fail."*
+ALAT's developer pages describe a statement service in which an organisation receives a customer's statement only after the customer consents in the ALAT app, and name embassies among possible users. That does not mean a particular embassy uses it. Do not assume it does.
 
-### Conclusion
+## Making a downloaded statement usable
 
-So, if you are wondering if you can use Wema Bank for proof of funds, you can proceed with confidence. Just ensure your account is properly funded and your statement is printed directly from the bank or verified digitally.
+- Download the original file rather than sending screenshots
+- Do not edit, merge or re-save it in another program
+- Check it shows your full name, account number, dates and balance
+- If the checklist asks for a stamp or signature, take it to a Wema branch
 
-For affordable and secure funding assistance into your Wema Bank account, [Contact POF NG by Clearato Global today](/).
+## Keep consent in your hands
 
+Approve data sharing only for a request you started and recognise. No agent needs your password, PIN or one-time code.
 
-### Ready to proceed?
-Call or WhatsApp us immediately to get your account funded:
- Call us directly: [08103669924](tel:08103669924)  
- Chat with us on WhatsApp: [Click here to chat instantly](https://wa.me/2348103669924)  
+## Where we can help
 
-*POF NG by Clearato Global is your trusted partner for fast, secure, and hassle-free Proof of Funds in Nigeria.*
+POF NG by Clearato Global can help you prepare your bank documents. Show only money that is really available to you and state its true source: borrowed money presented as your own can get a visa refused and affect later applications. No bank or agent can guarantee approval.
 
-Prefer an in-person meeting?
-You can also visit us at our office:
- 161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+Message us on [WhatsApp](https://wa.me/2348103669924) or call [08103669924](tel:08103669924).
+
+## Related guides
+
+- [How to Get a Bank Statement for Immigration in Nigeria (Step-by-Step Guide)](/how-to-get-bank-statement-for-immigration-in-nigeria)
+- [Can I Use PiggyVest or Cowrywise as Proof of Funds for a Visa in Nigeria?](/can-i-use-piggyvest-or-cowrywise-as-proof-of-funds-for-visa)
+- [What Is Acceptable Proof of Funds](/what-is-acceptable-proof-of-funds)
+
+## Sources
+
+- [Wema Bank website](https://wemabank.com/)
+- [CBN Guide to Charges, April 2026](https://www.cbn.gov.ng/Out/2026/CCD/Signed%20Guide%20to%20Charges%20April%202026.pdf)
+- [ALAT: get statement service](https://playground.alat.ng/product-get-statement-service)

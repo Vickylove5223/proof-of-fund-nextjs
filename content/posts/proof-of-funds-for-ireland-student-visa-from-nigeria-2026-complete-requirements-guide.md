@@ -115,3 +115,9 @@ Contact us today via WhatsApp or our website for a free consultation. Tell us yo
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [How Nigerians Can JAPA to Ireland: A Comprehensive Guide](/how-nigerians-can-japa-to-ireland-a-comprehensive-guide)
+- [Proof of Funds for Netherlands Student Visa from Nigeria: 2026 Complete Guide](/proof-of-funds-for-netherlands-student-visa-from-nigeria)
+- [Proof of Funds for Nordic Student Visas from Nigeria: Finland, Norway, Sweden, Denmark](/proof-of-funds-for-nordic-countries-student-visas-from-nigeria)

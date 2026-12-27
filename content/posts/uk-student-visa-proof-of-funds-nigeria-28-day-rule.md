@@ -29,8 +29,8 @@ Here is the critical breakdown of how the 28-day rule works:
 For a UK Student Visa, your POF is calculated as:
 Outstanding Tuition Fees + Living Expenses (for up to 9 months)
 
-*   If studying in London: £1,334 per month (approx. £12,006 total for living expenses).
-*   If studying outside London: £1,023 per month (approx. £9,207 total for living expenses).
+*   If studying in London: £1,570 per month (approx. £14,130 total for living expenses).
+*   If studying outside London: £1,203 per month (approx. £10,827 total for living expenses).
 
 *(Always use the [OANDA](https://www.oanda.com/currency-converter/en/) currency converter tool, which the UKVI uses, to ensure your Naira equivalent safely covers the GBP requirement against currency fluctuations).*
 
@@ -64,3 +64,8 @@ Call or WhatsApp us immediately to start your 28-day UK Visa funding cycle:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [UK Child Student Visa Proof of Funds & 28-Day Rule from Nigeria (2026 Guide)](/uk-child-student-visa-proof-of-funds-28-day-rule-nigeria)
+- [Do Bank SMS Charges, VAT, or Stamp Duty Break the UK 28-Day Rule? (Zero-Dip Guide)](/do-bank-sms-charges-or-stamp-duty-break-uk-28-day-rule)

@@ -64,3 +64,8 @@ The shift from three to six months doubled the runway Nigerians need. If your ac
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [European Commission: EU visa policy](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

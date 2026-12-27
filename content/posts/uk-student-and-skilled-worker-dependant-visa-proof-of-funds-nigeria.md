@@ -33,8 +33,8 @@ Under current UK immigration restrictions, most taught Master's students cannot 
 
 If you qualify to bring dependants as a research or funded student:
 
-* **London courses:** **£845 per month** per dependant (up to 9 months = **£7,605 per dependant**), plus the student's **£13,761** and unpaid tuition.
-* **Outside London courses:** **£680 per month** per dependant (up to 9 months = **£6,120 per dependant**), plus the student's **£10,224** and unpaid tuition.
+* **London courses:** **£845 per month** per dependant (up to 9 months = **£7,605 per dependant**), plus the student's **£14,130** and unpaid tuition.
+* **Outside London courses:** **£680 per month** per dependant (up to 9 months = **£6,120 per dependant**), plus the student's **£10,827** and unpaid tuition.
 
 > Preparing a joint family UK application and need your full combined balance held cleanly for 28 days? [POF NG by Clearato Global](/) structures Tier-1 commercial bank POF for individuals and families within 24 to 48 hours.
 > Call: [08103669924](tel:08103669924) | WhatsApp: [Chat With Our Team](https://wa.me/2348103669924)
@@ -56,3 +56,7 @@ Call: [08103669924](tel:08103669924) | WhatsApp: [Message us now](https://wa.me/
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [GOV.UK: Student visa dependants](https://www.gov.uk/student-visa/family-members)

@@ -65,3 +65,7 @@ Call or WhatsApp us immediately to secure your UK Visa funding:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [List of Approved Banks for Canada Visa in Nigeria (IRCC Accepted)](/list-of-approved-banks-for-canada-visa-in-nigeria)

@@ -54,9 +54,9 @@ The rate you are quoted isn't arbitrary. Several factors determine the final per
 
 Cost Breakdown by Provider (2026)
 
-These fees act as the effective "interest" or processing cost for borrowing the temporary funds needed to print a valid 6-month or 28-day bank statement. \[[1](https://edfinmfb.com/edfin-proof-of-fund), 2, [3](/how-to-get-proof-of-funds-in-nigeria-a-complete-guide)\]
+These fees act as the effective "interest" or processing cost for borrowing the temporary funds needed to print a valid 6-month or 28-day bank statement. \[1, 2, [3](/how-to-get-proof-of-funds-in-nigeria-a-complete-guide)\]
 
-*   Specialized POF Firms: Rates typically range from 2.4% to 3.5%. Some providers charge around 1.8% for specific entry amounts or require upfront fees as low as 2.9% for higher amounts (e.g., ₦30M+). \[[1](https://easifyfund.ng/), [2](https://www.facebook.com/groups/306837494102160/posts/1543872493731981/), [3](https://edfinmfb.com/edfin-proof-of-fund), 4\]
+*   Specialized POF Firms: Rates typically range from 2.4% to 3.5%. Some providers charge around 1.8% for specific entry amounts or require upfront fees as low as 2.9% for higher amounts (e.g., ₦30M+). \[[1](https://easifyfund.ng/), [2](https://www.facebook.com/groups/306837494102160/posts/1543872493731981/), 3, 4\]
 *   Commercial Banks (e.g., UBA, FirstBank, Access): Standard POF loans usually range between 3.3% and 5.0% flat per month, with existing customers occasionally receiving preferential rates. \[1, [2](/how-to-get-proof-of-funds-in-nigeria-a-complete-guide)\]
 
 ### Why Use a Trusted Agent Like POF NG by Clearato Global?

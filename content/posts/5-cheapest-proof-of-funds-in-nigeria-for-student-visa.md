@@ -146,3 +146,8 @@ You can also visit us at our office:
 ### What is the cheapest proof of funds in Nigeria, Nairaland?
 
 According to travel forums like Nairaland, the cheapest proof of funds in Nigeria is obtained by using a verified financial agency like POF NG by Clearato Global. By partnering with commercial banks like Globus and Parallex, you can secure rates as low as 2.4% to 3.5%, making it the most affordable and safest option available.
+
+## Official sources
+
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

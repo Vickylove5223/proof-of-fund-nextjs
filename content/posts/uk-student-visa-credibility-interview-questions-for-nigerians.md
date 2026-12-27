@@ -25,7 +25,7 @@ The test has a name in the rules: are you a genuine student? Here are the questi
 
 This is where your file and your mouth must match perfectly:
 
-"How are you funding your studies?" - State the structure precisely: "Tuition of £16,500 - £6,000 deposit already paid, the balance from my father's account; maintenance of £9,207 held in my own GTBank account for over 28 days." Vague answers ("my family will handle it") invite the refusal. Know the [maintenance rules](/how-to-get-proof-of-funds-for-uk-student-visa-nigeria) and, critically - [who is allowed to hold your funds](/who-can-sponsor-your-uk-student-visa-proof-of-funds).
+"How are you funding your studies?" - State the structure precisely: "Tuition of £16,500 - £6,000 deposit already paid, the balance from my father's account; maintenance of £10,827 held in my own GTBank account for over 28 days." Vague answers ("my family will handle it") invite the refusal. Know the [maintenance rules](/how-to-get-proof-of-funds-for-uk-student-visa-nigeria) and, critically - [who is allowed to hold your funds](/who-can-sponsor-your-uk-student-visa-proof-of-funds).
 
 "What does your sponsor do? What is their income?" - The plausibility check: declared income must credibly produce the balances shown. This is the interview version of the [genuineness analysis officers run on statements](/funds-parking-why-large-unexplained-deposits-get-nigerian-visas-refused).
 
@@ -60,3 +60,7 @@ WhatsApp: 08103669924, or check your maintenance amount on the [proof of funds c
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [GOV.UK: money you need for a Student visa](https://www.gov.uk/student-visa/money)

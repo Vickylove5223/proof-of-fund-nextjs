@@ -62,3 +62,7 @@ Call or WhatsApp us immediately to safely secure your Proof of Funds:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Banks Not Accepted by UKVI in Nigeria (Does UKVI Accept Microfinance?)](/banks-not-accepted-by-ukvi-nigeria)

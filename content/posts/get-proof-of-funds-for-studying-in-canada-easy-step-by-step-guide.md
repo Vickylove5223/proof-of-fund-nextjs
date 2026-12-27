@@ -87,3 +87,7 @@ How do I get GIC? You can apply online through a Canadian bank such as Scotiaban
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [How to Get Canada Proof of Funds in Naira (Step-by-Step Guide)](/how-to-get-canada-proof-of-funds-in-naira-step-by-step-guide)

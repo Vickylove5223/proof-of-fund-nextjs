@@ -100,3 +100,8 @@ Contact us today to get a free quote and let us help make your journey to Poland
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Study in Poland](https://study.gov.pl/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

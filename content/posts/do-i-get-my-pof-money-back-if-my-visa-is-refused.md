@@ -64,3 +64,8 @@ Send us your refusal letter on Call/WhatsApp: 08103669924 for a free assessment,
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

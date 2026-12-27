@@ -42,3 +42,7 @@ Call or WhatsApp us immediately to get your account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Nigeria Deposit Insurance Corporation](https://ndic.gov.ng/)

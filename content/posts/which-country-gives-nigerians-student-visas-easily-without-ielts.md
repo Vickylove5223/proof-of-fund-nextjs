@@ -58,3 +58,9 @@ Call or WhatsApp us immediately to secure your verifiable POF document:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Which Country is the Cheapest for Nigerian Students to Study Abroad?](/which-country-is-the-cheapest-for-nigerian-students-to-study-abroad)
+- [10 Countries With the Lowest Proof of Funds Requirements for Student Visas (2026)](/countries-with-the-lowest-proof-of-funds-requirements-for-student-visas-2026)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

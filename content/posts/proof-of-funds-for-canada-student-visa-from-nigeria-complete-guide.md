@@ -24,7 +24,7 @@ Tell us your target amount, preferred bank, and timeline, we’ll guide you on t
 
 As of applications on or after September 1, 2026, IRCC updated the cost-of-living requirement. For provinces outside Quebec, a single student must show:
 
-*   Living expenses: CAD $22,895 per year (for the applicant alone).
+*   Living expenses: CAD $23,448 per year (for the applicant alone).
 *   First-year tuition fees (as stated in your Letter of Acceptance).
 *   Return transportation (typically CAD $1,000–2,000).
 
@@ -37,7 +37,7 @@ Family Additions (approximate):
 Example for a single Nigerian student:
 
 *   Tuition: CAD $18,000–25,000 (common range)
-*   Living: CAD $22,895
+*   Living: CAD $23,448
 *   Travel: CAD $1,500
 *   Total to show: Often CAD $42,000–55,000+ (roughly ₦40–55 million at current rates).
 
@@ -115,8 +115,13 @@ You can also visit us at our office:
 
 ### IRCC proof of funds study permit
 
-When applying for an IRCC proof of funds study permit, you must demonstrate to the Canadian government that you can support yourself financially. This means you must show liquid cash to cover your first year of tuition, plus $20,635 CAD for your first year of living expenses (as a single student), and travel costs. The IRCC strictly evaluates this through your 4-to-6-month bank statement.
+When applying for an IRCC proof of funds study permit, you must demonstrate to the Canadian government that you can support yourself financially. This means you must show liquid cash to cover your first year of tuition, plus $23,448 CAD for your first year of living expenses (as a single student), and travel costs. The IRCC strictly evaluates this through your 4-to-6-month bank statement.
 
 ### Proof of funds Canada student visa 2026
 
-For a Proof of funds Canada student visa 2026 application, the IRCC has maintained the updated cost-of-living requirement introduced recently. A single applicant from Nigeria must show a minimum of $20,635 CAD (approx. ₦24 Million) purely for living expenses, in addition to their full first-year tuition. It is highly recommended to use a Tier-1 commercial bank to avoid verification delays.
+For a Proof of funds Canada student visa 2026 application, the IRCC has maintained the updated cost-of-living requirement introduced recently. A single applicant from Nigeria must show a minimum of $23,448 CAD purely for living expenses, in addition to their full first-year tuition. It is highly recommended to use a Tier-1 commercial bank to avoid verification delays.
+
+## Related guides
+
+- [How to Calculate Proof of Funds for Canada Student Visa](/how-to-calculate-proof-of-funds-for-canada-student-visa)
+- [Proof of Funds for Canada Student Visa in Nigeria: A Comprehensive Guide](/how-to-get-proof-of-funds-for-canada-student-visa-in-nigeria)

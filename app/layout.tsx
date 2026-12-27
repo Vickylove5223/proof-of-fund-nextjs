@@ -134,6 +134,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <li><Link href="/step-guides" className="hover:text-[#b9a8f5] transition-colors">How We Work</Link></li>
                   <li><Link href="/guides" className="hover:text-[#b9a8f5] transition-colors">Insights &amp; Updates</Link></li>
                   <li><Link href="/proof-of-fund-calculator" className="hover:text-[#b9a8f5] transition-colors">POF Calculator</Link></li>
+                  <li><Link href="/testimonials" className="hover:text-[#b9a8f5] transition-colors">Client Stories</Link></li>
                   <li><Link href="/contact" className="hover:text-[#b9a8f5] transition-colors">Contact Us</Link></li>
                 </ul>
 

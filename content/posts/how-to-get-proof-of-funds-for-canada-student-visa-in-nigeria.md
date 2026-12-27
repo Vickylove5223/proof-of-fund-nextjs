@@ -4,7 +4,7 @@ slug: how-to-get-proof-of-funds-for-canada-student-visa-in-nigeria
 date: '2025-12-02T10:27:32.000Z'
 type: post
 description: 'A comprehensive guide to proof of funds for a Canada student visa from Nigeria, requirements, acceptable documents, and how to avoid refusal.'
-seo_title: 'Proof of Funds for Canada Student Visa (Nigeria)'
+seo_title: 'How to Get Proof of Funds for a Canada Student Visa'
 image: /wp-content/uploads/2025/02/tourist-carrying-baggage_23-2151747389.jpg
 ---
 Proof of Funds for Canada Student Visa in Nigeria: A Comprehensive Guide
@@ -33,7 +33,7 @@ This shows them you won’t face financial hardship or need to rely on public fu
 According to [Immigration, Refugees and Citizenship Canada (IRCC)](https://www.canada.ca/), you need to show you have enough money for:
 
 *   Your first year of tuition fees.
-*   Living expenses for one year (CAD $20,635 for a single applicant, as of January 1, 2024).
+*   Living expenses for one year (CAD $23,448 for a single applicant, for applications from 1 September 2026).
 *   Travel expenses to and from Canada.
 
 The living expense amount is fixed by [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html), but your tuition will vary depending on your school and program. Always check your admission letter for the exact tuition fee.
@@ -43,7 +43,7 @@ The living expense amount is fixed by [IRCC](https://www.canada.ca/en/immigratio
 Let’s imagine your first year’s tuition is CAD $18,000. Here’s how you’d calculate your total required funds:
 
 *   Tuition: CAD $18,000
-*   Living Expenses: CAD $20,635
+*   Living Expenses: CAD $23,448
 *   Total Required: CAD $38,635
 
 Now, let’s convert this to Nigerian Naira (NGN). Assuming an exchange rate of 1 CAD = 1,100 NGN (Note: exchange rates fluctuate daily, so always use the current rate from a reliable source like the [Central Bank of Nigeria](https://www.cbn.gov.ng/) or [XE.com](https://www.xe.com/)):

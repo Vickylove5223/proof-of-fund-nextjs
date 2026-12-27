@@ -87,3 +87,8 @@ If you need assistance with [getting your financial documents in order](/how-to-
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [China visa application service](https://www.visaforchina.cn/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

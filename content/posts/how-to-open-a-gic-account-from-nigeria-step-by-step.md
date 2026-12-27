@@ -13,7 +13,7 @@ This is that guide.
 
 ## Step 0: Know the Number
 
-For 2026 applications outside Quebec, the GIC amount tracks the living-cost requirement - CAD $22,895 (Scotiabank quotes the required deposit plus a ~$200 program fee). At current rates budget ₦27m–₦30m for the wire, plus transfer charges. Confirm the live figure on your chosen bank's page before wiring.
+For applications from 1 September 2026 outside Quebec, the GIC amount tracks the living-cost requirement - CAD $23,448 (Scotiabank quotes the required deposit plus a ~$200 program fee). Convert at the current exchange rate and allow for transfer charges. Confirm the live figure on your chosen bank's page before wiring.
 
 ## Step 1: Choose Your Bank
 

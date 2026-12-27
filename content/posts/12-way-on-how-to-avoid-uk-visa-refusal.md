@@ -159,3 +159,9 @@ _Remember: UK visa approval depends on demonstrating you have genuine funds avai
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Common Mistakes in 28-Day Proof of Funds for UK Visas (and How to Avoid Them)](/common-mistakes-in-28-day-proof-of-funds-for-uk-visas-and-how-to-avoid-them)
+- [How to Reapply After a UK Visa Refusal Under Appendix V 4.2 (Financial Reasons)](/how-to-reapply-after-uk-visa-refusal-appendix-v-4-2-financial-reasons)
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)

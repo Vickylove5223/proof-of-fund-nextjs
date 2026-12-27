@@ -29,7 +29,7 @@ Under public procurement rules (including [Bureau of Public Procurement (BPP)](h
 A strong balance alone will not pass pre-qualification if your corporate compliance file is incomplete. Evaluators cross-check your financial proof against:
 
 1. [Corporate Affairs Commission (CAC)](https://www.cac.gov.ng/) Certificate of Incorporation, MEMART, and up-to-date Status Report (confirming your business objects align with the tender)
-2. Valid [Federal Inland Revenue Service (FIRS)](https://www.firs.gov.ng/) Tax Clearance Certificate (TCC) for the preceding three years
+2. Valid [Nigeria Revenue Service (NRS, formerly FIRS)](https://www.nrs.gov.ng/) Tax Clearance Certificate (TCC) for the preceding three years
 3. Audited Financial Statements prepared by a registered accounting firm
 4. Relevant sector registrations such as BPP Interim Registration Report (IRR), PENCOM, ITF, NSITF, and SCUML where applicable
 

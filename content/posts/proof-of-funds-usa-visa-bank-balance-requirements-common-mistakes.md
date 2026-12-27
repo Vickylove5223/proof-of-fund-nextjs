@@ -117,3 +117,9 @@ Many applicants find independent immigration-resource guides helpful.
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [UK 2-Year, 5-Year & 10-Year Visit Visa Bank Balance Requirements from Nigeria (2026)](/uk-2-year-5-year-10-year-long-term-visit-visa-bank-balance-nigeria)
+- [US Department of State: visitor visas](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

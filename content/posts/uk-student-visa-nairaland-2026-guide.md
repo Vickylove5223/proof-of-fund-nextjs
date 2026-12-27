@@ -65,3 +65,8 @@ Call or WhatsApp us immediately to start your 28-day funding cycle:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Proof of Funds UK Student Visa Nairaland (What You Must Know)](/proof-of-funds-uk-student-visa-nairaland)
+- [GOV.UK: money you need for a Student visa](https://www.gov.uk/student-visa/money)

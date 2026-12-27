@@ -22,7 +22,7 @@ Proof of Funds (POF) is the minimum amount of money required to cover your tuiti
 
 ### How much proof of funds do you need for a Canada student visa?
 
-To accurately determine how much proof of funds you need for a Canada student visa, you must calculate your first year of tuition plus $20,635 CAD for your first year of living expenses (as a single student). If you are bringing family members, you must add an additional $5,055 CAD for the first family member, and $5,893 CAD for each subsequent family member.
+To accurately determine how much proof of funds you need for a Canada student visa, you must calculate your first year of tuition plus $23,448 CAD for your first year of living expenses (as a single student). If you are bringing family members, the total living-cost requirement is $29,192 CAD for two people and $35,888 CAD for three (applications from 1 September 2026, outside Quebec).
 
 Here is the exact step-by-step breakdown on how to calculate it:
 
@@ -36,7 +36,7 @@ For this example, let’s assume your tuition fee is 25,000 CAD for one academic
 
 According to the latest update, the living expenses requirement for one student is:
 
-*   20,635 CAD per year
+*   23,448 CAD per year
 
 This amount covers accommodation, food, transportation, books, and other basic needs.
 
@@ -45,42 +45,40 @@ This amount covers accommodation, food, transportation, books, and other basic n
 Now let’s calculate your total Proof of Funds:
 
 *   Tuition: 25,000 CAD
-*   Living Expenses: 20,635 CAD
+*   Living Expenses: 23,448 CAD
 
-Total POF = 25,000 + 20,635 = 45,635 CAD This is the minimum amount you must show in your bank statement if you haven’t paid any tuition yet.
+Total POF = 25,000 + 23,448 = 48,448 CAD This is the minimum amount you must show in your bank statement if you haven’t paid any tuition yet.
 
 ### Step 4: Convert to Naira (for Nigerian Students)
 
 If we assume an exchange rate of ₦1,200 per CAD:
 
-*   45,635 × 1,200 = ₦54.76 million
+*   48,448 × 1,200 = ₦58.14 million
 
 Step 5: If You Have Paid Part of Tuition Let’s say you already paid 10,000 CAD as a tuition deposit.
 
 *   Remaining tuition = 25,000 – 10,000 = 15,000 CAD
-*   Living expenses = 20,635 CAD
+*   Living expenses = 23,448 CAD
 
-Total POF = 15,000 + 20,635 = 35,635 CAD In Naira:
+Total POF = 15,000 + 23,448 = 38,448 CAD In Naira:
 
-*   35,635 × 1,200 = ₦42.76 million
-
-8 million.
+*   38,448 × 1,200 = ₦46.14 million
 
 ### Step 6: What If You Have a Family?
 
 The living expenses requirement increases if you are traveling with family members. For example:
 
-*   Student (single applicant): 20,635 CAD
-*   With 1 family member: higher
-*   With 2–3 family members: even higher
+*   Student (single applicant): 23,448 CAD
+*   With 1 family member: 29,192 CAD
+*   With 2 family members: 35,888 CAD; with 3: 43,572 CAD
 
  If you’re traveling with your spouse or children, you must add their living expenses to your tuition and show the total amount in your account.
 
 ### Key Takeaways
 
 *   Proof of Funds = Tuition Fees + Living Expenses
-*   For 2026, living expenses for one student = 20,635 CAD
-*   With tuition at 25,000 CAD, your total POF is 45,635 CAD (~₦54.8 million)
+*   For 2026, living expenses for one student = 23,448 CAD
+*   With tuition at 25,000 CAD, your total POF is 48,448 CAD (~₦58.1 million)
 *   If you have already paid part of your tuition, subtract it from the total
 *   Always check your admission letter for the exact tuition figure
 *   Families require higher proof of funds than a single applicant
@@ -114,7 +112,7 @@ Even a small shortfall can lead to rejection. It’s safer to show more than the
 
 Living expenses increase with dependents:
 
-*   One student: 20,635 CAD
+*   One student: 23,448 CAD
 
 *   Student + 1 family member: about 25,000 CAD
 
@@ -130,3 +128,9 @@ If you’re applying with your family or want updated amounts for multiple depen
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [How to Calculate OANDA Exchange Rate for UK and Canada Visa POF in Naira (2026)](/how-to-calculate-oanda-exchange-rate-for-uk-and-canada-visa-pof-in-naira)
+- [Proof of Funds for Canada Student Visa in Nigeria: A Comprehensive Guide](/how-to-get-proof-of-funds-for-canada-student-visa-in-nigeria)
+- [Securing Your Canadian Dream: Proof of Funds for Student Visa with Family (From Nigeria)](/how-to-get-proof-of-funds-for-canada-student-visa-with-family-in-nigeria)

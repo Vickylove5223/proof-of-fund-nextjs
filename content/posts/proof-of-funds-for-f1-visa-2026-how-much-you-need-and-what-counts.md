@@ -69,7 +69,7 @@ POF NG by Clearato Global provides a bridge. We can help you provide the require
 
 *   [Official US Student Visa Requirements](https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html)
 
-*   [EducationUSA - Financial Planning for International Students](https://educationusa.state.gov/your-5-steps-us-study/finance-your-studies)
+*   [EducationUSA - Financial Planning for International Students](https://educationusa.state.gov/educationusa.state.gov/your-5-steps-us-study/finance-your-studies.html)
 
 _Disclaimer: POF NG by Clearato Global provides financial documentation services. We are not immigration lawyers or university advisors.
 
@@ -78,3 +78,8 @@ Always consult your school’s International Student Office for specific I-20 re
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Canada GIC Proof of Funds Nigeria Requirements: Everything You Need to Know](/canada-gic-proof-of-funds-nigeria-requirements-everything-you-need-to-know)
+- [How Much Bank Balance Is Required for a UK Visit Visa from Nigeria? (2026 Guide)](/how-much-bank-balance-is-required-for-uk-visit-visa-from-nigeria)

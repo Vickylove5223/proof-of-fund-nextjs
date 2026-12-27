@@ -20,7 +20,7 @@ Every year, hundreds of Nigerian applicants get refused even though they calcula
 
 1. Open [OANDA Currency Converter](https://www.oanda.com/currency-converter/en/).
 2. Set **"Currency I Have"** to your required currency (**GBP**, **CAD**, **EUR**, or **AUD**) and **"Currency I Want"** to **NGN**.
-3. Enter your full required sum (for example: remaining unpaid tuition + 9 months UK living cost of £13,761 or £10,224).
+3. Enter your full required sum (for example: remaining unpaid tuition + 9 months UK living cost of £14,130 or £10,827).
 4. Note the **Interbank / OANDA Spot Rate** (not the black-market street rate).
 5. Multiply that Naira total by **1.10 to 1.15 (a 10%–15% safety buffer)** before funding your account.
 

@@ -118,3 +118,8 @@ Ready to take the first step? [Contact POF NG by Clearato Global](/) today to ge
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [VFS Global: Brazil visas in Nigeria](https://www.vfsglobal.com/brazil/nigeria/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

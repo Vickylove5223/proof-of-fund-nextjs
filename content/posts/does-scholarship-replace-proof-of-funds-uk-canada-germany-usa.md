@@ -20,7 +20,7 @@ Many Nigerian students celebrate a partial tuition scholarship and assume they n
 
 | Country | Full Scholarship (Tuition + Living) | Partial Tuition Scholarship |
 | --- | --- | --- |
-| United Kingdom | Official sponsor letter (e.g. Chevening/Commonwealth) replaces personal POF | Must still show remaining unpaid tuition + full 9 months living (£13,761 London / £10,224 outside) held 28 days |
+| United Kingdom | Official sponsor letter (e.g. Chevening/Commonwealth) replaces personal POF | Must still show remaining unpaid tuition + full 9 months living (£14,130 London / £10,827 outside) held 28 days |
 | Canada | Official award/assistantship letter reduces cash needed | Must show remaining tuition + IRCC cost-of-living balance + travel |
 | Germany | DAAD / Erasmus+ living stipend (>= €992/month) can waive Blocked Account | Tuition is already low/free at public unis; must still fund Blocked Account for any monthly shortfall |
 | USA (F1) | Full Graduate Assistantship / fellowship shown on Form I-20 covers visa POF | Must show liquid bank statements covering the exact remaining "Student/Sponsor Funds" amount on I-20 |

@@ -31,12 +31,12 @@ Below is a comprehensive breakdown of the **TOTAL** estimated funds required for
 
 | Country | Visa Type | Total Estimated Requirement (Foreign Currency) | Required Bank Statement Duration | Total Estimated Amount in Naira |
 | :--- | :--- | :--- | :--- | :--- |
-| **Canada** | Study Permit | ~$40,635 CAD *(Living + Avg Tuition)* | 4 to 6 months | ~₦48.7 Million |
+| **Canada** | Study Permit | ~$43,448 CAD *(Living + Avg Tuition)* | 4 to 6 months | ~₦52.1 Million |
 | **Canada** | Visitor / Tourism Visa | ~$10,000 CAD | 4 to 6 months | ~₦12.0 Million |
-| **Canada** | Skilled Worker / Express Entry | $14,690 CAD *(Single Applicant)* | Up-to-date at ITA | ~₦17.6 Million |
+| **Canada** | Skilled Worker / Express Entry | $15,263 CAD *(Single Applicant)* | Up-to-date at ITA | ~₦18.3 Million |
 | **Canada** | Family / Spousal Sponsorship | No strict POF (Unless dependent children) | Up-to-date income proof | N/A |
-| **United Kingdom** | Student Visa (London) | ~£27,006 *(Living + Avg Tuition)* | 28 days strictly | ~₦56.7 Million |
-| **United Kingdom** | Student Visa (Outside) | ~£24,207 *(Living + Avg Tuition)* | 28 days strictly | ~₦50.8 Million |
+| **United Kingdom** | Student Visa (London) | ~£29,130 *(Living + Avg Tuition)* | 28 days strictly | ~₦61.2 Million |
+| **United Kingdom** | Student Visa (Outside) | ~£25,827 *(Living + Avg Tuition)* | 28 days strictly | ~₦54.2 Million |
 | **United Kingdom** | Visit / Tourism Visa | ~£5,000 | 3 to 6 months | ~₦10.5 Million |
 | **United Kingdom** | Skilled Worker Visa | £1,270 *(Unless sponsor certifies maintenance)* | 28 days strictly | ~₦2.6 Million |
 | **United Kingdom** | Spouse / Family Visa | £88,500 *(If relying entirely on cash savings)* | 6 months | ~₦185.8 Million |
@@ -45,7 +45,7 @@ Below is a comprehensive breakdown of the **TOTAL** estimated funds required for
 | **Australia** | Student Visa | ~$59,710 AUD *(Living + Avg Tuition)* | 3 months minimum | ~₦65.6 Million |
 | **Australia** | Visitor / Tourism Visa | ~$10,000 AUD | 3 months minimum | ~₦11.0 Million |
 | **Australia** | Skilled Migration (189/190)| ~$5,000 - $10,000 AUD *(Settlement)* | 3 to 6 months | ~₦5.5M - ₦11.0M |
-| **Germany** | Student Visa | €11,208 *(Blocked Account, Free Tuition)* | Upfront Deposit | ~₦19.6 Million |
+| **Germany** | Student Visa | €11,904 *(Blocked Account, Free Tuition)* | Upfront Deposit | ~₦20.8 Million |
 | **Germany** | Schengen Visitor / Tourism | ~€5,000 | 3 to 6 months | ~₦8.7 Million |
 | **Germany** | Job Seeker / Skilled Worker | ~€5,000 - €10,000 | 3 to 6 months | ~₦8.7M - ₦17.5M |
 | **Ireland** | Student Visa | ~€25,000 *(Living + Avg Tuition)* | 6 months | ~₦43.7 Million |
@@ -55,6 +55,8 @@ Below is a comprehensive breakdown of the **TOTAL** estimated funds required for
 | **Poland** | Student Visa | ~€12,500 *(Living + Avg Tuition)* | 3 to 6 months | ~₦21.8 Million |
 | **Cyprus** | Student Visa | ~€11,000 *(Living + Avg Tuition)* | 3 to 6 months | ~₦19.2 Million |
 | **South Africa** | Student / Visit / Tourism | ~ZAR 110,000 *(Living + Avg Tuition)* | 3 months | ~₦9.9 Million |
+
+Totals that include average tuition are planning estimates, not official requirements. Check the official figure for your route before you fund an account.
 
 ### Why the Duration of Your Statement Matters
 
@@ -97,3 +99,10 @@ Whether you need a statement held for the UK's 28 days or perfectly structured f
 **Prefer an in-person meeting?**
 You can also visit us at our office:
  **161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos**.
+
+## Related guides and official sources
+
+- [Top 3 Banks for Visa Proof of Funds in Nigeria (And How to Get POF Without Personal Cash)](/top-3-banks-for-visa-proof-of-funds-in-nigeria-and-how-to-get-pof-without-personal-cash)
+- [Visa-Free Countries for Nigerian Passport (2026 Ultimate List)](/visa-free-countries-for-nigerian-passport)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

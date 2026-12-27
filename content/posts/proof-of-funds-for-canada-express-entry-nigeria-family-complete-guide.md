@@ -108,3 +108,10 @@ Don’t let proof of funds hold back your Canadian PR dream. Build credible, IRC
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Proof of Funds for Canada Express Entry 2026 (Updated Rules)](/proof-of-funds-for-canada-express-entry-2026)
+- [Canada Proof of Funds 2026: New Amounts in Naira (Study Permit & Express Entry)](/canada-proof-of-funds-2026-new-amounts-in-naira-study-permit-express-entry)
+- [Securing Your Canadian Dream: Proof of Funds for Student Visa with Family (From Nigeria)](/how-to-get-proof-of-funds-for-canada-student-visa-with-family-in-nigeria)
+- [IRCC: proof of funds for Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html)

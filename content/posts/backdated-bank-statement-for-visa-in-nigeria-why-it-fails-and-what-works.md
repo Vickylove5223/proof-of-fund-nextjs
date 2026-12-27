@@ -66,3 +66,8 @@ Every situation is different, the destination, the amount, the timeline, and whe
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [Nigeria Deposit Insurance Corporation](https://ndic.gov.ng/)

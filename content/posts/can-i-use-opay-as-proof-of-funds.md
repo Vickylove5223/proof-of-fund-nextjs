@@ -59,3 +59,9 @@ Call or WhatsApp us immediately to secure your commercial bank POF:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Can I Use Bamboo, Risevest, or Crypto as Proof of Funds for a Visa?](/can-i-use-bamboo-or-risevest-or-crypto-as-proof-of-funds)
+- [Can I Use a Fixed Deposit, Treasury Bills, or Mutual Funds as Proof of Funds?](/can-i-use-fixed-deposit-treasury-bills-or-mutual-funds-as-proof-of-funds)
+- [Can I Use Kuda or Moniepoint as Proof of Funds for a UK or Canada Visa?](/can-i-use-kuda-or-moniepoint-as-proof-of-funds-for-visa)

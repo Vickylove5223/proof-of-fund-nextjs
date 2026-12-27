@@ -54,3 +54,8 @@ Call or WhatsApp us immediately to get your account funded correctly:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Why Visa Applications Get Rejected Because of POF (Learn How to Avoid It)](/why-visa-applications-get-rejected-because-of-pof-learn-how-to-avoid-it)
+- [Do I Get My POF Money Back If My Visa Is Refused? (And How to Reapply)](/do-i-get-my-pof-money-back-if-my-visa-is-refused)

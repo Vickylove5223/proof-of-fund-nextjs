@@ -97,3 +97,7 @@ Our team at POF NG by Clearato Global is dedicated to helping you secure verifia
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [How to Japa from Nigeria: 5 Ultimate Ways for Nigerians](/how-to-japa-from-nigeria-5-ultimate-ways-for-nigerians)

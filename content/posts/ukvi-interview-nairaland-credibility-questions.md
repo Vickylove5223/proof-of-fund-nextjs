@@ -32,8 +32,8 @@ This is the trickiest question. If a large amount of money was deposited into yo
 
 #### 4. "How much are your living expenses in the UK?"
 You must know the exact figure required by the UKVI. 
-*   London: £1,334 per month (approx. £12,006 for 9 months).
-*   Outside London: £1,023 per month (approx. £9,207 for 9 months).
+*   London: £1,570 per month (approx. £14,130 for 9 months).
+*   Outside London: £1,203 per month (approx. £10,827 for 9 months).
 If you cannot recite these numbers, the officer will assume you haven't genuinely planned your finances.
 
 ![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)
@@ -69,3 +69,9 @@ Call or WhatsApp us immediately to secure your verifiable POF:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [UK Student Visa Credibility Interview: Questions Nigerians Get (and Winning Answers)](/uk-student-visa-credibility-interview-questions-for-nigerians)
+- [US Visa Interview Questions and Answers for Nigerians (F1 & B1/B2) - 2026](/us-visa-interview-questions-and-answers-for-nigerians)
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)

@@ -9,7 +9,7 @@ image: /wp-content/uploads/2025/02/colleagues-studying-together-university-libra
 ---
 Before a UK university issues your Confirmation of Acceptance for Studies (CAS), its international compliance team runs a strict pre-CAS Proof of Funds check verifying that your tuition balance plus 9 months of living costs have been held continuously for 28 days in an accepted bank account.
 
-> **Quick Answer:** UK universities enforce [UKVI Appendix Finance](https://www.gov.uk/student-visa/money) rules *before* issuing your CAS: you must show unpaid first-year tuition plus **£1,529/month** (London) or **£1,136/month** (outside London) for up to 9 months, held for **28 consecutive days** in your own or your parent/legal guardian's commercial bank account. [POF NG by Clearato Global](/) funds UKVI-compliant Tier-1 accounts within 24 to 48 hours.
+> **Quick Answer:** UK universities enforce [UKVI Appendix Finance](https://www.gov.uk/student-visa/money) rules *before* issuing your CAS: you must show unpaid first-year tuition plus **£1,570/month** (London) or **£1,203/month** (outside London) for up to 9 months, held for **28 consecutive days** in your own or your parent/legal guardian's commercial bank account. [POF NG by Clearato Global](/) funds UKVI-compliant Tier-1 accounts within 24 to 48 hours.
 > Call: [08103669924](tel:08103669924) | WhatsApp: [Chat with POF NG by Clearato Global](https://wa.me/2348103669924)
 
 Because UKVI audits university sponsor licences based on visa refusal rates, UK universities now reject shaky bank statements long before you ever reach VFS or TLScontact in Nigeria. Also review our [UK Student Visa 28-Day Rule Guide](/uk-student-visa-proof-of-funds-nigeria-28-day-rule).
@@ -20,8 +20,8 @@ Because UKVI audits university sponsor licences based on visa refusal rates, UK 
 
 | Study Location | Monthly Rate | 9-Month Living Cost | Unpaid Tuition |
 | --- | --- | --- | --- |
-| Inside London | £1,529 | £13,761 | Full remaining first-year balance |
-| Outside London | £1,136 | £10,224 | Full remaining first-year balance |
+| Inside London | £1,570 | £14,130 | Full remaining first-year balance |
+| Outside London | £1,203 | £10,827 | Full remaining first-year balance |
 
 Remember: if you already paid a tuition deposit (for example £4,000 out of £16,000), only the unpaid £12,000 remaining tuition must be added to your living cost balance, provided the deposit receipt is reflected on your university portal.
 

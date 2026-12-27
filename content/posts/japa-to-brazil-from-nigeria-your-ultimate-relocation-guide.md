@@ -114,3 +114,8 @@ Let us handle the financial proof so you can focus on starting your exciting new
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [VFS Global: Brazil visas in Nigeria](https://www.vfsglobal.com/brazil/nigeria/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

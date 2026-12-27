@@ -39,7 +39,7 @@ All you need to do is get in touch with us, and we’ll handle the rest. It’s
 
 ### FAQs About Proof of Funds in Nigeria
 
-1 How much money do I need for proof of funds? The amount varies depending on your destination and purpose. For example, Canada typically requires CAD 10,000–15,000 for students, while the UK may ask for £1,334 per month for up to 9 months. 
+1 How much money do I need for proof of funds? The amount varies depending on your destination and purpose. For example, Canada typically requires CAD 23,448 in living costs plus tuition for students, while the UK may ask for £1,570 per month for up to 9 months. 
 
 2 Can I use someone else’s account for proof of funds? Yes, but you’ll need a 
 
@@ -79,3 +79,9 @@ Understanding the proof of funds requirements Nigeria is your first step. Keep t
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Learn How Proof of Fund (POF) Works in Nigeria](/learn-how-proof-of-fund-pof-works-in-nigeria-step-by-step-guide)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

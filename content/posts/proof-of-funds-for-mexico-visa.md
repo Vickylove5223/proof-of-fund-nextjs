@@ -103,3 +103,10 @@ By preparing your proof of funds correctly, you’ll increase your chances of ge
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [5 Profitable Ways to Make Money in Nigeria Right Now](/5-profitable-ways-to-make-money-in-nigeria-right-now)
+- [Australia & New Zealand Work Visa Financial Requirements from Nigeria (2026)](/australia-and-new-zealand-work-visa-financial-requirements-from-nigeria)
+- [Mexico National Migration Institute](https://www.gob.mx/inm)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

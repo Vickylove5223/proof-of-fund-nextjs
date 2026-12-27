@@ -58,3 +58,9 @@ Call or WhatsApp us immediately to get your account funded correctly:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Proof of Funds for Real Estate and Property Purchase in Nigeria (2026 Guide)](/proof-of-funds-for-real-estate-and-property-purchase-in-nigeria)
+- [Can I Use Pension (RSA) or Cooperative Society Savings as Proof of Funds for a Visa?](/can-i-use-pension-rsa-or-cooperative-savings-as-proof-of-funds)
+- [Can I Use PiggyVest or Cowrywise as Proof of Funds for a Visa in Nigeria?](/can-i-use-piggyvest-or-cowrywise-as-proof-of-funds-for-visa)

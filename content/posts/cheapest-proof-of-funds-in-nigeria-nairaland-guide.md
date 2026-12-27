@@ -45,4 +45,4 @@ Instead of gambling on fake Nairaland PDF sellers, use these legal strategies to
 - [10 Cheapest Proof-of-Funds (POF) Services in Nigeria](/10-cheapest-proof-of-funds-pof-services-in-nigeria)
 - [5 Cheapest Proof of Funds in Nigeria for Student Visa](/5-cheapest-proof-of-funds-in-nigeria-for-student-visa)
 - [How to Get Proof of Funds in Nigeria (Nairaland Guide & Warnings)](/how-to-get-proof-of-funds-in-nigeria-nairaland)
-- [Best Proof of Funds Company in Lagos & Nigeria](/best-proof-of-funds-company-in-lagos-nigeria)
+- [Best Proof of Funds Company in Lagos & Nigeria for Visa (2026)](/best-proof-of-funds-company-in-lagos-nigeria)

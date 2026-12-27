@@ -60,3 +60,10 @@ Call or WhatsApp us immediately to get your account funded and start your global
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Name Mismatch on Bank Statement and International Passport for Visa in Nigeria: How to Fix It](/name-mismatch-on-bank-statement-and-international-passport-visa-nigeria)
+- [Amount Required for POF for different Visa type for Nigeria in 2026](/proof-of-funds-requirements-for-top-countries-from-nigeria)
+- [24 Best Countries for Nigerians to Work Abroad](/24-best-countries-for-nigerians-to-work-abroad)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

@@ -9,7 +9,7 @@ image: /wp-content/uploads/2025/09/93e330bb-c279-4fe2-a3e9-8da837d7f5ff.jpg
 ---
 On pure affordability, Türkiye beats almost every serious study destination open to Nigerians: public-university tuition from $500–$1,500/year, living costs of $300–$500/month, and no fixed national proof-of-funds threshold, the consulate simply wants credible evidence you can cover your declared costs.
 
-A realistic full-year budget, funds evidence included, runs $4,000–$7,000 (₦6m–₦11m), numbers that make Türkiye the entry point for students priced out of [Canada's CAD $22,895 era](/canada-proof-of-funds-2026-new-amounts-in-naira-study-permit-express-entry).
+A realistic full-year budget, funds evidence included, runs $4,000–$7,000 (₦6m–₦11m), numbers that make Türkiye the entry point for students priced out of [Canada's CAD $23,448 era](/canada-proof-of-funds-2026-new-amounts-in-naira-study-permit-express-entry).
 
 ## What the Consulate Wants to See
 
@@ -51,3 +51,7 @@ Processing typically runs 2–8 weeks. Confirm current checklists with the Turki
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Türkiye e-Visa portal](https://www.evisa.gov.tr/en/)

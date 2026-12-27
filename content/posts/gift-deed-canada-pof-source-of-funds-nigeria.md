@@ -56,3 +56,9 @@ Call or WhatsApp us immediately to get your account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [How to Use a Deed of Gift for Your Canada Visa Proof of Funds](/how-to-use-a-deed-of-gift-for-your-canada-visa-proof-of-funds)
+- [Can I Use My Tax Clearance Certificate (TCC) to Prove Source of Funds for a Visa?](/can-i-use-tax-clearance-certificate-tcc-as-source-of-funds-visa)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

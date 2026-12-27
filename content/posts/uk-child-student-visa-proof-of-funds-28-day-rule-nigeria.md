@@ -9,7 +9,7 @@ image: /wp-content/uploads/2025/02/family-enjoying-their-winter-time-together_23
 ---
 For a **UK Child Student Visa** (ages 4–17) from Nigeria, parents must show unpaid first-year school tuition plus required boarding/accommodation or living-cost funds held continuously for **28 consecutive days** in a parent's or legal guardian's UKVI-accepted commercial bank account.
 
-> **Quick Answer:** Under [GOV.UK Child Student Visa financial rules](https://www.gov.uk/child-study-visa/money), financial proof depends on living arrangements: **boarding students** must show unpaid tuition + boarding fees for one academic year; **day students living with a parent (Parent of a Child Student visa)** require £1,560/month plus £625 per extra child for up to 9 months; **16–17 year olds living independently** follow standard Student living rates (£1,529/month London or £1,136/month outside London). Funds must sit undisturbed for **28 consecutive days**. [POF NG by Clearato Global](/) funds parent commercial accounts within 24 to 48 hours.
+> **Quick Answer:** Under [GOV.UK Child Student Visa financial rules](https://www.gov.uk/child-study-visa/money), financial proof depends on living arrangements: **boarding students** must show unpaid tuition + boarding fees for one academic year; **day students living with a parent (Parent of a Child Student visa)** require £1,560/month plus £625 per extra child for up to 9 months; **16–17 year olds living independently** follow standard Student living rates (£1,570/month London or £1,203/month outside London). Funds must sit undisturbed for **28 consecutive days**. [POF NG by Clearato Global](/) funds parent commercial accounts within 24 to 48 hours.
 > Call: [08103669924](tel:08103669924) | WhatsApp: [Chat with POF NG by Clearato Global](https://wa.me/2348103669924)
 
 Many Nigerian parents sending teenagers to UK independent boarding schools or sixth-form colleges lose CAS or visa timelines because funds were held in a company account or dipped for one day during the 28-day window.
@@ -23,7 +23,7 @@ Many Nigerian parents sending teenagers to UK independent boarding schools or si
 | Residential Boarding School | 1 academic year's remaining tuition + boarding fees (per CAS) | Parent(s) / legal guardian personal account |
 | Living With Parent on Parent of a Child Student Visa | £1,560/month (9 months = £14,040) + £625/month per additional child | Parent(s) personal account |
 | Living With a UK Foster Carer / Close Relative | £570/month (up to 9 months = £5,130) + carer income undertaking | Carer / parent account per UKVI rules |
-| Age 16–17 Living Independently | £1,529/month (London) or £1,136/month (outside) up to 9 months | Child's own or parent/guardian account |
+| Age 16–17 Living Independently | £1,570/month (London) or £1,203/month (outside) up to 9 months | Child's own or parent/guardian account |
 
 ## Strict Compliance Rules for Nigerian Parents
 

@@ -32,7 +32,7 @@ A sponsor bank statement proves the availability, stability, and accessibility o
 
 For applications outside Quebec:
 
-*   Living expenses (single student): CAD $22,895 per year
+*   Living expenses (single student): CAD $23,448 per year
 *   First-year tuition: As per your Letter of Acceptance
 *   Return transportation: CAD $1,000 – $2,000
 
@@ -108,3 +108,7 @@ Don’t let weak financial documentation derail your Canadian study dream. Build
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Proof of Funds for Canada Study Permit from Nigeria: Updated Guide for 2026](/how-to-get-proof-of-funds-for-canada-study-permit-in-nigeria)

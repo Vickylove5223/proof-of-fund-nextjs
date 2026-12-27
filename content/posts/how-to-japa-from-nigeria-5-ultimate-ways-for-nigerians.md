@@ -52,3 +52,11 @@ The key to a successful journey is thorough research, careful planning, and prep
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [5 Ways Nigerians Can Japa Abroad: Your Ultimate Guide](/5-ways-nigerians-can-japa-abroad-ultimate-guide)
+- [5 Ways to Japa in Nigeria to Other Counties](/5-ways-to-japa-in-nigeria-to-other-countries)
+- [Japa to China: 5 Ways for Nigerians to Relocate Successfully](/japa-to-china-5-ways-for-nigerians-to-relocate-successfully)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

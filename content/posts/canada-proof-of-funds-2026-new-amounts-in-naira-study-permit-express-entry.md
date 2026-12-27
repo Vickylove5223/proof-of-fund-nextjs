@@ -3,21 +3,21 @@ title: 'Canada Proof of Funds 2026: New Amounts in Naira (Study Permit & Express
 slug: canada-proof-of-funds-2026-new-amounts-in-naira-study-permit-express-entry
 date: '2026-07-21T09:40:00.000Z'
 type: post
-description: IRCC raised Canada proof of funds to CAD $22,895 for study permits and $15,263+ for Express Entry in 2026. See the new amounts in naira and how to meet them.
+description: IRCC raised Canada proof of funds to CAD $23,448 for study permits and $15,263+ for Express Entry in 2026. See the new amounts in naira and how to meet them.
 seo_title: 'Canada Proof of Funds 2026: New Amounts in Naira (Updated)'
 image: /wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8.jpg
 ---
-If you are planning Canada in 2026, throw away every article quoting the old $10,000 requirement. [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) has more than doubled the study permit proof of funds to CAD $22,895, and Express Entry settlement funds have risen again with the annual update. This post gives you the current figures, their naira equivalents, and exactly how to meet them from Nigeria.
+If you are planning Canada in 2026, throw away every article quoting the old $10,000 requirement. [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) has more than doubled the study permit proof of funds to CAD $23,448, and Express Entry settlement funds have risen again with the annual update. This post gives you the current figures, their naira equivalents, and exactly how to meet them from Nigeria.
 
 ## Study Permit Proof of Funds 2026
 
-Effective from September 2026 and applying to all 2026 applications, a single applicant (outside Quebec) must show:
+For applications made on or after 1 September 2026, a single applicant (outside Quebec) must show:
 
-*   CAD $22,895 for first-year living expenses - roughly ₦26m – ₦29m depending on the exchange rate
+*   CAD $23,448 for first-year living expenses
 *   PLUS first-year tuition (typically CAD $15,000 – $35,000)
 *   PLUS travel costs to and from Canada
 
-In practice, a realistic single-applicant file now shows ₦45m – ₦65m+ in total available funding. Each accompanying family member adds to the living-expense requirement, see our guide on [proof of funds for a Canada student visa with family](/how-to-get-proof-of-funds-for-canada-student-visa-with-family-in-nigeria).
+Convert the total at the current exchange rate on the day you apply. Each accompanying family member adds to the living-expense requirement, see our guide on [proof of funds for a Canada student visa with family](/how-to-get-proof-of-funds-for-canada-student-visa-with-family-in-nigeria).
 
 ![Don't Risk Visa Refusal - Get Authentic Proof of Funds Today (08103669924)](/wp-content/uploads/2025/02/family-enjoying-their-winter-time-together_23-2149186294.jpg)
 

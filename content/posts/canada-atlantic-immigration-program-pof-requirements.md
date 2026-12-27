@@ -67,3 +67,8 @@ Call or WhatsApp us immediately to get your account funded correctly:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Canada Provincial Nominee Program (OINP, SINP, BC PNP) Proof of Funds Nigeria (2026)](/canada-provincial-nominee-program-oinp-sinp-proof-of-funds-nigeria)
+- [Proof of Funds for Canadian Immigration from Nigeria: A Comprehensive Guide](/how-to-show-proof-of-funds-for-canada-immigration-in-nigeria)

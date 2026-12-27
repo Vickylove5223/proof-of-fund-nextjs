@@ -83,3 +83,9 @@ We have helped countless Nigerian students achieve their dreams of studying abro
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [How to Get Proof of Funds in Nigeria for Studying at Kuwait](/how-to-get-proof-of-funds-in-nigeria-for-studying-at-kuwait)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

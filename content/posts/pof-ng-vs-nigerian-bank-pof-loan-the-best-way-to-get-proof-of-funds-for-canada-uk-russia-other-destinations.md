@@ -102,3 +102,10 @@ Don’t risk visa refusal due to weak financial documentation. Choose the proven
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Proof of Funds Bank Statement Requirements: Canada vs UK vs Schengen (2026)](/bank-statement-requirements-canada-vs-uk-vs-schengen-visa)
+- [Can I Combine Two Bank Accounts for UK or Canada Visa Proof of Funds? (2026)](/can-i-combine-two-bank-accounts-for-uk-or-canada-visa-pof)
+- [Immigration, Refugees and Citizenship Canada](https://www.canada.ca/en/immigration-refugees-citizenship.html)
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)

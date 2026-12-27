@@ -132,3 +132,9 @@ Getting the right proof of funds is the difference between your Germany student 
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Germany Ausbildung (Vocational Training) Proof of Funds Requirements from Nigeria (2026)](/germany-ausbildung-vocational-training-proof-of-funds-nigeria)
+- [German missions in Nigeria](https://nigeria.diplo.de/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

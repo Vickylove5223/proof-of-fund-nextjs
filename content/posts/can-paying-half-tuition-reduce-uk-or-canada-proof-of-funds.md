@@ -19,13 +19,13 @@ Strategic tuition deposits can shrink how much cash you need sitting in a Nigeri
 ## Example: How Half-Tuition Payment Reduces Your Bank Balance
 
 ### UK Example (Outside London Master's Program)
-Suppose total first-year tuition is **£16,000** and 9-month living cost is **£10,224**:
+Suppose total first-year tuition is **£16,000** and 9-month living cost is **£10,827**:
 
 | Scenario | Unpaid Tuition | 9-Month Living Cost | Total Required in Bank (28 Days) |
 | --- | --- | --- | --- |
-| Only £3,000 Deposit Paid | £13,000 | £10,224 | **£23,224** |
-| 50% Tuition Paid (£8,000) | £8,000 | £10,224 | **£18,224** |
-| 100% Tuition Paid (£16,000) | £0 | £10,224 | **£10,224** |
+| Only £3,000 Deposit Paid | £13,000 | £10,827 | **£23,224** |
+| 50% Tuition Paid (£8,000) | £8,000 | £10,827 | **£18,224** |
+| 100% Tuition Paid (£16,000) | £0 | £10,827 | **£10,827** |
 
 ### Canada Study Permit Rule
 If first-year tuition is **CAD $22,000** and you pay **CAD $11,000** (first semester) upfront, IRCC counts your official university receipt and only requires liquid Proof of Funds for the remaining **CAD $11,000** tuition plus the full IRCC living-cost baseline and travel buffer.

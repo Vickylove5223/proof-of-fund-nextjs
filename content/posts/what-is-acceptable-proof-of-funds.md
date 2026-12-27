@@ -114,3 +114,8 @@ To provide an acceptable proof of funds package, you generally need the followin
 ### What is acceptable as proof of funds?
 
 Embassies strictly define "acceptable" proof of funds as money that is 100% liquid, unencumbered, and immediately available to you. This means real estate valuations, locked mutual funds, shares, and cars are NOT acceptable as proof of funds. The money must be in a recognizable commercial bank account that the visa officer can instantly verify.
+
+## Official sources
+
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

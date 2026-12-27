@@ -23,7 +23,7 @@ We have a legitimate, affordable solution for you.
 
 Never guess your Proof of Funds. The IRCC has specific guidelines.
 
-You must calculate the cost of your first year of tuition PLUS one year of living expenses (currently $20,635 CAD for a single applicant as of 2024), PLUS travel costs. If your sponsor is showing a bank statement, the balance must comfortably cover these costs without leaving them broke.
+You must calculate the cost of your first year of tuition PLUS one year of living expenses (currently $23,448 CAD for a single applicant for applications from 1 September 2026), PLUS travel costs. If your sponsor is showing a bank statement, the balance must comfortably cover these costs without leaving them broke.
 
 ### 2\. Decide Your Sponsor Early and Plan Ahead
 
@@ -126,3 +126,7 @@ Send us a DM, secure your Proof of Funds, and get ready to fly!
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [IRCC: financial support for a study permit](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html)

@@ -36,3 +36,7 @@ Call: [08103669924](tel:08103669924) | WhatsApp: [Chat instantly](https://wa.me/
 
 Prefer an in-person meeting?
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

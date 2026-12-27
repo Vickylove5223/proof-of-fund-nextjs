@@ -25,8 +25,8 @@ Additionally, applicants must demonstrate sufficient funds to cover both tuition
 Specifically, UKVI requires students to show proof of funds for UK student visa applications covering:
 
 *   Tuition fees: Full amount for the first academic year or remaining course duration
-*   Living costs: £1,334 per month for London-based institutions
-*   Living costs: £1,023 per month for institutions outside London
+*   Living costs: £1,570 per month for London-based institutions
+*   Living costs: £1,203 per month for institutions outside London
 *   Additional expenses: Accommodation deposits and course materials
 
 Furthermore, these calculations must reflect current exchange rates and include any pre-paid amounts. Consequently, accurate financial planning becomes essential for visa success.
@@ -268,3 +268,7 @@ Partner with us for your urgent financial credibility needs and secure your UK s
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [GOV.UK: money you need for a Student visa](https://www.gov.uk/student-visa/money)

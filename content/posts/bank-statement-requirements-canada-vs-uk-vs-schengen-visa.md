@@ -17,7 +17,7 @@ If you are gathering your Proof of Funds (POF), you must structure your commerci
 
 | Embassy / Destination | Required Statement Duration | Strictest Compliance Rule | Official Source |
 | --- | --- | --- | --- |
-| **Canada (IRCC)** | 4 to 6 months full history | Zero unexplained lump-sum deposits without Gift Deed / LOE | [IRCC Proof of Funds](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-of-funds.html) |
+| **Canada (IRCC)** | 4 to 6 months full history | Zero unexplained lump-sum deposits without Gift Deed / LOE | [IRCC Proof of Funds](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html) |
 | **United Kingdom (UKVI)** | 28 consecutive days (Student/Work) / 3–6 months (Visit) | Closing balance cannot dip even ₦1 below required threshold for 28 days | [UKVI Financial Rules](https://www.gov.uk/student-visa/money) |
 | **Schengen Area** | 3 to 6 months branch-stamped | Must match travel itinerary dates, flight/hotel plans & salary inflow | [Schengen Visa Rules](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/schengen-area_en) |
 

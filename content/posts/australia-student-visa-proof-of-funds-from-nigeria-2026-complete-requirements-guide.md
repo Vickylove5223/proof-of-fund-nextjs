@@ -125,3 +125,7 @@ Contact us today via WhatsApp or our website for a free consultation. Share your
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Australia Student Dependant Visa (Subclass 500) Proof of Funds Nigeria (2026)](/australia-student-dependant-visa-subclass-500-proof-of-funds-nigeria)

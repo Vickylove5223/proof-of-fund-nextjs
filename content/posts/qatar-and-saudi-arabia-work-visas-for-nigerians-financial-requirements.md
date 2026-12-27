@@ -52,3 +52,8 @@ WhatsApp: 08103669924, tell us the route you've been offered, and we'll tell you
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Saudi visa platform](https://visa.mofa.gov.sa/)
+- [Hukoomi (Qatar government portal)](https://hukoomi.gov.qa/en)

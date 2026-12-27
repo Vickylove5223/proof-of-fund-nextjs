@@ -60,3 +60,10 @@ Call or WhatsApp us immediately to get your travel account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [List of Countries You Can Visit with a US, UK, or Canadian Visa from Nigeria](/countries-you-can-visit-with-us-uk-canadian-visa-nigeria)
+- [How Much Bank Balance Is Required for a UK Visit Visa from Nigeria? (2026 Guide)](/how-much-bank-balance-is-required-for-uk-visit-visa-from-nigeria)
+- [UK 2-Year, 5-Year & 10-Year Visit Visa Bank Balance Requirements from Nigeria (2026)](/uk-2-year-5-year-10-year-long-term-visit-visa-bank-balance-nigeria)
+- [GOV.UK: Standard Visitor visa](https://www.gov.uk/standard-visitor)

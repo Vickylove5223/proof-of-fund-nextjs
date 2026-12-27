@@ -29,7 +29,7 @@ Before you can show proof, you need to know exactly how much you need. The Canad
 You must demonstrate that you can cover:
 
 *   Your first year of tuition fees: This amount is listed on your Letter of Acceptance (LOA) from the Canadian school.
-*   Living expenses: As of 2024, the minimum amount for a single student is CAD $20,635 per year (outside of Quebec).
+*   Living expenses: For applications from 1 September 2026, the minimum amount for a single student is CAD $23,448 per year (outside of Quebec).
 *   Travel expenses: You should also account for the cost of your flight to Canada.
 
 
@@ -49,7 +49,7 @@ The statements must show a consistent history of funds and not a sudden, unexpla
 
 ### 2\. Guaranteed Investment Certificate (GIC)
 
-A GIC from a participating Canadian bank (like Scotiabank or CIBC) is a highly recommended option. , CAD $20,635), which proves to the visa officer that the money for your living expenses is already in Canada and secured for you.
+A GIC from a participating Canadian bank (like Scotiabank or CIBC) is a highly recommended option. It holds your living-expense money (CAD $23,448), which proves to the visa officer that the money for your living expenses is already in Canada and secured for you.
 
 ### 3\. Scholarship or Sponsorship Letters
 
@@ -63,12 +63,12 @@ Assuming an exchange rate of 1 CAD = 1,100 NGN:
 ### For a Single Applicant:
 
 *   Tuition Fee: CAD $18,000 (approx. 19,800,000 NGN)
-*   Living Expenses: CAD $20,635 (approx. 22,698,500 NGN)
+*   Living Expenses: CAD $23,448
 *   Total Required POF: CAD $38,635 (approx. 42,498,500 NGN)
 
 ### For an Applicant with a Spouse:
 
-*   Applicant's Living Expenses: CAD $20,635
+*   Applicant's Living Expenses: CAD $23,448
 *   First Family Member (Spouse): CAD $4,000
 *   Total Living Expenses: CAD $24,635 (approx. 27,098,500 NGN)
 *   Tuition Fee: CAD $18,000 (approx. 19,800,000 NGN)
@@ -109,3 +109,7 @@ Follow reputable education-news sources that often cover stories on internationa
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [IRCC: financial support for a study permit](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html)

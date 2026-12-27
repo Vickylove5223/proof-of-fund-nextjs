@@ -133,3 +133,8 @@ At POF NG by Clearato Global, we help Nigerian students get fast, fully verifiab
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Portugal visa portal](https://vistos.mne.gov.pt/en/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

@@ -108,3 +108,7 @@ Always refer to the official embassy website for the most up-to-date requirement
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [France, Italy, Spain & Germany Tourist Visa Bank Statement Requirements from Nigeria (2026)](/france-italy-spain-germany-tourist-visa-bank-statement-from-nigeria)

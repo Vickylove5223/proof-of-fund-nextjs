@@ -23,13 +23,13 @@ Even though it is no longer mandatory, officers often look favorably on applicat
 
 For study permit applications submitted (outside Quebec):
 
-*   Living expenses (single student): CAD $22,895 per year
+*   Living expenses (single student): CAD $23,448 per year
 *   First-year tuition: As stated in your Letter of Acceptance (LOA)
 *   Return transportation: Approximately CAD $1,000 – $2,000
 
 Total typical requirement for a single student: CAD $42,000 – $55,000+ depending on your program’s tuition. 
 
-GIC-Specific Amount: Most students purchase a GIC covering at least the living expenses portion (CAD $22,895). You can combine GIC with other proofs such as tuition payment receipts, sponsor letters, or Nigerian bank statements. 
+GIC-Specific Amount: Most students purchase a GIC covering at least the living expenses portion (CAD $23,448). You can combine GIC with other proofs such as tuition payment receipts, sponsor letters, or Nigerian bank statements. 
 
 Family Members: Add approximately CAD $5,607 – $6,170 for each additional family member.
 
@@ -109,3 +109,8 @@ Don’t let financial documentation become the reason for refusal. Build a stron
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Proof of Funds for Italian Study Visa: Everything You Need to Know](/proof-of-funds-for-italian-study-visa-everything-you-need-to-know)
+- [Can Paying Half Tuition Reduce My UK or Canada Visa Proof of Funds? (2026 Math)](/can-paying-half-tuition-reduce-uk-or-canada-proof-of-funds)

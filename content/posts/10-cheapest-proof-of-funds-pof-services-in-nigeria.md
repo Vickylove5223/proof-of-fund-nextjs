@@ -74,3 +74,10 @@ Agents often use small upcoming non-commercial banks that are newer/emerging fin
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Top 10 Countries to Migrate to From Nigeria in 2026](/10-best-country-to-migrate-to-from-nigeria)
+- [10 Common Canada Embassy Interview Questions for Nigerians](/10-common-canada-embassy-interview-questions-for-nigerians)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

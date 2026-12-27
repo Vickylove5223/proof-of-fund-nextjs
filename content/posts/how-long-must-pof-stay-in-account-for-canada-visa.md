@@ -54,3 +54,10 @@ Call or WhatsApp us immediately to get your account funded correctly:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Can I Use a Joint Bank Account for UK or Canada Visa Proof of Funds? (2026 Rules)](/can-i-use-a-joint-bank-account-for-uk-or-canada-visa-proof-of-funds)
+- [Can I Use a Newly Opened Bank Account for Visa Proof of Funds in Nigeria?](/can-i-use-a-newly-opened-bank-account-for-visa-proof-of-funds)
+- [Canada Atlantic Immigration Program (AIP) Proof of Funds Requirements 2026](/canada-atlantic-immigration-program-pof-requirements)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

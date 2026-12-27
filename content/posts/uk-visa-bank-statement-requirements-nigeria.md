@@ -59,3 +59,9 @@ Call or WhatsApp us immediately to secure your UK Visa funding:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Can I Use a Sponsor Bank Statement for a UK Visit Visa from Nigeria? (2026 Rules)](/can-i-use-a-sponsor-bank-statement-for-uk-visit-visa)
+- [Proof of Funds Bank Statement Requirements: Canada vs UK vs Schengen (2026)](/bank-statement-requirements-canada-vs-uk-vs-schengen-visa)
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)

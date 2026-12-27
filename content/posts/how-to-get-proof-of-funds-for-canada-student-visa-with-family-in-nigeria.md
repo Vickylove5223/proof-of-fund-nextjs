@@ -21,38 +21,36 @@ Many talented Nigerian students face challenges at this stage, not because they 
 
 > *"Finding a reliable proof of funds service in Nigeria is like looking for a needle in a haystack. I am so glad I trusted this team. They delivered on every single promise, and their WhatsApp support was incredibly patient with my endless questions. My visa success story started here."* - Joy M., Asaba
 
-To get Proof of Funds for a Canada student visa with your family from Nigeria, you must show you have enough money to cover your first year’s tuition, your own living expenses (CAD $10,000), plus additional funds for each family member: CAD $4,000 for your spouse and CAD $3,000 for each dependent child. You can present this through bank statements, investment portfolios, or by using a trusted service like POF NG by Clearato Global to secure a verifiable statement that meets embassy requirements.
+To get Proof of Funds for a Canada student visa with your family from Nigeria, you must show you have enough money to cover your first year’s tuition, and living expenses for your whole family: CAD $29,192 for two people, CAD $35,888 for three and CAD $43,572 for four (applications from 1 September 2026, outside Quebec). You can present this through bank statements, investment portfolios, or by using a trusted service like POF NG by Clearato Global to secure a verifiable statement that meets embassy requirements.
 
 ### Understanding the Extra Proof of Funds for Families
 When you apply for a Canadian student visa alone, you need to show funds for your tuition and your personal living expenses. But when you add your spouse or children to the application, Immigration, Refugees and Citizenship Canada ([IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html)) needs assurance that you can financially support them without them needing to rely on social assistance.
 
-This means you must add a specific amount to your total POF for each family member coming with you. According to the official guidelines, you must add:
+This means the living-cost requirement rises with each person. IRCC publishes one total for your family size, and you include yourself in the count:
 
-*   For your first family member (spouse or partner): CAD $4,000
-*   For every additional family member (dependent child): CAD $3,000
+*   2 people: CAD $29,192
+*   3 people: CAD $35,888
+*   4 people: CAD $43,572
 
-These amounts are in addition to the CAD $10,000 required for your own living expenses and the full amount for your first year of tuition.
+These totals apply to applications from 1 September 2026, outside Quebec, and do not include tuition or travel.
 
 ### How to Calculate the Total Funds Your Family Needs
 ### The Simple Formula for Your Calculation
 
 Calculating the total amount can seem daunting, but it’s straightforward if you break it down. Here is the formula you need to use:
 
-Total POF = Your First Year’s Tuition Fee + CAD $10,000 (for you) + CAD $4,000 (for your spouse) + (CAD $3,000 x Number of Children)
+Total POF = Your First Year’s Tuition Fee + Living-cost total for your family size + Travel costs
 
 ### A Sample Calculation for a Family of Four
 
 Let’s imagine you are a student heading to a Canadian college with your spouse and two children. Your tuition for the first year is CAD $18,000.
 
 *   Tuition: CAD $18,000
-*   Your Living Expenses: CAD $10,000
-*   Spouse’s Living Expenses: CAD $4,000
-*   Child 1’s Living Expenses: CAD $3,000
-*   Child 2’s Living Expenses: CAD $3,000
+*   Living expenses for a family of four: CAD $43,572
 
-Total Required Proof of Funds: CAD $38,000
+Total Required Proof of Funds: CAD $61,572
 
-You would need to show a verifiable balance of at least CAD $38,000 in your bank account or investment portfolio. You can use an online tool like the [POF NG by Clearato Global Calculator](/proof-of-fund-calculator) to estimate the amount in Naira.
+You would need to show a verifiable balance of at least CAD $61,572 in your bank account or investment portfolio. You can use an online tool like the [POF NG by Clearato Global Calculator](/proof-of-fund-calculator) to estimate the amount in Naira.
 
 ### Gathering the Right Documentation for Your Family
 Simply having the money is not enough; you must present it with the correct documentation. The visa officer needs a clear and transparent financial picture.

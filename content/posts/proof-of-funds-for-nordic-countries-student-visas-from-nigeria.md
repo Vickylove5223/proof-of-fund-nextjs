@@ -3,7 +3,7 @@ title: 'Proof of Funds for Nordic Student Visas from Nigeria: Finland, Norway, S
 slug: proof-of-funds-for-nordic-countries-student-visas-from-nigeria
 date: '2026-07-21T15:00:00.000Z'
 type: post
-description: 'Finland wants ~€9,600, Norway ~NOK 150,000, Sweden ~SEK 10,584/month. Nordic proof of funds systems explained for Nigerian students in 2026.'
+description: 'Finland wants ~€9,600, Norway ~NOK 150,000, Sweden SEK 10,656/month. Nordic proof of funds systems explained for Nigerian students in 2026.'
 seo_title: 'Nordic Student Visa Proof of Funds (Nigeria Guide)'
 image: /wp-content/uploads/2025/09/25ae7f4a-e9db-42af-95d8-f32cb793b7c8.jpg
 ---
@@ -27,14 +27,14 @@ Here's how each works for Nigerians in 2026. (Figures update annually, always co
 
 ## Sweden - the monthly-rate system
 
-*   Amount: about SEK 10,584/month for the permit period (10 months ≈ SEK 105,840 ≈ ₦16m), plus family supplements
+*   Amount: SEK 10,656/month for 2026 applications (10 months = SEK 106,560), plus family supplements
 *   How shown: your own bank statements; the Migration Agency wants the funds in your name, parental funds need a documented gift transfer first, with the seasoning that implies (see [who can hold your funds and how to move them properly](/who-can-sponsor-your-uk-student-visa-proof-of-funds) for the same logic applied to the UK)
 *   Official: [Migrationsverket student page](https://www.migrationsverket.se/en)
 
-## Denmark - the establishment-account route
+## Denmark - your own account only
 
-*   Amount: roughly DKK 6,820+/month for living costs where required; many university admissions with tuition paid reduce what you must separately show
-*   How shown: varies by programme - tuition payment receipts weigh heavily; some cases require deposits to Danish accounts
+*   Amount: DKK 7,426 a month (2026 level), up to DKK 89,112 for twelve months, plus tuition
+*   How shown: a statement in your own name, no more than 30 days old; parents' and sponsors' accounts are not accepted
 *   Official: [New to Denmark study pages](https://www.nyidanmark.dk/en-GB)
 
 ![Get 100% Verifiable Proof of Funds in 24 Hours - Call 08103669924](/wp-content/uploads/2025/02/colleagues-studying-together-university-library_23-2148844695.jpg)
@@ -45,8 +45,8 @@ Here's how each works for Nigerians in 2026. (Figures update annually, always co
 | --- | --- | --- | --- |
 | Finland | ~€9,600 | Your account (Nigeria OK) | Moderate |
 | Norway | ~NOK 150,000 | Norwegian account (transfer) | Low (transfer-based) |
-| Sweden | ~SEK 105,840+ | Your account, your name | High on ownership |
-| Denmark | ~DKK 68,000 | Mixed / tuition receipts | Moderate |
+| Sweden | ~SEK 106,560+ | Your account, your name | High on ownership |
+| Denmark | ~DKK 89,112 | Your account, your name | Moderate |
 
 For how these stack against the rest of Europe, see [countries with the lowest proof of funds requirements](/countries-with-the-lowest-proof-of-funds-requirements-for-student-visas-2026).
 
@@ -54,11 +54,11 @@ For how these stack against the rest of Europe, see [countries with the lowest p
 
 1. Currency mathematics. Four different currencies, all quoted annually - convert with a 10–15% buffer, the same [volatility logic that applies to naira-held funds anywhere](/domiciliary-account-vs-naira-account-for-proof-of-funds).
 2. Ownership rules. Sweden (and Finland in practice) want funds in *your* name, start family transfers months early so the money is seasoned and [its source documented](/source-of-funds-explanation-for-pof-loan-nigeria-samples-templates-expert-tips-2026).
-3. Transfer-based systems reward preparation. For Norway and Denmark, the visa risk isn't verification, it's your wire arriving late. Begin the FX process the day you accept admission.
+3. Transfer-based systems reward preparation. For Norway, the visa risk isn't verification, it's your wire arriving late. Begin the FX process the day you accept admission.
 
 ## Getting Nordic-Ready
 
-[POF NG by Clearato Global](/) structures Nordic files from Nigeria: funds in your name with clean history for Finland and Sweden, and transfer-ready funding plus wire guidance for Norway and Denmark.
+[POF NG by Clearato Global](/) structures Nordic files from Nigeria: funds in your name with clean history for Finland and Sweden, and transfer-ready funding plus wire guidance for Norway.
 
 Message us on WhatsApp at 08103669924 with your country and intake, or size the requirement on the [proof of funds calculator](/proof-of-fund-calculator).
 

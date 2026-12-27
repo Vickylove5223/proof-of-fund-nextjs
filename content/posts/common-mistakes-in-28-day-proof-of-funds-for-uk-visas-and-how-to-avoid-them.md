@@ -107,3 +107,8 @@ You can avoid unnecessary refusals and secure your UK visa.
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [Do Bank SMS Charges, VAT, or Stamp Duty Break the UK 28-Day Rule? (Zero-Dip Guide)](/do-bank-sms-charges-or-stamp-duty-break-uk-28-day-rule)
+- [UK Child Student Visa Proof of Funds & 28-Day Rule from Nigeria (2026 Guide)](/uk-child-student-visa-proof-of-funds-28-day-rule-nigeria)

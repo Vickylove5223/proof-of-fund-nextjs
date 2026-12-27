@@ -1,4 +1,4 @@
-import { getAllPosts } from '../../lib/markdown';
+import { getListedPosts } from '../../lib/markdown';
 import BlogListClient from './BlogListClient';
 
 export const metadata = {
@@ -10,7 +10,7 @@ export const metadata = {
 };
 
 export default function BlogList() {
-  const posts = getAllPosts('posts');
+  const posts = getListedPosts();
 
   // Strip heavy content - only send lightweight metadata to the client
   const lightPosts = posts.map(({ slug, meta }) => ({

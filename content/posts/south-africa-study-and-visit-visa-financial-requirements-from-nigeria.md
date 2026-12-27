@@ -51,3 +51,8 @@ The amounts are modest by japa standards, but the procedural bar is high, clean,
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [South African Department of Home Affairs](https://www.dha.gov.za/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

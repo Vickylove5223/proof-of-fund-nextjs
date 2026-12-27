@@ -62,3 +62,7 @@ Call or WhatsApp us immediately to secure your UKVI-approved funding:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)

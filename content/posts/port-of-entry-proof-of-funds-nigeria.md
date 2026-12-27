@@ -71,3 +71,11 @@ Call or WhatsApp us immediately to get your account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Proof of Funds for Canada Express Entry 2026 (Updated Rules)](/proof-of-funds-for-canada-express-entry-2026)
+- [Proof of Funds for Canada Express Entry Nigeria Family: Complete Guide](/proof-of-funds-for-canada-express-entry-nigeria-family-complete-guide)
+- [Proof of Funds in Port Harcourt (Rivers State) for Visas & Oil-Gas Contracts (2026)](/proof-of-funds-in-port-harcourt-rivers-state)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

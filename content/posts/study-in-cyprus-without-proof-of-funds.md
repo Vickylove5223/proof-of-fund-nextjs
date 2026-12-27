@@ -86,3 +86,11 @@ With no POF requirements and ongoing admissions, this could be the simplest way 
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [IRCC Proof of Funds Study Permit (2026 Guidelines)](/ircc-proof-of-funds-study-permit)
+- [Sponsor Bank Statement for Canada Study Permit Nigeria: Complete Requirements & Tips](/sponsor-bank-statement-for-canada-study-permit-nigeria-complete-requirements-tips)
+- [UK Graduate Route (Post-Study Work) Visa: Do You Need Proof of Funds in 2026?](/uk-graduate-route-post-study-work-visa-proof-of-funds)
+- [European Commission: EU visa policy](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

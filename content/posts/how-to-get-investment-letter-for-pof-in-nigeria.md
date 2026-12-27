@@ -73,3 +73,7 @@ Let's make your journey abroad a success!
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Securities and Exchange Commission Nigeria](https://www.sec.gov.ng/)

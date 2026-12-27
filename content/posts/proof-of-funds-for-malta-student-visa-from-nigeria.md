@@ -46,3 +46,7 @@ WhatsApp: 08103669924, or check your total on the [proof of funds calculator](/p
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

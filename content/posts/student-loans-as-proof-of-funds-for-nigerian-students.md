@@ -36,7 +36,6 @@ The loan must be approved and documented, a pending application proves nothing.
 
 *   Loan structures explicitly recognised by [UKVI](https://www.gov.uk/browse/visas-immigration), [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html), and US embassies for proof of funds
 *   Covers tuition and living costs; works with UK destinations MPower doesn't
-*   Details: [GlobCred Nigeria](https://globcred.money/nigeria-student-loan)
 
 ### Prodigy Finance - paused for Africa, Fall 2026
 
@@ -49,7 +48,7 @@ Nigerian bank education loans and the government student-loan scheme exist, but 
 ## The Three Timing Traps
 
 1. Loan approval comes after admission. You can't show a loan letter at application time for most lenders, sequence your timeline: admission → loan approval → visa file.
-2. Partial coverage. Loans often cover tuition but not the full living-cost requirement, the balance still needs [cash evidence with proper history](/proof-of-funds-vs-bank-statement-vs-bank-reference-letter). A Canada file needs the CAD $22,895 living component covered one way or another.
+2. Partial coverage. Loans often cover tuition but not the full living-cost requirement, the balance still needs [cash evidence with proper history](/proof-of-funds-vs-bank-statement-vs-bank-reference-letter). A Canada file needs the CAD $23,448 living component covered one way or another.
 3. Conditional approvals. "Approved subject to visa" letters create a chicken-and-egg problem some embassies probe. Get the letter's conditions in writing and pair it with stronger cash evidence.
 
 ## Loan + POF: The Hybrid File That Works

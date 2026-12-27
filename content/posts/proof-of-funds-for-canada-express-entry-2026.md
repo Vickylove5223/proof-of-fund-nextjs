@@ -18,12 +18,12 @@ The [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) updat
 
 To stay eligible for Canada Express Entry in 2026, you must prove you have enough money to settle in Canada with your family. The exact amount depends entirely on the size of your family (including yourself, your spouse, and dependent children, even if they are not traveling with you).
 
-While the IRCC updates these figures every May, the current baseline requirements (in CAD) are approximately:
-*   1 Family Member (Single): ~$14,690 CAD
-*   2 Family Members: ~$18,288 CAD
-*   3 Family Members: ~$22,483 CAD
-*   4 Family Members: ~$27,297 CAD
-*   5 Family Members: ~$30,690 CAD
+While the IRCC updates these figures yearly, the current baseline requirements (in CAD) are approximately:
+*   1 Family Member (Single): ~$15,263 CAD
+*   2 Family Members: ~$19,001 CAD
+*   3 Family Members: ~$23,360 CAD
+*   4 Family Members: ~$28,362 CAD
+*   5 Family Members: ~$32,168 CAD
 *(Note: Always check the official IRCC website for the exact daily exchange rate and minor annual adjustments).*
 
 ### The "Unencumbered" Rule
@@ -47,7 +47,7 @@ POF NG by Clearato Global provides 100% verifiable bank statements from recogniz
  Call: [08103669924](tel:08103669924) |  WhatsApp: [Message us now](https://wa.me/2348103669924)
 
 ### Proof of Funds for Canada PR 2026
-When calculating your proof of funds for canada pr 2026, the exact amount depends on your family size. The IRCC strictly updates these figures every year. How much proof of funds for canada pr do you need? For a single applicant, you must show at least $14,690 CAD. 
+When calculating your proof of funds for canada pr 2026, the exact amount depends on your family size. The IRCC strictly updates these figures every year. How much proof of funds for canada pr do you need? For a single applicant, you must show at least $15,263 CAD. 
 
 ### Proof of Funds CEC Express Entry
 If you are applying under the Canadian Experience Class (CEC), you might be wondering about the proof of funds cec express entry requirements. The great news is that if you are currently authorized to work in Canada and have a valid job offer, you do *not* need to show proof of funds. However, FSWP and FSTP applicants absolutely must.
@@ -74,3 +74,9 @@ Call or WhatsApp us immediately to secure your Express Entry funding:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Canada Proof of Funds 2026: New Amounts in Naira (Study Permit & Express Entry)](/canada-proof-of-funds-2026-new-amounts-in-naira-study-permit-express-entry)
+- [Proof of Funds for Canada Express Entry Nigeria Family: Complete Guide](/proof-of-funds-for-canada-express-entry-nigeria-family-complete-guide)
+- [IRCC: proof of funds for Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html)

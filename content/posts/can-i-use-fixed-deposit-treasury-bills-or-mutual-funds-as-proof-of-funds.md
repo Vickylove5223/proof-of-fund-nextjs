@@ -65,3 +65,8 @@ Talk it through with [POF NG by Clearato Global](/) on Call/WhatsApp: 0810366992
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [Securities and Exchange Commission Nigeria](https://www.sec.gov.ng/)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

@@ -39,7 +39,7 @@ Requirements for Nigerian Applicants
 - Income Evidence: If employed, you must provide your last 3-6 months of payslips and salary bank statements. 
 - Total Balance: For a standard 2-week trip, it is highly recommended to have a balance between ₦1.5 million to ₦3.5 million (depending on the exchange rate and the cost of your prepaid flights/hotels), to ensure you easily pass the minimum threshold of the destination country. 
 - Sponsorship: If you are being sponsored, your sponsor must provide an official invitation letter, their bank statements, and proof of legal residency in the destination country. 
-- Travel Insurance: You must also buy [Travel Medical Insurance](https://nigeria.blsspainvisa.com/assets/pdf/checklist-tourist.pdf) covering all Schengen countries with a minimum medical coverage of €30,000.
+- Travel Insurance: You must also buy [Travel Medical Insurance](https://nigeria.blsspainvisa.com/short_term_visa_tourist.php) covering all Schengen countries with a minimum medical coverage of €30,000.
 
 ### Why Bank Statements Are More Important Than Just Having Money
 
@@ -99,3 +99,9 @@ supporting documents (sales agreement, receipts, proof of ownership, transfer ev
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Schengen Business Visa Bank Statement & Company Sponsorship Requirements Nigeria (2026)](/schengen-business-visa-bank-statement-requirements-nigeria)
+- [Croatia and Bulgaria (Schengen) Student & Work Visa Proof of Funds from Nigeria (2026)](/croatia-and-bulgaria-schengen-student-and-work-visa-proof-of-funds-nigeria)
+- [European Commission: EU visa policy](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en)

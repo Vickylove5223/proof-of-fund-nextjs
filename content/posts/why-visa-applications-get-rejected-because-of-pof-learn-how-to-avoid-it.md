@@ -13,7 +13,7 @@ Many people misunderstand what proof of funds (POF) really means when applying f
 
 But that’s not true. The reality is that many visa applicants get rejected even when they have millions in their bank accounts.
 
-Why? Because immigration officers at [UKVI](https://www.gov.uk/student-visa/money) and [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-of-funds.html) don’t just check how much money you have. They inspect whether the funds are clean, legal, traceable, and consistent.
+Why? Because immigration officers at [UKVI](https://www.gov.uk/student-visa/money) and [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html) don’t just check how much money you have. They inspect whether the funds are clean, legal, traceable, and consistent.
 
 ### Top 6 Proof of Funds Rejection Triggers & How to Fix Them
 
@@ -94,7 +94,7 @@ If you’re serious about getting your proof of funds today, let us work with yo
 
 How much is the required POF for Canada via the study route? Currently, students need to show at least 
 
-CAD 21,000 for living expenses (for one year) plus tuition fees. This is higher than before when it was CAD 10,000. 
+CAD $23,448 for living expenses (for one year) plus tuition fees. This is higher than before when it was CAD 10,000. 
 
 Does work visa need POF? Yes. Most work visa categories still require proof that you can support yourself before settling into employment. The required amount varies depending on the visa type. Do we have to be making transactions in the POF account, or should it stay untouched? Your account should show regular inflow and outflow. A dormant account with only one large deposit will raise suspicion. If after submission of the application, can I withdraw the funds from my account? Technically, once your application is submitted, the officer will assess your financial documents as of that date. However, it is advisable to keep the funds until a decision is made, in case of further checks. 
 

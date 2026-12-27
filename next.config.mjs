@@ -19,6 +19,8 @@ const nextConfig = {
         destination: '/:slug',
         permanent: true,
       },
+      // Old listing page that duplicated /guides.
+      { source: '/insights-updates', destination: '/guides', permanent: true },
       {
         source: '/home-2',
         destination: '/',

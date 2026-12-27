@@ -59,3 +59,7 @@ Call or WhatsApp us immediately to safely secure your 28-day funding:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Official sources
+
+- [GOV.UK: money you need for a Student visa](https://www.gov.uk/student-visa/money)

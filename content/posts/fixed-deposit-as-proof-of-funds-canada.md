@@ -61,3 +61,10 @@ Call or WhatsApp us immediately to get your liquid account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Can I Use a Fixed Deposit, Treasury Bills, or Mutual Funds as Proof of Funds?](/can-i-use-fixed-deposit-treasury-bills-or-mutual-funds-as-proof-of-funds)
+- [Can I Use My Company or Business Bank Account as Proof of Funds for a Visa?](/can-i-use-my-company-business-bank-account-as-proof-of-funds-for-visa)
+- [Can I Use OPay as Proof of Funds for Visa Applications?](/can-i-use-opay-as-proof-of-funds)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

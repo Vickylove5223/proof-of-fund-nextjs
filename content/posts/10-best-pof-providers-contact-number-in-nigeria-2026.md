@@ -75,3 +75,7 @@ Call or WhatsApp us immediately to get your account funded:
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [List of Proof of Funds Providers in Nigeria (10 Best for 2026)](/10-best-proof-of-funds-providers-in-nigeria)

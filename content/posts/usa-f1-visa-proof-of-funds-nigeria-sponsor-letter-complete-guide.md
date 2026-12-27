@@ -130,3 +130,9 @@ Contact us today via WhatsApp or our website for a free consultation. Share your
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [How to get Investment Certificate/Letter for POF in Nigeria](/how-to-get-investment-letter-for-pof-in-nigeria)
+- [US Department of State: student visas](https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

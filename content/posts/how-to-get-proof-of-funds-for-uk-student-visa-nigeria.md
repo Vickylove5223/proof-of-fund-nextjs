@@ -19,7 +19,7 @@ The UK Visas and Immigration ([UKVI](https://www.gov.uk/government/organisations
 
 But don’t worry, we’re here to break it down for you.
 
-To get Proof of Funds for a [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) in Nigeria, you must show you have enough money to cover your first year’s tuition fees plus a set amount for living expenses (£1,334 per month in London or £1,023 per month outside London for up to 9 months). This money must be held in an acceptable bank account for at least 28 consecutive days before your visa application date.
+To get Proof of Funds for a [UK student visa](/uk-student-visa-proof-of-funds-nigeria-28-day-rule) in Nigeria, you must show you have enough money to cover your first year’s tuition fees plus a set amount for living expenses (£1,570 per month in London or £1,203 per month outside London for up to 9 months). This money must be held in an acceptable bank account for at least 28 consecutive days before your visa application date.
 
 You can use personal bank statements, a letter from an official financial sponsor, or a loan letter, and services like POF NG by Clearato Global can help you meet these requirements lawfully and quickly.
 
@@ -36,20 +36,20 @@ Your tuition fee is the amount stated on your Confirmation of Acceptance for Stu
 
 As of 2023/2024, these are:
 
-*   £1,334 per month if you are studying in London.
-*   £1,023 per month if you are studying outside London.
+*   £1,570 per month if you are studying in London.
+*   £1,203 per month if you are studying outside London.
 
-You must show you have enough to cover these living costs for a maximum of nine months. This means you’ll need either £12,006 (9 x £1,334) for London or £9,207 (9 x £1,023) for outside London, in addition to your tuition fees.
+You must show you have enough to cover these living costs for a maximum of nine months. This means you’ll need either £14,130 (9 x £1,570) for London or £10,827 (9 x £1,203) for outside London, in addition to your tuition fees.
 
 ### A Quick Sample Calculation
 
 Let’s say your tuition for the first year is £15,000 and your university is in Manchester (outside London). Here’s how you calculate your required funds:
 
 *   Tuition Fee: £15,000
-*   Living Costs: £9,207 (£1,023 x 9 months)
-*   Total Required Funds: £15,000 + £9,207 = £24,207
+*   Living Costs: £10,827 (£1,203 x 9 months)
+*   Total Required Funds: £15,000 + £10,827 = £25,827
 
-You must show that you have at least £24,207 in your account. You can use our [proof of fund calculator](/proof-of-fund-calculator) to get a quick estimate for your specific situation.
+You must show that you have at least £25,827 in your account. You can use our [proof of fund calculator](/proof-of-fund-calculator) to get a quick estimate for your specific situation.
 
 
 

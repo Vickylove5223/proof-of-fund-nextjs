@@ -263,3 +263,11 @@ _This FAQ covers common questions about UK business visa and self-sponsorship ro
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [How to Get Proof of Funds for Studying in Canada (Easy Step-by-Step Guide)](/get-proof-of-funds-for-studying-in-canada-easy-step-by-step-guide)
+- [How Nigerians Can Japa to Brazil: A Step-by-Step Guide](/how-nigerians-can-japa-to-brazil-a-step-by-step-guide)
+- [How to Open a GIC Account from Nigeria: Step-by-Step (Scotiabank, RBC, CIBC)](/how-to-open-a-gic-account-from-nigeria-step-by-step)
+- [GOV.UK: Innovator Founder visa](https://www.gov.uk/innovator-founder-visa)
+- [GOV.UK: Skilled Worker visa](https://www.gov.uk/skilled-worker-visa)

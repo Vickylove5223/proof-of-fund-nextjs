@@ -615,3 +615,10 @@ The key is to start now, research thoroughly, prepare meticulously, and take the
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Your Essential Guide: 10 Requirements for Nigerians Traveling Abroad for Work](/10-traveling-abroad-for-work-requirements-nigeria)
+- [12 best narration for proof of funds in nigeria](/12-best-narration-for-proof-of-funds-in-nigeria)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

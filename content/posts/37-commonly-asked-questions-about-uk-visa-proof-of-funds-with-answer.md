@@ -187,3 +187,9 @@ Always calculate carefully using the official tuition balance + living expenses 
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [List of Countries You Can Visit with a US, UK, or Canadian Visa from Nigeria](/countries-you-can-visit-with-us-uk-canadian-visa-nigeria)
+- [GOV.UK: visas and immigration](https://www.gov.uk/browse/visas-immigration)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

@@ -19,7 +19,7 @@ If you don't have the personal funds to secure a GIC, we can provide the necessa
 
 ### What is a GIC and How Does It Work?
 
-The GIC is a program where you transfer your living expenses for the first year (currently $20,635 CAD) to a Canadian bank before you even apply for your visa.
+The GIC is a program where you transfer your living expenses for the first year (currently $23,448 CAD) to a Canadian bank before you even apply for your visa.
 
 *   Fund Security: Once you arrive in Canada, the bank gives you an initial lump sum (usually 30% of the total).
 
@@ -73,7 +73,7 @@ e the person is depositing the fund out of their own money to secure Canada visa
 
 *   CIBC International Student Banking
 
-*   [Official IRCC GIC Guidelines](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html%23financial-support)
+*   [Official IRCC GIC Guidelines](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html)
 
 _Disclaimer: POF NG by Clearato Global provides financial support for documentation. We are not a bank or immigration legal firm.
 
@@ -82,3 +82,8 @@ Please verify the current GIC amount on the official [IRCC](https://www.canada.c
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides
+
+- [14 Rules for a Bulletproof Canada Study Permit Proof of Funds](/14-rules-for-a-bulletproof-canada-study-permit-proof-of-funds)
+- [Canada Study Permit Refusal for Insufficient Funds: How to Fix Your POF and Reapply](/canada-study-permit-refusal-insufficient-funds-how-to-reapply)

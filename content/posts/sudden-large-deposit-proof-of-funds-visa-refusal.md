@@ -65,3 +65,9 @@ You can also visit us at our office:
 ### How much money is considered suspicious activity?
 
 For visa applications, any sudden deposit that is wildly disproportionate to your normal historical account balance is considered suspicious activity. For example, if your account normally holds ₦50,000 and suddenly receives a ₦20 Million lump sum without a Gift Deed or Letter of Explanation, the visa officer will immediately flag it as borrowed funds.
+
+## Related guides and official sources
+
+- [Fixed Deposit as Proof of Funds Canada: Does it Work?](/fixed-deposit-as-proof-of-funds-canada)
+- [Funds Parking: Why Large Unexplained Deposits Get Nigerian Visas Refused](/funds-parking-why-large-unexplained-deposits-get-nigerian-visas-refused)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)

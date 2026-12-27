@@ -15,7 +15,7 @@ This requirement can often seem confusing or daunting, but understanding the tru
 
 ![Secure Embassy-Ready Bank Statements Fast! Call 08103669924](/wp-content/uploads/2025/09/application-form-information-employment-concept_53876-128011.jpg)
 
-This guide breaks down exactly what Proof of Funds means, why embassies like [UKVI](https://www.gov.uk/student-visa/money) and [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-of-funds.html) enforce strict liquidity rules, and how you can secure verifiable documents without stress.
+This guide breaks down exactly what Proof of Funds means, why embassies like [UKVI](https://www.gov.uk/student-visa/money) and [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html) enforce strict liquidity rules, and how you can secure verifiable documents without stress.
 
 ### Proof of Funds Meaning & Core Checklist
 

@@ -114,3 +114,10 @@ Drop a comment below or reach out to our team for personalized assistance._
 Prefer an in-person meeting?
 You can also visit us at our office:
  161C Raufu Taylor Close, Off Idejo Street, Victoria Island, Lagos.
+
+## Related guides and official sources
+
+- [Real Success: 48-Hour Proof of Funds for UK Student Visa](/48-hour-proof-of-funds-uk-student-visa)
+- [5 Cheapest Proof of Funds in Nigeria for Student Visa](/5-cheapest-proof-of-funds-in-nigeria-for-student-visa)
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/)
+- [OANDA currency converter](https://www.oanda.com/currency-converter/en/)

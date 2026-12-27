@@ -23,7 +23,7 @@ Navigating this requirement can be stressful, but it doesn't have to be a barrie
 
 We'll also provide practical solutions and resources to help you navigate this crucial step in your immigration journey.
 
-As of 2026, the minimum proof of funds for a single student applicant (outside Quebec) is CAD $22,895 plus the first year of tuition fees. For a single skilled immigrant applying through Express Entry, the required amount is CAD $15,263. Keep in mind that these figures are updated by [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) regularly, so always check the latest official requirements before applying.
+As of 2026, the minimum proof of funds for a single student applicant (outside Quebec) is CAD $23,448 plus the first year of tuition fees. For a single skilled immigrant applying through Express Entry, the required amount is CAD $15,263. Keep in mind that these figures are updated by [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship.html) regularly, so always check the latest official requirements before applying.
 
 ### Understanding Canada's Official Proof of Funds Figures
 Proof of Funds is your way of showing the Canadian government that you can financially support yourself and your family upon arrival. These funds are meant to cover your living expenses while you settle in and find a job.
@@ -34,14 +34,14 @@ The amount you need depends entirely on the visa or immigration program you're a
 
 ### Proof of Funds for a Canadian Study Permit
 
-IRCC more than doubled the cost-of-living financial requirement for study permit applicants, effective September 2026. A single applicant must now show they have CAD $22,895 in addition to their first year's tuition fees and travel costs.
+IRCC more than doubled the cost-of-living financial requirement for study permit applicants, effective September 2026. A single applicant must now show they have CAD $23,448 in addition to their first year's tuition fees and travel costs.
 
 This increase reflects the rising cost of living in Canada and ensures that students can adequately support themselves during their studies.
 
 Sample Calculation (Student):
 
 *   First Year's Tuition: CAD $18,000
-*   Cost-of-Living Requirement: CAD $22,895
+*   Cost-of-Living Requirement: CAD $23,448
 *   Total POF Required: CAD $40,895
 
 At an example exchange rate of NGN 1,200 per CAD (please note this rate is for illustrative purposes and changes daily), the total amount in Naira would be approximately ₦49,000,000. Always use the most current exchange rate when calculating your POF in Naira.
