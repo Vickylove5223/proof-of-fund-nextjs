@@ -1,7 +1,6 @@
 "use client";
 
 import WhatsAppIcon from "./components/WhatsAppIcon";
-import MySellerBanner from "./components/MySellerBanner";
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
@@ -181,10 +180,6 @@ export default function Home() {
             </div>
           </div>
       </section>
-
-      <div className="bg-[#EEE9FD] px-6 py-10">
-        <MySellerBanner className="max-w-7xl mx-auto" />
-      </div>
 
       {/* 2. TRUST SPLIT */}
       <section className="grid lg:grid-cols-[0.9fr_1.1fr]">
